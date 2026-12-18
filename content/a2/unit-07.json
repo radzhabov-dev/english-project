@@ -1,0 +1,250 @@
+{
+  "level": "A2",
+  "unit": 7,
+  "title": "Shopping and comparing",
+  "titleRu": "Покупки и сравнение",
+  "goal": "Сравнить товары и выбрать лучший, вернуть покупку, обменять товар и написать короткий отзыв о покупке.",
+  "lessons": [
+    {
+      "id": "a2-u07-grammar-comparatives",
+      "level": "A2",
+      "unit": 7,
+      "section": "grammar",
+      "title": "Cheaper, more comfortable, the best",
+      "titleRu": "Сравнительная и превосходная степень",
+      "situation": "Вы выбираете между двумя телефонами или кроссовками",
+      "explanation": "### Короткие прилагательные (1 слог): -er / -est\n- cheap → cheap**er** → the cheap**est**\n- big → big**ger** → the big**gest**\n- Сравнение: This phone is cheap**er than** that one.\n\n### На -y: -ier / -iest\n- easy → eas**ier** → the eas**iest**, heavy → heav**ier**\n\n### Длинные (2+ слога): more / the most\n- expensive → **more** expensive → **the most** expensive\n- comfortable → **more** comfortable\n\n### Исключения\n- good → **better** → **the best**\n- bad → **worse** → **the worst**\n- far → **further** → **the furthest**\n\n### Равенство: as … as\n- This bag is **as** good **as** that one. — такая же хорошая.\n- It's **not as** cheap **as** I thought. — не такая дешёвая, как…\n\n### Усиление\n- **much / a lot / far** cheaper — гораздо дешевле\n- **a bit / slightly** bigger — немного больше",
+      "examples": [
+        "These trainers are much more comfortable than my old ones.",
+        "This is the best café in town.",
+        "The blue jacket isn't as warm as the black one.",
+        "Online shopping is usually cheaper, but it's slower."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "gap", "prompt": "This laptop is ___ than that one. (light)", "answer": "lighter" },
+        { "id": "g2", "type": "gap", "prompt": "It's the ___ shop in the city. (big)", "answer": "biggest" },
+        { "id": "g3", "type": "choice", "prompt": "This sofa is ___ than the old one.", "options": ["more comfortable", "comfortabler", "most comfortable"], "answer": "more comfortable" },
+        { "id": "g4", "type": "choice", "prompt": "That was the ___ film I've ever seen.", "options": ["worst", "worse", "baddest"], "answer": "worst" },
+        { "id": "g5", "type": "choice", "prompt": "My phone isn't ___ new as yours.", "options": ["as", "so as", "than"], "answer": "as" },
+        { "id": "g6", "type": "gap", "prompt": "The exam was ___ than I expected. (easy)", "answer": "easier" },
+        { "id": "g7", "type": "order", "words": ["much", "This", "is", "cheaper", "one"], "answer": "This one is much cheaper", "ru": "Этот гораздо дешевле" },
+        { "id": "g8", "type": "choice", "prompt": "Где ошибка?", "options": ["It's more cheaper online.", "It's cheaper online.", "It's much cheaper online."], "answer": "It's more cheaper online.", "explain": "Нельзя more + -er одновременно." }
+      ]
+    },
+    {
+      "id": "a2-u07-vocabulary-shopping",
+      "level": "A2",
+      "unit": 7,
+      "section": "vocabulary",
+      "title": "Refunds, discounts and quantity",
+      "titleRu": "Скидки, возврат и количество",
+      "situation": "Распродажа, онлайн-заказ и возврат товара",
+      "explanation": "### Покупки\n- **discount** — скидка, **sale** — распродажа, **bargain** — выгодная покупка\n- **refund** — возврат денег, **exchange** — обменять\n- **faulty** — бракованный, **doesn't fit** — не подходит по размеру\n- **order online**, **delivery** — доставка, **free shipping**\n- **customer** — покупатель, **shop assistant** — продавец, **brand** — бренд\n\n### Количество: much / many / a lot of\n- **many** — с исчисляемыми: How **many** shops are there?\n- **much** — с неисчисляемыми, чаще в вопросах и отрицаниях: I haven't got **much** money.\n- **a lot of** — с любыми, в утверждениях: There are **a lot of** people. I spent **a lot of** money.\n- **too much / too many** — слишком много\n- **a few** (исчисл.) / **a little** (неисчисл.) — немного",
+      "examples": [
+        "I got these shoes in the sale — it was a real bargain!",
+        "I'd like a refund. The headphones are faulty.",
+        "There were too many people in the mall.",
+        "I only have a little time, so I'll order online."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "How ___ money did you spend?", "options": ["much", "many", "a few"], "answer": "much" },
+        { "id": "v2", "type": "choice", "prompt": "There are too ___ shops in this street.", "options": ["many", "much", "little"], "answer": "many" },
+        { "id": "v3", "type": "gap", "prompt": "The jacket doesn't ___. Can I exchange it for a bigger size?", "answer": "fit" },
+        { "id": "v4", "type": "choice", "prompt": "Возврат денег — это…", "options": ["a refund", "a discount", "a delivery"], "answer": "a refund" },
+        { "id": "v5", "type": "gap", "prompt": "Only 10 dollars? That's a real ___! (выгодная покупка)", "answer": "bargain" },
+        { "id": "v6", "type": "choice", "prompt": "I've got a ___ questions about delivery.", "options": ["few", "little", "much"], "answer": "few" }
+      ],
+      "vocab": [
+        { "word": "discount", "ipa": "/ˈdɪskaʊnt/", "ru": "скидка", "level": "A2", "tags": ["shopping"], "example": "Is there a student discount?" },
+        { "word": "sale", "ipa": "/seɪl/", "ru": "распродажа; продажа", "level": "A2", "tags": ["shopping"], "example": "I bought it in the sale." },
+        { "word": "bargain", "ipa": "/ˈbɑːɡɪn/", "ru": "выгодная покупка", "level": "A2", "tags": ["shopping"], "example": "It was a real bargain." },
+        { "word": "refund", "ipa": "/ˈriːfʌnd/", "ru": "возврат денег", "level": "A2", "tags": ["shopping"], "example": "Can I get a refund?" },
+        { "word": "exchange", "ipa": "/ɪksˈtʃeɪndʒ/", "ru": "обменять", "level": "A2", "tags": ["shopping"], "example": "Can I exchange this for a smaller size?" },
+        { "word": "faulty", "ipa": "/ˈfɔːlti/", "ru": "бракованный", "level": "A2", "tags": ["shopping"], "example": "The charger is faulty." },
+        { "word": "fit", "ipa": "/fɪt/", "ru": "подходить по размеру", "level": "A2", "tags": ["shopping"], "example": "These jeans don't fit." },
+        { "word": "delivery", "ipa": "/dɪˈlɪvəri/", "ru": "доставка", "level": "A2", "tags": ["shopping"], "example": "Delivery takes three days." },
+        { "word": "customer", "ipa": "/ˈkʌstəmə/", "ru": "покупатель, клиент", "level": "A2", "tags": ["shopping"], "example": "The customer wants a refund." },
+        { "word": "brand", "ipa": "/brænd/", "ru": "бренд, марка", "level": "A2", "tags": ["shopping"], "example": "What's your favourite brand?" },
+        { "word": "quality", "ipa": "/ˈkwɒləti/", "ru": "качество", "level": "A2", "tags": ["shopping"], "example": "The quality is much better." },
+        { "word": "compare", "ipa": "/kəmˈpeə/", "ru": "сравнивать", "level": "A2", "tags": ["shopping"], "example": "Compare prices before you buy." },
+        { "word": "spend", "ipa": "/spend/", "ru": "тратить", "level": "A2", "tags": ["money"], "example": "I spent too much money." },
+        { "word": "afford", "ipa": "/əˈfɔːd/", "ru": "позволить себе (по деньгам)", "level": "A2", "tags": ["money"], "example": "I can't afford a new car." },
+        { "word": "worth", "ipa": "/wɜːθ/", "ru": "стоящий, стоит того", "level": "A2", "tags": ["shopping"], "example": "It's expensive, but it's worth it." },
+        { "word": "than", "ipa": "/ðæn/", "ru": "чем", "level": "A2", "tags": ["grammar"], "example": "It's cheaper than the other one." }
+      ]
+    },
+    {
+      "id": "a2-u07-phonetics-schwa",
+      "level": "A2",
+      "unit": 7,
+      "section": "phonetics",
+      "title": "Cheaper than: the schwa /ə/",
+      "titleRu": "Безударный звук /ə/ в сравнениях",
+      "situation": "Вы сравниваете товары, и ваша речь звучит «по словам», а не плавно",
+      "explanation": "**Шва /ə/** — самый частый звук английского языка. Это короткий, ленивый, безударный звук, как в русском «мАлоко» в первом слоге.\n\n### Где он в сравнениях\n- **-er**: cheap**er** /ˈtʃiːpə/, bigg**er** /ˈbɪɡə/ — без «р» в британском варианте!\n- **than**: /ðən/ — не «зэн», а быстрое «зн»\n- **as … as**: /əz … əz/\n- **the**: /ðə/ перед согласной\n\n### Пример ритма\n**CHEA**per than **THAT** one → «ЧИпэ-зэн ЗЭТ уан» — ударные слова громче и длиннее, безударные — быстро и тихо.\n\n### Ошибка\nПроизносить **than** с полным /æ/ и **-er** с раскатистым «р» — так звучит медленно и неестественно.",
+      "examples": [
+        "It's cheaper than the other one.",
+        "This bag is bigger and better.",
+        "It's not as good as the old one."
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Как звучит «than» в «cheaper than»?", "options": ["/ðən/", "/ðæn/", "/tæn/"], "answer": "/ðən/" },
+        { "id": "p2", "type": "choice", "prompt": "Какой звук на конце «bigger» в британском?", "options": ["/ə/", "/r/", "/e/"], "answer": "/ə/" },
+        { "id": "p3", "type": "listen", "audio": "It's cheaper than the other one.", "prompt": "Что вы услышали?", "options": ["It's cheaper than the other one.", "It's cheap and the other one.", "It's cheaper then the other one."], "answer": "It's cheaper than the other one." },
+        { "id": "p4", "type": "listen", "audio": "It's not as good as the old one.", "prompt": "Что вы услышали?", "options": ["It's not as good as the old one.", "It's not so good, is the old one.", "It's not good at the old one."], "answer": "It's not as good as the old one." },
+        { "id": "p5", "type": "choice", "prompt": "Какие слова в «It's BIGger than MINE» звучат ударно?", "options": ["big и mine", "it's и than", "than и mine"], "answer": "big и mine" },
+        { "id": "p6", "type": "listen", "audio": "This one is better.", "prompt": "Что вы услышали?", "options": ["This one is better.", "This one is bitter.", "This one is butter."], "answer": "This one is better." }
+      ]
+    },
+    {
+      "id": "a2-u07-spelling-comparatives",
+      "level": "A2",
+      "unit": 7,
+      "section": "spelling",
+      "title": "Bigger, happier, nicer: spelling comparatives",
+      "titleRu": "Правописание -er / -est",
+      "situation": "Вы пишете отзыв о покупке",
+      "explanation": "### Обычно + er / est\n- cheap → cheap**er**, cheap**est**; fast → fast**er**\n\n### Немая e → + r / st\n- nice → nic**er**, nic**est**; large → larg**er**\n\n### Удвоение после короткой гласной\n- big → bi**gg**er, hot → ho**tt**est, thin → thi**nn**er, sad → sa**dd**er\n- Не удваиваем, если две гласные: cheap → cheaper, или две согласные: fast → faster\n\n### Согласная + y → ier / iest\n- happy → happ**ier**, easy → eas**iest**, busy → bus**ier**\n\n### than, не then\n- **than** — чем (сравнение): bigger **than**\n- **then** — потом: First compare, **then** buy.",
+      "examples": [
+        "The new model is bigger, heavier and nicer.",
+        "It was the hottest day of the year.",
+        "This shop is busier than the one near my house."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "gap", "prompt": "hot → the ___", "answer": "hottest" },
+        { "id": "s2", "type": "gap", "prompt": "heavy → ___", "answer": "heavier" },
+        { "id": "s3", "type": "gap", "prompt": "nice → ___", "answer": "nicer" },
+        { "id": "s4", "type": "choice", "prompt": "It's cheaper ___ last year.", "options": ["than", "then"], "answer": "than" },
+        { "id": "s5", "type": "dictation", "text": "This one is bigger and cheaper.", "hint": "big → удвоение g" },
+        { "id": "s6", "type": "dictation", "text": "It's the easiest way to pay.", "hint": "easy → iest" }
+      ]
+    },
+    {
+      "id": "a2-u07-reading-online",
+      "level": "A2",
+      "unit": 7,
+      "section": "reading",
+      "title": "Online or in a shop?",
+      "titleRu": "Онлайн или в магазине?",
+      "situation": "Статья с мнениями трёх людей о покупках",
+      "explanation": "Три человека — три мнения. Для каждого найдите, где он предпочитает покупать и почему. Ищите сравнительные прилагательные: они показывают аргументы.",
+      "text": "We asked three people: Do you prefer shopping online or in real shops?\n\nANNA, 34, teacher: «Online, definitely. I've got two small kids, so I don't have much free time. Online shopping is faster and usually cheaper, and I can compare prices on different websites in five minutes. The only problem is clothes: they often don't fit, and sending them back is annoying.»\n\nDAVID, 58, taxi driver: «I prefer real shops. I like to see and touch things before I buy them. The shop assistants in my local electronics shop know much more than any website, and if something is faulty, I can take it back the same day. It's a bit more expensive, but I think it's worth it.»\n\nLAYLO, 21, student: «Both! I usually find things in shops, try them on, and then look for a better price online. My friends say it's not fair to the shops, and maybe they're right. But I'm a student — I can't afford to pay more. The best thing about real shops for me is that shopping is a social activity: it's more fun with friends than alone at a computer.»",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Why does Anna prefer online shopping?", "options": ["She hasn't got much free time.", "She likes touching things.", "She works in a shop."], "answer": "She hasn't got much free time." },
+        { "id": "r2", "type": "choice", "prompt": "What is Anna's problem with online shopping?", "options": ["Clothes often don't fit.", "It's too expensive.", "Delivery is slow."], "answer": "Clothes often don't fit." },
+        { "id": "r3", "type": "choice", "prompt": "What does David think about the shop assistants?", "options": ["They know more than websites.", "They are rude.", "They are too young."], "answer": "They know more than websites." },
+        { "id": "r4", "type": "choice", "prompt": "Real shops are cheaper, according to David. True or false?", "options": ["True", "False"], "answer": "False", "explain": "«It's a bit more expensive, but I think it's worth it»." },
+        { "id": "r5", "type": "choice", "prompt": "What does Laylo do?", "options": ["Tries things in shops and buys them online", "Only shops online", "Only shops with friends"], "answer": "Tries things in shops and buys them online" },
+        { "id": "r6", "type": "choice", "prompt": "What does Laylo like best about real shops?", "options": ["Shopping with friends is more fun.", "Prices are better.", "Shop assistants help her."], "answer": "Shopping with friends is more fun." }
+      ]
+    },
+    {
+      "id": "a2-u07-listening-return",
+      "level": "A2",
+      "unit": 7,
+      "section": "listening",
+      "title": "I'd like to return this",
+      "titleRu": "Возврат товара",
+      "situation": "Покупатель возвращает наушники в магазин",
+      "explanation": "Слушайте, в чём проблема с товаром, что предлагает продавец и на чём сошлись. Обратите внимание на сравнительные степени при выборе другой модели.",
+      "dialogue": [
+        { "speaker": "Assistant", "text": "Hi, can I help you?" },
+        { "speaker": "Customer", "text": "Yes, I bought these headphones last week, and the left side doesn't work. I'd like a refund, please." },
+        { "speaker": "Assistant", "text": "I'm sorry about that. Have you got the receipt?" },
+        { "speaker": "Customer", "text": "Yes, here it is." },
+        { "speaker": "Assistant", "text": "Thank you. I can give you a refund, or you can exchange them for a different model." },
+        { "speaker": "Customer", "text": "What's the difference between these and the black ones?" },
+        { "speaker": "Assistant", "text": "The black ones are a bit more expensive — twenty pounds more — but the sound is much better and the battery lasts longer: thirty hours instead of twenty." },
+        { "speaker": "Customer", "text": "Are they heavier?" },
+        { "speaker": "Assistant", "text": "Slightly, but they're more comfortable, I think. You can try them." },
+        { "speaker": "Customer", "text": "Hmm, they really are better. OK, I'll exchange them and pay the difference." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What's wrong with the headphones?", "options": ["The left side doesn't work.", "They're too big.", "The battery is dead."], "answer": "The left side doesn't work." },
+        { "id": "l2", "type": "choice", "prompt": "How much more expensive are the black ones?", "options": ["£20", "£30", "£10"], "answer": "£20" },
+        { "id": "l3", "type": "gap", "prompt": "The battery of the black ones lasts ___ hours.", "answer": ["thirty", "30"] },
+        { "id": "l4", "type": "choice", "prompt": "What does the customer decide?", "options": ["To exchange them and pay more", "To get a refund", "To come back later"], "answer": "To exchange them and pay more" },
+        { "id": "l5", "type": "listen", "audio": "Have you got the receipt?", "prompt": "Что спросил продавец?", "options": ["Есть ли чек?", "Есть ли коробка?", "Есть ли карта?"], "answer": "Есть ли чек?" }
+      ]
+    },
+    {
+      "id": "a2-u07-writing-review",
+      "level": "A2",
+      "unit": 7,
+      "section": "writing",
+      "title": "A product review",
+      "titleRu": "Отзыв о покупке",
+      "situation": "Магазин просит оставить отзыв о товаре",
+      "explanation": "### Структура отзыва\n1. Заголовок-вывод: **Great value for money! / Disappointing.**\n2. Что купили и зачем: **I bought this… for…**\n3. Плюсы: **The best thing is… / It's much lighter than…**\n4. Минусы: **The only problem is… / Unfortunately…**\n5. Сравнение с другим товаром.\n6. Рекомендация: **I'd definitely recommend it. / I wouldn't recommend it.**\n\n### Полезные прилагательные\n**reliable** — надёжный, **easy to use**, **disappointing** — разочаровывающий, **good value for money**, **well-made** — качественно сделанный.",
+      "examples": [
+        "Great value for money! I bought this backpack for hiking, and it's much lighter than my old one.",
+        "The only problem is that the zip is a bit weak.",
+        "I'd definitely recommend it."
+      ],
+      "task": {
+        "prompt": "Напишите отзыв о реальной или придуманной покупке (80–100 слов): заголовок, плюсы, минусы, сравнение с другим товаром и рекомендация.",
+        "checklist": [
+          "Есть заголовок-вывод",
+          "Минимум три сравнения: -er / more / the most / as … as",
+          "Есть плюсы и минусы",
+          "Правильное написание: bigger, easier, than",
+          "Есть рекомендация"
+        ],
+        "model": "Great value for money!\n\nI bought these running shoes last month because my old ones were falling apart. They're much lighter and more comfortable than my old pair, and they look nicer too. The best thing is the price: they were in the sale, so they were 40% cheaper than in other shops. I've run about 100 kilometres in them, and they still look new. The only problem is that they're not as warm as I wanted, so they're better for summer than winter. I'd definitely recommend them."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Надёжный — это…", "options": ["reliable", "relaxing", "realistic"], "answer": "reliable" },
+        { "id": "w2", "type": "gap", "prompt": "The only ___ is that it's a bit heavy. (проблема)", "answer": "problem" },
+        { "id": "w3", "type": "order", "words": ["definitely", "I'd", "recommend", "it"], "answer": "I'd definitely recommend it", "ru": "Однозначно рекомендую" },
+        { "id": "w4", "type": "choice", "prompt": "Как сказать «цена соответствует качеству»?", "options": ["good value for money", "good money for price", "cheap quality"], "answer": "good value for money" }
+      ]
+    },
+    {
+      "id": "a2-u07-speaking-compare",
+      "level": "A2",
+      "unit": 7,
+      "section": "speaking",
+      "title": "Compare and choose",
+      "titleRu": "Сравните и выберите",
+      "situation": "Вы с другом выбираете подарок или технику",
+      "explanation": "### Сравнивать вслух\n- **The first one is cheaper, but the second one is better quality.**\n- **It's not as … as…**\n- **On the one hand…, on the other hand…** — С одной стороны…, с другой…\n\n### Принять решение\n- **I think we should go for…** — Думаю, стоит выбрать…\n- **It's worth paying a bit more.** — Стоит доплатить.\n- **Let's get the… one.**\n\n### В магазине при возврате\n- **I'd like to return this. It's faulty.**\n- **Can I exchange it for a different size / colour?**\n- **Can I get a refund?**",
+      "examples": [
+        "The red one is cheaper, but the blue one is much more comfortable.",
+        "I think we should go for the bigger one.",
+        "I'd like to return this. It doesn't fit."
+      ],
+      "task": {
+        "prompt": "Запишите две части (до 90 секунд): 1) сравните две вещи, которые хотите купить (телефоны, рюкзаки, города для отпуска) по 3–4 признакам и выберите одну; 2) верните бракованный товар в магазин.",
+        "checklist": [
+          "Не меньше четырёх сравнений",
+          "Есть as … as или not as … as",
+          "Есть решение: I think we should go for…",
+          "than звучит как /ðən/",
+          "Вежливый возврат: I'd like to return this"
+        ],
+        "seconds": 90,
+        "model": "OK, let's compare these two laptops. The silver one is cheaper — about two hundred dollars cheaper — and it's lighter, so it's better for travelling. But the black one is much faster, and the screen is bigger. The battery isn't as good as on the silver one, though. On the one hand, I don't want to spend too much; on the other hand, I use my laptop every day. I think I should go for the black one. It's worth paying a bit more.\n\nHello, I'd like to return this mouse. It's faulty — the right button doesn't work. Here's the receipt. Can I get a refund, please?"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["should", "I", "think", "we", "go for", "the blue one"], "answer": "I think we should go for the blue one", "ru": "Думаю, нам стоит взять синий" },
+        { "id": "sp2", "type": "choice", "prompt": "«Стоит доплатить» — это…", "options": ["It's worth paying a bit more.", "It costs to pay more.", "It's value more money."], "answer": "It's worth paying a bit more." },
+        { "id": "sp3", "type": "order", "words": ["return", "I'd", "this", "like", "to"], "answer": "I'd like to return this", "ru": "Я хотел бы вернуть это" },
+        { "id": "sp4", "type": "choice", "prompt": "Как сказать «с одной стороны»?", "options": ["On the one hand", "From one side", "In one hand"], "answer": "On the one hand" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "gap", "prompt": "This bag is ___ than that one. (cheap)", "answer": "cheaper" },
+    { "id": "t2", "type": "choice", "prompt": "It's the ___ expensive phone in the shop.", "options": ["most", "more", "much"], "answer": "most" },
+    { "id": "t3", "type": "choice", "prompt": "My new job is ___ than my old one.", "options": ["better", "gooder", "more good"], "answer": "better" },
+    { "id": "t4", "type": "choice", "prompt": "The film wasn't ___ good as the book.", "options": ["as", "than", "so than"], "answer": "as" },
+    { "id": "t5", "type": "choice", "prompt": "How ___ people came to the sale?", "options": ["many", "much", "little"], "answer": "many" },
+    { "id": "t6", "type": "choice", "prompt": "I haven't got ___ time today.", "options": ["much", "many", "few"], "answer": "much" },
+    { "id": "t7", "type": "gap", "prompt": "The shoes don't fit. Can I get a ___? (возврат денег)", "answer": "refund" },
+    { "id": "t8", "type": "gap", "prompt": "big → the ___", "answer": "biggest" },
+    { "id": "t9", "type": "choice", "prompt": "It's bigger ___ my old flat.", "options": ["than", "then", "that"], "answer": "than" },
+    { "id": "t10", "type": "dictation", "text": "It's cheaper than the other one." },
+    { "id": "t11", "type": "order", "words": ["worth", "It's", "it"], "answer": "It's worth it" },
+    { "id": "t12", "type": "choice", "prompt": "I can't ___ a new car. It's too expensive.", "options": ["afford", "spend", "worth"], "answer": "afford" }
+  ]
+}

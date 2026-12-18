@@ -1,0 +1,263 @@
+{
+  "level": "A1",
+  "unit": 8,
+  "title": "Weather and clothes",
+  "titleRu": "Погода и одежда",
+  "goal": "Поговорить о погоде сегодня и вчера, описать, во что вы одеты, понять прогноз и рассказать, где вы были на выходных.",
+  "lessons": [
+    {
+      "id": "a1-u08-grammar-was-were",
+      "level": "A1",
+      "unit": 8,
+      "section": "grammar",
+      "title": "Was and were: It was cold yesterday.",
+      "titleRu": "Was / were — to be в прошлом",
+      "situation": "Друг спрашивает, как прошли выходные и какая была погода",
+      "explanation": "Глагол **to be** в прошедшем времени имеет всего две формы.\n\n### Формы\n- I / he / she / it **was**\n- you / we / they **were**\n\nСравните: I **am** cold → I **was** cold. They **are** at home → They **were** at home.\n\n### Отрицание\n- It **wasn't** (was not) sunny.\n- We **weren't** (were not) at work.\n\n### Вопрос\n- **Was** it hot? — Yes, it was. / No, it wasn't.\n- **Where were** you yesterday? — I was at the beach.\n\n### Погода: it\nВ английском у погоды всегда есть подлежащее **it**:\n- **It's** cold today. Не «Is cold».\n- **It was** windy yesterday.\n- **What's the weather like?** — Какая погода?\n\n### Слова прошлого\n**yesterday** — вчера, **last night** — вчера вечером, **last weekend** — в прошлые выходные, **two days ago** — два дня назад.",
+      "examples": [
+        "It was very hot yesterday — thirty-five degrees!",
+        "Where were you last weekend? — I was in the mountains.",
+        "The shops weren't open on Sunday.",
+        "Was it cold in Moscow? — Yes, it was. It was minus twenty."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "gap", "prompt": "It ___ sunny yesterday.", "answer": "was" },
+        { "id": "g2", "type": "gap", "prompt": "We ___ at the beach last weekend.", "answer": "were" },
+        { "id": "g3", "type": "choice", "prompt": "___ you at home last night?", "options": ["Were", "Was", "Did"], "answer": "Were" },
+        { "id": "g4", "type": "choice", "prompt": "The film ___ interesting. It was boring.", "options": ["wasn't", "weren't", "didn't"], "answer": "wasn't" },
+        { "id": "g5", "type": "choice", "prompt": "Was it cold? — No, ___.", "options": ["it wasn't", "it weren't", "it isn't"], "answer": "it wasn't" },
+        { "id": "g6", "type": "choice", "prompt": "Где ошибка?", "options": ["Is very cold today.", "It's very cold today.", "It was cold yesterday."], "answer": "Is very cold today.", "explain": "Нужно подлежащее it: It's very cold." },
+        { "id": "g7", "type": "order", "words": ["were", "Where", "yesterday", "you", "?"], "answer": "Where were you yesterday ?", "ru": "Где ты был вчера?" },
+        { "id": "g8", "type": "order", "words": ["the", "What's", "like", "weather", "?"], "answer": "What's the weather like ?", "ru": "Какая погода?" },
+        { "id": "g9", "type": "gap", "prompt": "My parents ___ in Turkey two weeks ago.", "answer": "were" },
+        { "id": "g10", "type": "choice", "prompt": "I ___ tired yesterday, so I went to bed early.", "options": ["was", "were", "am"], "answer": "was" }
+      ]
+    },
+    {
+      "id": "a1-u08-vocabulary-weather-clothes",
+      "level": "A1",
+      "unit": 8,
+      "section": "vocabulary",
+      "title": "Sunny, rainy and what to wear",
+      "titleRu": "Погода, времена года и одежда",
+      "situation": "Вы собираетесь в поездку и решаете, что взять",
+      "explanation": "### Погода: существительное → прилагательное\n- sun → **sunny**, rain → **rainy**, wind → **windy**, cloud → **cloudy**, snow → **snowy**\n- It's **raining** / It's **snowing** — идёт дождь / снег прямо сейчас\n- **hot, warm, cool, cold** — жарко, тепло, прохладно, холодно\n- **degrees** — градусы: It's 20 degrees.\n\n### Времена года\n**spring, summer, autumn** (амер. fall), **winter**. Предлог — **in**: in summer, in winter.\n\n### Одежда\n- **coat** — пальто, **jacket** — куртка, **sweater / jumper** — свитер\n- **T-shirt, shirt** — рубашка, **dress** — платье, **skirt** — юбка\n- **trousers** (амер. pants), **jeans, shorts, shoes, boots** — ботинки, сапоги\n- **hat** — шапка, шляпа, **scarf** — шарф, **gloves** — перчатки, **umbrella** — зонт\n\n### Глаголы\n- **wear** — носить, быть одетым: I'm **wearing** a blue shirt.\n- **put on** — надеть, **take off** — снять",
+      "examples": [
+        "It's cold and windy. Put on your coat and a hat!",
+        "In summer it's usually hot and sunny here.",
+        "Take an umbrella. It's raining.",
+        "Today I'm wearing jeans and a grey sweater."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "gap", "prompt": "There's a lot of sun. It's ___.", "answer": "sunny" },
+        { "id": "v2", "type": "choice", "prompt": "Что взять, если идёт дождь?", "options": ["an umbrella", "sunglasses", "shorts"], "answer": "an umbrella" },
+        { "id": "v3", "type": "choice", "prompt": "In winter people wear…", "options": ["coats and gloves", "shorts and T-shirts", "swimsuits"], "answer": "coats and gloves" },
+        { "id": "v4", "type": "gap", "prompt": "It's cold. ___ on your jacket! (надень)", "answer": "Put" },
+        { "id": "v5", "type": "choice", "prompt": "Какое время года после summer?", "options": ["autumn", "spring", "winter"], "answer": "autumn" },
+        { "id": "v6", "type": "choice", "prompt": "Сейчас вы одеты в свитер. Как сказать?", "options": ["I'm wearing a sweater.", "I wear a sweater now.", "I'm dressing a sweater."], "answer": "I'm wearing a sweater." },
+        { "id": "v7", "type": "gap", "prompt": "It's 30 ___. It's very hot! (градусов)", "answer": "degrees" }
+      ],
+      "vocab": [
+        { "word": "weather", "ipa": "/ˈweðə/", "ru": "погода", "level": "A1", "tags": ["weather"], "example": "What's the weather like today?" },
+        { "word": "sunny", "ipa": "/ˈsʌni/", "ru": "солнечный", "level": "A1", "tags": ["weather"], "example": "It's sunny and warm." },
+        { "word": "rain", "ipa": "/reɪn/", "ru": "дождь; идёт дождь", "level": "A1", "tags": ["weather"], "example": "It's raining again." },
+        { "word": "snow", "ipa": "/snəʊ/", "ru": "снег; идёт снег", "level": "A1", "tags": ["weather"], "example": "Look, it's snowing!" },
+        { "word": "windy", "ipa": "/ˈwɪndi/", "ru": "ветреный", "level": "A1", "tags": ["weather"], "example": "It was very windy yesterday." },
+        { "word": "cloudy", "ipa": "/ˈklaʊdi/", "ru": "облачный", "level": "A1", "tags": ["weather"], "example": "It's cloudy, but it isn't raining." },
+        { "word": "warm", "ipa": "/wɔːm/", "ru": "тёплый", "level": "A1", "tags": ["weather"], "example": "It's warm in spring." },
+        { "word": "cold", "ipa": "/kəʊld/", "ru": "холодный", "level": "A1", "tags": ["weather"], "example": "I'm cold. Close the window." },
+        { "word": "degree", "ipa": "/dɪˈɡriː/", "ru": "градус", "level": "A1", "tags": ["weather"], "example": "It's 25 degrees." },
+        { "word": "summer", "ipa": "/ˈsʌmə/", "ru": "лето", "level": "A1", "tags": ["seasons"], "example": "We go to the sea in summer." },
+        { "word": "winter", "ipa": "/ˈwɪntə/", "ru": "зима", "level": "A1", "tags": ["seasons"], "example": "Winter here is very cold." },
+        { "word": "wear", "ipa": "/weə/", "ru": "носить (одежду)", "level": "A1", "tags": ["clothes"], "example": "I usually wear jeans." },
+        { "word": "coat", "ipa": "/kəʊt/", "ru": "пальто", "level": "A1", "tags": ["clothes"], "example": "Take your coat. It's cold." },
+        { "word": "jacket", "ipa": "/ˈdʒækɪt/", "ru": "куртка; пиджак", "level": "A1", "tags": ["clothes"], "example": "I like your jacket!" },
+        { "word": "sweater", "ipa": "/ˈswetə/", "ru": "свитер", "level": "A1", "tags": ["clothes"], "example": "A warm sweater, please." },
+        { "word": "trousers", "ipa": "/ˈtraʊzəz/", "ru": "брюки", "level": "A1", "tags": ["clothes"], "example": "These trousers are too long." },
+        { "word": "shoes", "ipa": "/ʃuːz/", "ru": "обувь, туфли", "level": "A1", "tags": ["clothes"], "example": "Take off your shoes, please." },
+        { "word": "dress", "ipa": "/dres/", "ru": "платье", "level": "A1", "tags": ["clothes"], "example": "She's wearing a red dress." },
+        { "word": "umbrella", "ipa": "/ʌmˈbrelə/", "ru": "зонт", "level": "A1", "tags": ["clothes"], "example": "Don't forget your umbrella." },
+        { "word": "yesterday", "ipa": "/ˈjestədeɪ/", "ru": "вчера", "level": "A1", "tags": ["time"], "example": "It was hot yesterday." }
+      ]
+    },
+    {
+      "id": "a1-u08-phonetics-er-or",
+      "level": "A1",
+      "unit": 8,
+      "section": "phonetics",
+      "title": "Shirt or short? /ɜː/ and /ɔː/",
+      "titleRu": "Звуки /ɜː/ и /ɔː/",
+      "situation": "Вы говорите о shirt, skirt, shorts и warm weather — и эти слова легко спутать",
+      "explanation": "В русском нет ни одного из этих звуков, поэтому их часто заменяют на «ё» и «о».\n\n### /ɜː/ — shirt, skirt, work, world, first\n- Губы почти не двигаются, рот приоткрыт, язык лежит спокойно посередине.\n- Похоже на долгий звук между «ё» и «э», без «р». Язык **не** загибается.\n- Пишется **ir, ur, er, or** (после w): sh**ir**t, t**ur**n, h**er**, w**or**k.\n\n### /ɔː/ — short, warm, sport, four, autumn\n- Губы округлены, звук долгий и глубокий, как долгое «о-о».\n- Пишется **or, ar** (после w), **au, aw, our**: sh**or**t, w**ar**m, **au**tumn, f**our**.\n\n### Пары\n- **shirt** /ʃɜːt/ — рубашка, **short** /ʃɔːt/ — короткий\n- **work** /wɜːk/ — работать, **walk** /wɔːk/ — гулять (l не читается!)\n- **firm** — **form**",
+      "examples": [
+        "Her shirt is short.",
+        "I walk to work in warm weather.",
+        "In autumn it's the first cold month."
+      ],
+      "minimalPairs": [
+        { "a": "shirt", "b": "short", "ipaA": "/ʃɜːt/", "ipaB": "/ʃɔːt/" },
+        { "a": "work", "b": "walk", "ipaA": "/wɜːk/", "ipaB": "/wɔːk/" },
+        { "a": "firm", "b": "form", "ipaA": "/fɜːm/", "ipaB": "/fɔːm/" },
+        { "a": "word", "b": "ward", "ipaA": "/wɜːd/", "ipaB": "/wɔːd/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "listen", "audio": "shirt", "prompt": "Какое слово вы услышали?", "options": ["shirt", "short"], "answer": "shirt" },
+        { "id": "p2", "type": "listen", "audio": "walk", "prompt": "Какое слово вы услышали?", "options": ["work", "walk"], "answer": "walk" },
+        { "id": "p3", "type": "choice", "prompt": "В каком слове звук /ɜː/?", "options": ["skirt", "warm", "sport"], "answer": "skirt" },
+        { "id": "p4", "type": "choice", "prompt": "В каком слове звук /ɔː/?", "options": ["autumn", "first", "turn"], "answer": "autumn" },
+        { "id": "p5", "type": "choice", "prompt": "Какая буква не читается в слове «walk»?", "options": ["l", "w", "k"], "answer": "l" },
+        { "id": "p6", "type": "listen", "audio": "I walk to work.", "prompt": "Что вы услышали?", "options": ["I walk to work.", "I work to walk.", "I walk to walk."], "answer": "I walk to work." },
+        { "id": "p7", "type": "listen", "audio": "It's warm.", "prompt": "Какая погода?", "options": ["It's warm.", "It's worm.", "It's word."], "answer": "It's warm." }
+      ]
+    },
+    {
+      "id": "a1-u08-spelling-y-adjectives",
+      "level": "A1",
+      "unit": 8,
+      "section": "spelling",
+      "title": "Sun → sunny, fog → foggy",
+      "titleRu": "Прилагательные погоды на -y",
+      "situation": "Вы пишете о погоде в сообщении или открытке",
+      "explanation": "### Обычно + y\n- rain → rain**y**, wind → wind**y**, cloud → cloud**y**, snow → snow**y**\n\n### Удвоение после короткой гласной\nЕсли слово короткое и кончается на **одна гласная + одна согласная**, согласная удваивается — как с -ing:\n- s**un** → su**nn**y, f**og** → fo**gg**y\n\n### Немая e пропадает\n- ic**e** → ic**y** (скользкий, ледяной)\n\n### Не путайте\n- **It's raining** — идёт дождь (сейчас)\n- **It's rainy** — дождливо (в целом, такая погода)\n- **rainy day** — дождливый день",
+      "examples": [
+        "It's foggy this morning — drive carefully!",
+        "Yesterday was a sunny day.",
+        "The roads are icy."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "gap", "prompt": "sun → ___", "answer": "sunny" },
+        { "id": "s2", "type": "gap", "prompt": "fog → ___", "answer": "foggy" },
+        { "id": "s3", "type": "gap", "prompt": "cloud → ___", "answer": "cloudy" },
+        { "id": "s4", "type": "gap", "prompt": "ice → ___", "answer": "icy" },
+        { "id": "s5", "type": "choice", "prompt": "Как правильно?", "options": ["windy", "windey", "winddy"], "answer": "windy" },
+        { "id": "s6", "type": "dictation", "text": "It was sunny yesterday.", "hint": "sun → удвоение n" },
+        { "id": "s7", "type": "dictation", "text": "It's cold and windy.", "hint": "Не забудьте апостроф" }
+      ]
+    },
+    {
+      "id": "a1-u08-reading-forecast",
+      "level": "A1",
+      "unit": 8,
+      "section": "reading",
+      "title": "The weekend weather forecast",
+      "titleRu": "Прогноз погоды на выходные",
+      "situation": "Вы планируете выходные и читаете прогноз в приложении",
+      "explanation": "Прогноз читают ради конкретных деталей: где, когда, сколько градусов, что надеть. Сначала посмотрите на вопросы, потом ищите названия мест и дней.",
+      "text": "WEEKEND WEATHER\n\nYesterday was a very wet day in the north, with heavy rain all afternoon. It was only 8 degrees in Glasgow.\n\nSATURDAY: The rain is moving to the east. In the morning it's cloudy in London, but in the afternoon it's sunny and warm — about 18 degrees. A great day for a picnic! In the north it's cold and windy, with some snow in the mountains. Put on a warm coat.\n\nSUNDAY: Sunny everywhere in the morning! In the afternoon it's raining again in the west, so take an umbrella if you're going out in Bristol or Cardiff. In the evening it's foggy near the sea — please drive carefully.\n\nNEXT WEEK: Cold, but dry. Don't forget your gloves in the mornings!",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "What was the weather like yesterday in the north?", "options": ["Rainy", "Sunny", "Snowy"], "answer": "Rainy" },
+        { "id": "r2", "type": "gap", "prompt": "It was ___ degrees in Glasgow yesterday.", "answer": ["8", "eight"] },
+        { "id": "r3", "type": "choice", "prompt": "When is it good to have a picnic in London?", "options": ["On Saturday afternoon", "On Saturday morning", "On Sunday evening"], "answer": "On Saturday afternoon" },
+        { "id": "r4", "type": "choice", "prompt": "Where is there snow on Saturday?", "options": ["In the mountains", "In London", "Near the sea"], "answer": "In the mountains" },
+        { "id": "r5", "type": "choice", "prompt": "You are in Cardiff on Sunday afternoon. What do you need?", "options": ["An umbrella", "Sunglasses", "Gloves"], "answer": "An umbrella" },
+        { "id": "r6", "type": "choice", "prompt": "Why must people drive carefully on Sunday evening?", "options": ["It's foggy near the sea.", "It's snowing.", "It's very windy."], "answer": "It's foggy near the sea." },
+        { "id": "r7", "type": "choice", "prompt": "What's the weather like next week?", "options": ["Cold and dry", "Warm and rainy", "Hot and sunny"], "answer": "Cold and dry" }
+      ]
+    },
+    {
+      "id": "a1-u08-listening-weekend",
+      "level": "A1",
+      "unit": 8,
+      "section": "listening",
+      "title": "How was your weekend?",
+      "titleRu": "Как прошли выходные?",
+      "situation": "Коллеги в понедельник утром рассказывают о выходных",
+      "explanation": "В диалоге много was / were. Слушайте, где был каждый человек и какая там была погода.",
+      "dialogue": [
+        { "speaker": "Olga", "text": "Morning, Dan! How was your weekend?" },
+        { "speaker": "Dan", "text": "It was great, thanks. I was at the lake with my family." },
+        { "speaker": "Olga", "text": "Lucky you! Was the weather good?" },
+        { "speaker": "Dan", "text": "On Saturday it was hot and sunny — twenty-six degrees! But on Sunday it was windy and cold." },
+        { "speaker": "Olga", "text": "Oh no. Were the kids OK?" },
+        { "speaker": "Dan", "text": "Yes, they were fine. They were in the water all day on Saturday. What about you?" },
+        { "speaker": "Olga", "text": "I was at home. It was rainy here, so I was on the sofa with a good book." },
+        { "speaker": "Dan", "text": "That sounds nice too." },
+        { "speaker": "Olga", "text": "It was! But this weekend I want to be outside." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "Where was Dan at the weekend?", "options": ["At the lake", "At home", "In the mountains"], "answer": "At the lake" },
+        { "id": "l2", "type": "choice", "prompt": "What was the weather like on Saturday?", "options": ["Hot and sunny", "Windy and cold", "Rainy"], "answer": "Hot and sunny" },
+        { "id": "l3", "type": "gap", "prompt": "On Saturday it was ___ degrees.", "answer": ["26", "twenty-six"] },
+        { "id": "l4", "type": "choice", "prompt": "Why was Olga at home?", "options": ["It was rainy.", "She was ill.", "She was at work."], "answer": "It was rainy." },
+        { "id": "l5", "type": "listen", "audio": "Lucky you!", "prompt": "Что означает эта фраза?", "options": ["Повезло тебе!", "Удачи тебе!", "Ты счастливый человек?"], "answer": "Повезло тебе!" }
+      ]
+    },
+    {
+      "id": "a1-u08-writing-holiday",
+      "level": "A1",
+      "unit": 8,
+      "section": "writing",
+      "title": "A message from a trip",
+      "titleRu": "Сообщение из поездки",
+      "situation": "Вы в поездке и пишете другу, где вы, какая погода и что на вас надето",
+      "explanation": "Это итоговое письмо уровня A1: соберите в нём всё, что умеете.\n\n### План: 6–8 предложений\n1. Приветствие и где вы: **Hi! I'm in…**\n2. Погода сейчас: **It's sunny and warm today.**\n3. Погода вчера: **Yesterday it was…** (was / were)\n4. Что есть вокруг: **There's a… There are…**\n5. Что вы делаете сейчас: **I'm sitting in a café…** (Present Continuous)\n6. Что на вас надето — по желанию: **I'm wearing…**\n7. Прощание: **See you soon! / Love,** + имя",
+      "examples": [
+        "Hi Lena! I'm in Istanbul with my sister. Today it's sunny and warm, but yesterday it was rainy and we were in museums all day.",
+        "Right now I'm sitting in a café near the sea and drinking Turkish tea."
+      ],
+      "task": {
+        "prompt": "Напишите сообщение другу из поездки (60–80 слов): где вы, какая погода сегодня и какая была вчера, что вокруг, что вы делаете прямо сейчас, что на вас надето.",
+        "checklist": [
+          "Есть was / were про вчера",
+          "Погода начинается с It",
+          "Есть there is / there are",
+          "Есть Present Continuous: I'm…ing",
+          "Прилагательные погоды на -y написаны правильно"
+        ],
+        "model": "Hi Lena! I'm in Istanbul with my sister. Today it's sunny and warm — about 22 degrees. Yesterday it was cloudy and rainy, so we were in museums all day. There are a lot of cats and beautiful old mosques here. Right now I'm sitting in a café near the sea and drinking Turkish tea. I'm wearing my new sunglasses! The food is delicious. See you next week! Love, Zarina"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как сказать «Вчера было облачно»?", "options": ["Yesterday it was cloudy.", "Yesterday was cloud.", "Yesterday it cloudy."], "answer": "Yesterday it was cloudy." },
+        { "id": "w2", "type": "gap", "prompt": "Right now I'm ___ in a café. (sit)", "answer": "sitting" },
+        { "id": "w3", "type": "order", "words": ["wearing", "I'm", "new", "my", "sunglasses"], "answer": "I'm wearing my new sunglasses", "ru": "На мне новые солнечные очки" },
+        { "id": "w4", "type": "choice", "prompt": "Как закончить сообщение другу?", "options": ["See you soon! Love, Anna", "Yours sincerely, Anna", "End. Anna"], "answer": "See you soon! Love, Anna" }
+      ]
+    },
+    {
+      "id": "a1-u08-speaking-minute",
+      "level": "A1",
+      "unit": 8,
+      "section": "speaking",
+      "title": "One minute about you: the A1 final talk",
+      "titleRu": "Итоговый рассказ уровня A1",
+      "situation": "Small talk о погоде и выходных, а затем — минута о себе",
+      "explanation": "Итог уровня A1 — **минуту рассказать о себе, семье и своём дне**. Сравните эту запись с записью из первого юнита: прогресс будет слышен.\n\n### Small talk о погоде\nВ Британии это главная безопасная тема.\n- **Lovely weather today, isn't it?** — Прекрасная погода, правда?\n- **It's freezing!** — Ужасно холодно!\n- **I hope it's sunny at the weekend.** — Надеюсь, на выходных будет солнечно.\n\n### План итогового рассказа\n1. Кто вы и откуда (юнит 1)\n2. Семья (юнит 2)\n3. Обычный день (юнит 3)\n4. Любимая еда и город (юниты 4, 6)\n5. Хобби (юнит 7)\n6. Прошлые выходные и погода (юнит 8)",
+      "examples": [
+        "Lovely weather today, isn't it? — Yes, finally! It was so cold last week.",
+        "Last weekend I was at my parents' house. It was rainy, so we were at home and cooked together."
+      ],
+      "task": {
+        "prompt": "Итоговая запись уровня A1 (60–90 секунд): расскажите о себе, семье, обычном дне, хобби и о том, где вы были в прошлые выходные и какая была погода. Потом сравните с записью из юнита 1.",
+        "checklist": [
+          "Говорил(а) минуту без долгих пауз",
+          "Есть am / is / are, Present Simple и was / were",
+          "Упомянул(а) семью, день, хобби и выходные",
+          "th, w, долгие гласные — под контролем",
+          "Звучит увереннее, чем в юните 1"
+        ],
+        "seconds": 90,
+        "model": "Hi, I'm Rustam. I'm from Dushanbe, but I live in Moscow now. I'm a frontend developer. There are four people in my family: my parents, my younger sister and me. On weekdays I get up at seven, go to work by metro and get home at about seven. In my free time I play football and I'm learning English. I love plov, but I can't cook it well. Last weekend I was at my friend's house. The weather was terrible — it was cold and rainy — so we were at home and played chess all evening. It was really fun!"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "choice", "prompt": "Коллега говорит: «Lovely weather today, isn't it?» Что ответить?", "options": ["Yes, it's beautiful!", "Yes, I am.", "No, I don't."], "answer": "Yes, it's beautiful!" },
+        { "id": "sp2", "type": "order", "words": ["was", "How", "weekend", "your", "?"], "answer": "How was your weekend ?", "ru": "Как прошли выходные?" },
+        { "id": "sp3", "type": "choice", "prompt": "«Ужасно холодно!» — это…", "options": ["It's freezing!", "It's cooling!", "It's very coldy!"], "answer": "It's freezing!" },
+        { "id": "sp4", "type": "order", "words": ["were", "Where", "you", "last", "weekend", "?"], "answer": "Where were you last weekend ?", "ru": "Где ты был в прошлые выходные?" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "gap", "prompt": "It ___ very cold yesterday.", "answer": "was" },
+    { "id": "t2", "type": "choice", "prompt": "Where ___ you last night?", "options": ["were", "was", "did"], "answer": "were" },
+    { "id": "t3", "type": "choice", "prompt": "We ___ at work on Sunday.", "options": ["weren't", "wasn't", "didn't"], "answer": "weren't" },
+    { "id": "t4", "type": "choice", "prompt": "Где ошибка?", "options": ["Is raining now.", "It's raining now.", "It was rainy yesterday."], "answer": "Is raining now." },
+    { "id": "t5", "type": "gap", "prompt": "sun → ___", "answer": "sunny" },
+    { "id": "t6", "type": "choice", "prompt": "It's raining. Take an…", "options": ["umbrella", "sunglasses", "shorts"], "answer": "umbrella" },
+    { "id": "t7", "type": "choice", "prompt": "Today I'm ___ a black jacket.", "options": ["wearing", "putting", "dressing"], "answer": "wearing" },
+    { "id": "t8", "type": "listen", "audio": "short", "prompt": "Какое слово вы услышали?", "options": ["shirt", "short"], "answer": "short" },
+    { "id": "t9", "type": "order", "words": ["weather", "What's", "like", "the", "?"], "answer": "What's the weather like ?" },
+    { "id": "t10", "type": "dictation", "text": "It was windy and cold." },
+    { "id": "t11", "type": "choice", "prompt": "Was it hot? — Yes, ___.", "options": ["it was", "it were", "it is"], "answer": "it was" },
+    { "id": "t12", "type": "gap", "prompt": "It's cold. Put ___ your coat!", "answer": "on" }
+  ]
+}

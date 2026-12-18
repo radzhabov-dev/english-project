@@ -1,0 +1,266 @@
+{
+  "level": "A1",
+  "unit": 4,
+  "title": "Food and cafés",
+  "titleRu": "Еда и кафе",
+  "goal": "Заказать еду и напитки в кафе, спросить о блюде, попросить счёт; рассказать, что вы любите есть и что нет.",
+  "lessons": [
+    {
+      "id": "a1-u04-grammar-some-any",
+      "level": "A1",
+      "unit": 4,
+      "section": "grammar",
+      "title": "A, some, any: Can I have some water, please?",
+      "titleRu": "Исчисляемые и неисчисляемые: a / some / any",
+      "situation": "Вы заказываете в кафе и составляете список покупок",
+      "explanation": "### Можно посчитать или нет?\n- **Исчисляемые**: an apple, two eggs, three sandwiches — у них есть множественное число.\n- **Неисчисляемые**: water, milk, bread, rice, coffee, tea — их нельзя посчитать «штуками», у них нет -s и нет a / an.\n\nНе «a bread», а **some bread** или **a piece of bread**. Не «breads».\n\n### Some и any\n- **some** — в утверждениях: I'd like **some** water. There are **some** eggs.\n- **any** — в отрицаниях и вопросах: We haven't got **any** milk. Have you got **any** sugar?\n- Исключение: в просьбах и предложениях — **some**: Can I have **some** tea? Would you like **some** cake?\n\n### Вежливый заказ\n- **Can I have** a coffee, **please**?\n- **I'd like** a salad. (I would like) — Я бы хотел(а)…\n- **Would you like** some dessert? — Хотите десерт?",
+      "examples": [
+        "Can I have a cheese sandwich and some orange juice, please?",
+        "I'd like some soup, please.",
+        "We haven't got any bread. Can you buy some?",
+        "Would you like some tea? — Yes, please. / No, thank you."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "I'd like ___ water, please.", "options": ["some", "a", "any"], "answer": "some", "explain": "water — неисчисляемое, в просьбе some." },
+        { "id": "g2", "type": "choice", "prompt": "Can I have ___ apple?", "options": ["an", "a", "some"], "answer": "an", "explain": "apple — исчисляемое, гласный звук → an." },
+        { "id": "g3", "type": "choice", "prompt": "We haven't got ___ milk.", "options": ["any", "some", "a"], "answer": "any", "explain": "В отрицании — any." },
+        { "id": "g4", "type": "choice", "prompt": "Have you got ___ eggs?", "options": ["any", "an", "a"], "answer": "any" },
+        { "id": "g5", "type": "choice", "prompt": "Какое слово — неисчисляемое?", "options": ["rice", "banana", "egg"], "answer": "rice" },
+        { "id": "g6", "type": "choice", "prompt": "Где ошибка?", "options": ["I'd like a bread.", "I'd like some bread.", "I'd like a sandwich."], "answer": "I'd like a bread.", "explain": "bread неисчисляемое: some bread." },
+        { "id": "g7", "type": "gap", "prompt": "___ you like some cake? (вежливое предложение)", "answer": "Would" },
+        { "id": "g8", "type": "order", "words": ["have", "Can", "coffee", "a", "I", ",", "please", "?"], "answer": "Can I have a coffee , please ?", "ru": "Можно мне кофе, пожалуйста?" },
+        { "id": "g9", "type": "gap", "prompt": "I ___ like a green salad, please. (I would = I'd)", "answer": ["'d", "would"] },
+        { "id": "g10", "type": "choice", "prompt": "Would you like some tea? — ___", "options": ["Yes, please.", "Yes, I like.", "Yes, I would like it tea."], "answer": "Yes, please." }
+      ]
+    },
+    {
+      "id": "a1-u04-vocabulary-food",
+      "level": "A1",
+      "unit": 4,
+      "section": "vocabulary",
+      "title": "On the menu",
+      "titleRu": "Еда, напитки и слова для кафе",
+      "situation": "Вы читаете меню и делаете заказ",
+      "explanation": "### Приёмы пищи и меню\n- **starter** — закуска, **main course** — основное блюдо, **dessert** — десерт\n- **the menu** — меню, **the bill** — счёт (в Америке — the check)\n\n### Еда\n- **chicken** — курица, **beef** — говядина, **fish** — рыба\n- **rice** — рис, **potatoes** — картофель, **vegetables** — овощи, **fruit** — фрукты\n- **soup** — суп, **salad** — салат, **bread** — хлеб, **cheese** — сыр\n\n### Как вам?\n- **delicious** — очень вкусно\n- **hot / spicy** — острое (hot — ещё и «горячее»)\n- **sweet** — сладкое, **salty** — солёное\n- I'm **hungry** — я голоден. I'm **thirsty** — хочу пить.\n\n### Like / don't like\n- I **love** fish. I **like** coffee. I **don't like** spicy food. I **hate** onions.",
+      "examples": [
+        "For the main course, I'd like the chicken with rice.",
+        "This soup is delicious!",
+        "I'm vegetarian. I don't eat meat or fish.",
+        "Can we have the bill, please?"
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Как попросить счёт?", "options": ["Can we have the bill, please?", "Can we have the money, please?", "Give the check."], "answer": "Can we have the bill, please?" },
+        { "id": "v2", "type": "gap", "prompt": "I'm ___. Can I have some water? (хочу пить)", "answer": "thirsty" },
+        { "id": "v3", "type": "choice", "prompt": "Cake and ice cream are…", "options": ["desserts", "starters", "drinks"], "answer": "desserts" },
+        { "id": "v4", "type": "choice", "prompt": "«Очень вкусно!» — это…", "options": ["Delicious!", "Salty!", "Hungry!"], "answer": "Delicious!" },
+        { "id": "v5", "type": "gap", "prompt": "Beef, chicken and lamb are kinds of ___. (мясо)", "answer": "meat" },
+        { "id": "v6", "type": "choice", "prompt": "Блюдо с перцем чили — это…", "options": ["spicy", "sweet", "cold"], "answer": "spicy" },
+        { "id": "v7", "type": "gap", "prompt": "I don't eat meat. I'm a ___.", "answer": "vegetarian" }
+      ],
+      "vocab": [
+        { "word": "menu", "ipa": "/ˈmenjuː/", "ru": "меню", "level": "A1", "tags": ["cafe"], "example": "Can I see the menu, please?" },
+        { "word": "the bill", "ipa": "/ðə ˈbɪl/", "ru": "счёт (в кафе)", "level": "A1", "tags": ["cafe"], "example": "Can we have the bill, please?" },
+        { "word": "order", "ipa": "/ˈɔːdə/", "ru": "заказывать; заказ", "level": "A1", "tags": ["cafe"], "example": "Are you ready to order?" },
+        { "word": "dessert", "ipa": "/dɪˈzɜːt/", "ru": "десерт", "level": "A1", "tags": ["cafe"], "example": "Would you like a dessert?" },
+        { "word": "chicken", "ipa": "/ˈtʃɪkɪn/", "ru": "курица", "level": "A1", "tags": ["food"], "example": "I'd like the chicken, please." },
+        { "word": "fish", "ipa": "/fɪʃ/", "ru": "рыба", "level": "A1", "tags": ["food"], "example": "I don't eat fish." },
+        { "word": "meat", "ipa": "/miːt/", "ru": "мясо", "level": "A1", "tags": ["food"], "example": "Do you eat meat?" },
+        { "word": "rice", "ipa": "/raɪs/", "ru": "рис", "level": "A1", "tags": ["food"], "example": "Chicken with rice, please." },
+        { "word": "vegetables", "ipa": "/ˈvedʒtəbəlz/", "ru": "овощи", "level": "A1", "tags": ["food"], "example": "I eat a lot of vegetables." },
+        { "word": "bread", "ipa": "/bred/", "ru": "хлеб", "level": "A1", "tags": ["food"], "example": "We need some bread." },
+        { "word": "cheese", "ipa": "/tʃiːz/", "ru": "сыр", "level": "A1", "tags": ["food"], "example": "A cheese sandwich, please." },
+        { "word": "soup", "ipa": "/suːp/", "ru": "суп", "level": "A1", "tags": ["food"], "example": "The soup is hot." },
+        { "word": "juice", "ipa": "/dʒuːs/", "ru": "сок", "level": "A1", "tags": ["drinks"], "example": "An orange juice, please." },
+        { "word": "water", "ipa": "/ˈwɔːtə/", "ru": "вода", "level": "A1", "tags": ["drinks"], "example": "Still or sparkling water?" },
+        { "word": "delicious", "ipa": "/dɪˈlɪʃəs/", "ru": "очень вкусный", "level": "A1", "tags": ["describing"], "example": "This cake is delicious!" },
+        { "word": "spicy", "ipa": "/ˈspaɪsi/", "ru": "острый (о еде)", "level": "A1", "tags": ["describing"], "example": "Is it spicy?" },
+        { "word": "sweet", "ipa": "/swiːt/", "ru": "сладкий", "level": "A1", "tags": ["describing"], "example": "I don't like sweet tea." },
+        { "word": "hungry", "ipa": "/ˈhʌŋɡri/", "ru": "голодный", "level": "A1", "tags": ["describing"], "example": "I'm really hungry." },
+        { "word": "thirsty", "ipa": "/ˈθɜːsti/", "ru": "испытывающий жажду", "level": "A1", "tags": ["describing"], "example": "I'm thirsty. Let's buy some water." },
+        { "word": "vegetarian", "ipa": "/ˌvedʒəˈteəriən/", "ru": "вегетарианец; вегетарианский", "level": "A1", "tags": ["food"], "example": "Have you got any vegetarian dishes?" }
+      ]
+    },
+    {
+      "id": "a1-u04-phonetics-long-short",
+      "level": "A1",
+      "unit": 4,
+      "section": "phonetics",
+      "title": "Long and short i: cheese or chips?",
+      "titleRu": "Долгий /iː/ и краткий /ɪ/",
+      "situation": "Вы заказываете еду, и важно, чтобы вас поняли правильно",
+      "explanation": "В русском нет разницы между долгим и кратким «и», а в английском она меняет смысл слова.\n\n### /iː/ — долгий, напряжённый\n- Растяните губы, как в улыбке, и тяните звук: **cheese, tea, meat, eat, beef**\n- Обычно пишется **ee, ea**, иногда **e** или **ie**.\n\n### /ɪ/ — краткий, расслабленный\n- Короткий звук, губы не растягиваются, ближе к русскому «ы/и» в слове «сидит»: **chicken, fish, milk, chips, dinner**\n- Обычно пишется **i**.\n\n### Пары, где это важно\n- **eat** /iːt/ — есть, **it** /ɪt/ — это\n- **feel** /fiːl/ — чувствовать, **fill** /fɪl/ — наполнять\n- **sheep** /ʃiːp/ — овца, **ship** /ʃɪp/ — корабль",
+      "examples": [
+        "I'd like the beef and a cup of tea.",
+        "Fish and chips with some milk, please.",
+        "Please eat it — it's delicious!"
+      ],
+      "minimalPairs": [
+        { "a": "eat", "b": "it", "ipaA": "/iːt/", "ipaB": "/ɪt/" },
+        { "a": "feel", "b": "fill", "ipaA": "/fiːl/", "ipaB": "/fɪl/" },
+        { "a": "cheap", "b": "chip", "ipaA": "/tʃiːp/", "ipaB": "/tʃɪp/" },
+        { "a": "leave", "b": "live", "ipaA": "/liːv/", "ipaB": "/lɪv/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "В каком слове долгий /iː/?", "options": ["cheese", "chicken", "milk"], "answer": "cheese" },
+        { "id": "p2", "type": "choice", "prompt": "В каком слове краткий /ɪ/?", "options": ["fish", "meat", "tea"], "answer": "fish" },
+        { "id": "p3", "type": "listen", "audio": "eat", "prompt": "Какое слово вы услышали?", "options": ["eat", "it"], "answer": "eat" },
+        { "id": "p4", "type": "listen", "audio": "live", "prompt": "Какое слово вы услышали?", "options": ["leave", "live"], "answer": "live" },
+        { "id": "p5", "type": "listen", "audio": "cheap", "prompt": "Какое слово вы услышали?", "options": ["cheap", "chip"], "answer": "cheap", "explain": "cheap — дешёвый, долгий /iː/." },
+        { "id": "p6", "type": "choice", "prompt": "Как обычно пишется долгий /iː/?", "options": ["ee или ea", "i", "y"], "answer": "ee или ea" },
+        { "id": "p7", "type": "listen", "audio": "Can I have some cheese, please?", "prompt": "Что просят?", "options": ["cheese", "chips", "chicken"], "answer": "cheese" }
+      ]
+    },
+    {
+      "id": "a1-u04-spelling-silent-e",
+      "level": "A1",
+      "unit": 4,
+      "section": "spelling",
+      "title": "Magic e: cake, rice, home",
+      "titleRu": "Немая e на конце слова",
+      "situation": "Вы пишете список продуктов и меню для домашнего ужина",
+      "explanation": "Буква **e** в конце слова обычно **не читается**, но меняет звучание гласной перед ней: гласная начинает звучать «как в алфавите».\n\n### Пары без e и с e\n- **a**: hat /æ/ → hat**e** /eɪ/; c**a**ke, pl**a**te, m**a**ke\n- **i**: kit /ɪ/ → kit**e** /aɪ/; r**i**ce, l**i**me, l**i**ke\n- **o**: not /ɒ/ → not**e** /əʊ/; h**o**me, ph**o**ne\n- **u**: cut /ʌ/ → cut**e** /juː/; t**u**be\n\n### Зачем это знать\n- Если слышите долгую «алфавитную» гласную в коротком слове — скорее всего, в конце пишется **e**: rice, cake, wine.\n- При добавлении **-ing** немая e пропадает: make → **making**, bake → **baking**.",
+      "examples": [
+        "I'd like a cup of tea and a piece of cake.",
+        "Rice with lime and some white wine.",
+        "She's making a cake at home."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как пишется «торт»?", "options": ["cake", "cak", "caik"], "answer": "cake" },
+        { "id": "s2", "type": "choice", "prompt": "Как пишется «рис»?", "options": ["rice", "rise", "ris"], "answer": "rice" },
+        { "id": "s3", "type": "choice", "prompt": "В каком слове буква a звучит /eɪ/, как в алфавите?", "options": ["plate", "apple", "salad"], "answer": "plate" },
+        { "id": "s4", "type": "gap", "prompt": "make → ___ (форма с -ing)", "answer": "making", "explain": "Немая e пропадает перед -ing." },
+        { "id": "s5", "type": "dictation", "text": "I like rice and fish.", "hint": "rice — с немой e" },
+        { "id": "s6", "type": "dictation", "text": "Can I have some cake?", "hint": "Вопрос, в конце ?" },
+        { "id": "s7", "type": "gap", "prompt": "Let's eat at ___ tonight. (дома)", "answer": "home" }
+      ]
+    },
+    {
+      "id": "a1-u04-reading-menu",
+      "level": "A1",
+      "unit": 4,
+      "section": "reading",
+      "title": "The Garden Café menu",
+      "titleRu": "Меню кафе",
+      "situation": "Вы с другом выбираете, что заказать, и читаете меню",
+      "explanation": "Меню не читают подряд: в нём ищут нужное. Сначала посмотрите на вопрос, потом найдите в меню нужный раздел и цену.",
+      "text": "THE GARDEN CAFÉ — open every day from 8 a.m. to 10 p.m.\n\nBREAKFAST (until 11 a.m.)\nTwo eggs with toast — £5\nPorridge with fruit and honey — £4 (v)\n\nSTARTERS\nTomato soup with bread — £4.50 (v)\nGreek salad with cheese and olives — £6 (v)\n\nMAIN COURSES\nChicken with rice and vegetables — £11\nFish and chips — £12\nMushroom pasta — £9.50 (v)\nBeef burger with potatoes — £13 (spicy sauce: ask us!)\n\nDESSERTS\nApple cake with ice cream — £5\nChocolate cake — £5.50\n\nDRINKS\nTea or coffee — £2.50\nFresh orange juice — £3.50\nWater — free!\n\n(v) = vegetarian. Children's menu: ask your waiter.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Can you have breakfast at 12 o'clock?", "options": ["No, breakfast is until 11.", "Yes, every day.", "Only on Sundays."], "answer": "No, breakfast is until 11." },
+        { "id": "r2", "type": "choice", "prompt": "Which main course is vegetarian?", "options": ["Mushroom pasta", "Fish and chips", "Beef burger"], "answer": "Mushroom pasta" },
+        { "id": "r3", "type": "choice", "prompt": "How much is the fish and chips?", "options": ["£12", "£11", "£13"], "answer": "£12" },
+        { "id": "r4", "type": "choice", "prompt": "Which dish can be spicy?", "options": ["The beef burger", "The tomato soup", "The Greek salad"], "answer": "The beef burger" },
+        { "id": "r5", "type": "choice", "prompt": "How much is the water?", "options": ["It's free.", "£2.50", "£3.50"], "answer": "It's free." },
+        { "id": "r6", "type": "gap", "prompt": "The café closes at ___ p.m.", "answer": ["10", "ten"] },
+        { "id": "r7", "type": "choice", "prompt": "You want a dessert with ice cream. What do you order?", "options": ["Apple cake", "Chocolate cake", "Porridge"], "answer": "Apple cake" }
+      ]
+    },
+    {
+      "id": "a1-u04-listening-order",
+      "level": "A1",
+      "unit": 4,
+      "section": "listening",
+      "title": "Are you ready to order?",
+      "titleRu": "Заказ в кафе",
+      "situation": "Двое друзей обедают в кафе, официант принимает заказ",
+      "explanation": "Слушайте, что заказывает каждый человек. Официанты говорят стандартными фразами — их стоит запомнить целиком: Are you ready to order? Anything to drink? Anything else?",
+      "dialogue": [
+        { "speaker": "Waiter", "text": "Hello! Are you ready to order?" },
+        { "speaker": "Dina", "text": "Yes, I think so. Can I have the tomato soup, please?" },
+        { "speaker": "Waiter", "text": "Of course. And for you, sir?" },
+        { "speaker": "Ben", "text": "Is the chicken spicy?" },
+        { "speaker": "Waiter", "text": "No, it isn't. It comes with rice and vegetables." },
+        { "speaker": "Ben", "text": "Great, I'd like the chicken, then." },
+        { "speaker": "Waiter", "text": "Anything to drink?" },
+        { "speaker": "Dina", "text": "An orange juice for me, please." },
+        { "speaker": "Ben", "text": "And just some water for me." },
+        { "speaker": "Waiter", "text": "Anything else?" },
+        { "speaker": "Dina", "text": "No, that's all, thank you." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What does Dina order to eat?", "options": ["Tomato soup", "Chicken", "Fish and chips"], "answer": "Tomato soup" },
+        { "id": "l2", "type": "choice", "prompt": "Is the chicken spicy?", "options": ["No, it isn't.", "Yes, very.", "A little."], "answer": "No, it isn't." },
+        { "id": "l3", "type": "choice", "prompt": "What comes with the chicken?", "options": ["Rice and vegetables", "Chips", "Bread"], "answer": "Rice and vegetables" },
+        { "id": "l4", "type": "choice", "prompt": "What does Ben drink?", "options": ["Water", "Orange juice", "Coffee"], "answer": "Water" },
+        { "id": "l5", "type": "listen", "audio": "Anything else?", "prompt": "Что спросил официант в конце?", "options": ["Anything else?", "Anything to eat?", "Is that all?"], "answer": "Anything else?", "explain": "Anything else? — Что-нибудь ещё?" }
+      ]
+    },
+    {
+      "id": "a1-u04-writing-dinner",
+      "level": "A1",
+      "unit": 4,
+      "section": "writing",
+      "title": "Dinner invitation and a shopping list",
+      "titleRu": "Приглашение на ужин и список покупок",
+      "situation": "Вы зовёте друзей на ужин и просите соседа по квартире купить продукты",
+      "explanation": "### Приглашение\n- **Would you like to come for dinner on Saturday?** — Хочешь прийти на ужин в субботу?\n- **I'm making…** — Я готовлю…\n- **Do you eat meat?** — уточнить заранее, это вежливо.\n\n### Список покупок\nПишут с количеством: **a kilo of** rice, **a bottle of** water, **a loaf of** bread, **six** eggs, **some** cheese.\n\n### Просьба\n- **Can you buy…, please?** / **Could you get…?**\n- **We need…** — Нам нужно…\n- **We haven't got any…** — У нас закончился…",
+      "examples": [
+        "Hi Sara! Would you like to come for dinner on Saturday at 7? I'm making plov!",
+        "Can you buy some bread and six eggs, please? We haven't got any milk."
+      ],
+      "task": {
+        "prompt": "Напишите 1) приглашение другу на ужин (день, время, что готовите, вопрос о еде) и 2) сообщение соседу со списком из 4–5 продуктов. Всего 50–70 слов.",
+        "checklist": [
+          "Есть Would you like…?",
+          "some / any использованы правильно",
+          "Неисчисляемые без -s и без a: bread, milk, rice",
+          "Есть количество: a bottle of, a kilo of…",
+          "Вежливое please"
+        ],
+        "model": "Hi Sara! Would you like to come for dinner on Saturday at seven? I'm making plov and a big salad. Do you eat meat? Tell me!\n\nHi Max! Can you go to the shop, please? We need a kilo of rice, some carrots, six eggs and a bottle of water. We haven't got any bread, so please buy a loaf too. Thanks!"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как попросить купить хлеб?", "options": ["Can you buy some bread, please?", "Buy a bread.", "Can you buy breads?"], "answer": "Can you buy some bread, please?" },
+        { "id": "w2", "type": "gap", "prompt": "a ___ of water (бутылка)", "answer": "bottle" },
+        { "id": "w3", "type": "order", "words": ["like", "you", "Would", "to", "come", "dinner", "for", "?"], "answer": "Would you like to come for dinner ?", "ru": "Хочешь прийти на ужин?" },
+        { "id": "w4", "type": "choice", "prompt": "We haven't got ___ eggs.", "options": ["any", "some", "an"], "answer": "any" }
+      ]
+    },
+    {
+      "id": "a1-u04-speaking-order",
+      "level": "A1",
+      "unit": 4,
+      "section": "speaking",
+      "title": "Order food and talk about what you like",
+      "titleRu": "Сделайте заказ и расскажите о любимой еде",
+      "situation": "В кафе за границей и в разговоре о еде",
+      "explanation": "Две задачи: сделать заказ от начала до конца и рассказать, что вы любите есть.\n\n### Заказ — полный сценарий\n1. **Can I see the menu, please?**\n2. **What do you recommend?** — Что посоветуете?\n3. **I'd like… / Can I have…, please?**\n4. **Is it spicy? / Is there meat in it?**\n5. **Can we have the bill, please?** / **Can I pay by card?**\n\n### Рассказ о любимой еде\n- **My favourite food is…** — Моя любимая еда…\n- **I love… but I don't like…**\n- **In my country, people often eat…** — В моей стране часто едят…",
+      "examples": [
+        "What do you recommend? — The fish is very good today.",
+        "My favourite food is plov. My mum makes it every Friday.",
+        "Can I pay by card?"
+      ],
+      "task": {
+        "prompt": "Запишите две части (до 60 секунд): 1) сыграйте гостя кафе — попросите меню, спросите совет, закажите блюдо и напиток, попросите счёт; 2) расскажите о любимой еде и о еде вашей страны.",
+        "checklist": [
+          "Использовал(а) Can I have…? или I'd like…",
+          "Сказал(а) please и thank you",
+          "Задал(а) вопрос о блюде",
+          "Попросил(а) счёт",
+          "Долгий /iː/ в cheese, tea, meat"
+        ],
+        "seconds": 60,
+        "model": "Hello! Can I see the menu, please? Thank you. What do you recommend? The chicken? Is it spicy? OK, I'd like the chicken with rice and a green tea, please. … Can we have the bill, please? Can I pay by card? Thank you!\n\nMy favourite food is plov. In my country, people often eat it at weddings and on Fridays. I love fruit, but I don't like very sweet desserts."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["you", "What", "recommend", "do", "?"], "answer": "What do you recommend ?", "ru": "Что посоветуете?" },
+        { "id": "sp2", "type": "choice", "prompt": "Как спросить, можно ли оплатить картой?", "options": ["Can I pay by card?", "Can I pay with a card money?", "Card is OK?"], "answer": "Can I pay by card?" },
+        { "id": "sp3", "type": "order", "words": ["food", "My", "is", "favourite", "pizza"], "answer": "My favourite food is pizza", "ru": "Моя любимая еда — пицца" },
+        { "id": "sp4", "type": "choice", "prompt": "Официант: «Anything else?» Вам больше ничего не нужно. Что ответить?", "options": ["No, that's all, thank you.", "No, I'm not.", "Nothing else, give the bill."], "answer": "No, that's all, thank you." }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "Can I have ___ water, please?", "options": ["some", "a", "any"], "answer": "some" },
+    { "id": "t2", "type": "choice", "prompt": "We haven't got ___ bread.", "options": ["any", "some", "a"], "answer": "any" },
+    { "id": "t3", "type": "choice", "prompt": "Где ошибка?", "options": ["I'd like two breads.", "I'd like two eggs.", "I'd like some rice."], "answer": "I'd like two breads." },
+    { "id": "t4", "type": "gap", "prompt": "___ you like some dessert?", "answer": "Would" },
+    { "id": "t5", "type": "choice", "prompt": "Как попросить счёт?", "options": ["Can we have the bill, please?", "Give us money, please.", "Where is the menu?"], "answer": "Can we have the bill, please?" },
+    { "id": "t6", "type": "gap", "prompt": "I'm ___. Let's have lunch! (голоден)", "answer": "hungry" },
+    { "id": "t7", "type": "listen", "audio": "cheap", "prompt": "Какое слово вы услышали?", "options": ["cheap", "chip"], "answer": "cheap" },
+    { "id": "t8", "type": "gap", "prompt": "bake → ___ (форма с -ing)", "answer": "baking" },
+    { "id": "t9", "type": "order", "words": ["like", "I'd", "chicken", "the", ",", "please"], "answer": "I'd like the chicken , please" },
+    { "id": "t10", "type": "dictation", "text": "Is the soup spicy?" },
+    { "id": "t11", "type": "choice", "prompt": "Would you like some tea? — No, ___.", "options": ["thank you", "I wouldn't like", "I don't"], "answer": "thank you" },
+    { "id": "t12", "type": "choice", "prompt": "Какое слово — неисчисляемое?", "options": ["milk", "sandwich", "apple"], "answer": "milk" }
+  ]
+}

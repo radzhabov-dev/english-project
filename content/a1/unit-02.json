@@ -1,0 +1,268 @@
+{
+  "level": "A1",
+  "unit": 2,
+  "title": "Family and friends",
+  "titleRu": "Семья и друзья",
+  "goal": "Рассказать о своей семье и друзьях: кто они, сколько им лет, чем занимаются и как выглядят; показать фото и ответить на вопросы.",
+  "lessons": [
+    {
+      "id": "a1-u02-grammar-have-got",
+      "level": "A1",
+      "unit": 2,
+      "section": "grammar",
+      "title": "Have got and possessives: I've got a sister. Her name's Mila.",
+      "titleRu": "Have got, притяжательные слова и 's",
+      "situation": "Вы показываете фото семьи новому знакомому",
+      "explanation": "### Have got — «у меня есть»\nВ русском «у меня есть сестра», в английском «я имею сестру»: **I've got a sister.**\n- **I / you / we / they have got** → I've got, they've got\n- **he / she / it has got** → he's got, she's got\n\nОтрицание: **I haven't got** a car. / She **hasn't got** a brother.\nВопрос: **Have** you **got** any children? — Yes, I have. / No, I haven't.\n\nВ американском английском чаще говорят **I have / Do you have…?** — это тоже правильно.\n\n### Чей? Притяжательные слова\n- I → **my**, you → **your**, he → **his**, she → **her**, we → **our**, they → **their**\n- **his** — его, **her** — её. Русскоязычные их часто путают: «Anna and his brother» — ошибка, нужно **her brother**.\n\n### 's — «принадлежит кому-то»\n- **Tom's** car — машина Тома\n- my **sister's** name — имя моей сестры\n- **my parents'** house — дом моих родителей (у слова на -s ставим только апостроф)\n\nНе путайте: **he's** = he is / he has, а **his** — «его».",
+      "examples": [
+        "I've got two brothers and a sister.",
+        "My sister's name is Mila. She's got a little son.",
+        "Have you got any children? — No, I haven't.",
+        "This is Tom and his wife, Kate.",
+        "We're at my parents' house."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "gap", "prompt": "I ___ got a brother. (есть)", "answer": ["have", "'ve"], "explain": "I + have got." },
+        { "id": "g2", "type": "gap", "prompt": "My friend Lena ___ got two cats.", "answer": ["has", "'s"], "hint": "she → ?", "explain": "С he / she / it — has got." },
+        { "id": "g3", "type": "choice", "prompt": "___ you got a car?", "options": ["Have", "Has", "Are"], "answer": "Have", "explain": "Вопрос: Have + you + got." },
+        { "id": "g4", "type": "choice", "prompt": "Anna is here with ___ husband.", "options": ["her", "his", "their"], "answer": "her", "explain": "Anna — она, значит her." },
+        { "id": "g5", "type": "choice", "prompt": "Marco and ___ sister are from Milan.", "options": ["his", "her", "he's"], "answer": "his", "explain": "Marco — он, значит his." },
+        { "id": "g6", "type": "choice", "prompt": "This is ___ bike. (велосипед Тома)", "options": ["Tom's", "Toms", "Tom is"], "answer": "Tom's" },
+        { "id": "g7", "type": "gap", "prompt": "She ___ got any children. (отрицание)", "answer": ["hasn't", "has not"], "explain": "She + has not got → hasn't got." },
+        { "id": "g8", "type": "order", "words": ["got", "any", "Have", "you", "sisters", "?"], "answer": "Have you got any sisters ?", "ru": "У тебя есть сёстры?" },
+        { "id": "g9", "type": "choice", "prompt": "Have you got a dog? — Yes, ___.", "options": ["I have", "I've", "I got"], "answer": "I have", "explain": "Короткий ответ без сокращения: Yes, I have." },
+        { "id": "g10", "type": "choice", "prompt": "Где ошибка?", "options": ["Our flat is small.", "They've got a big house.", "We are love our parents."], "answer": "We are love our parents.", "explain": "Лишнее are: We love our parents." }
+      ]
+    },
+    {
+      "id": "a1-u02-vocabulary-family",
+      "level": "A1",
+      "unit": 2,
+      "section": "vocabulary",
+      "title": "Mum, dad and the rest",
+      "titleRu": "Члены семьи, возраст и внешность",
+      "situation": "Рассказ о семье за чашкой чая",
+      "explanation": "### Семья парами\n- **mother / father** (разговорно **mum / dad**) — **parents**\n- **son / daughter** — **children** (одного ребёнка — **child**)\n- **brother / sister**, **husband / wife**\n- **grandmother / grandfather** — бабушка / дедушка\n- **aunt / uncle / cousin** — тётя / дядя / двоюродный брат или сестра\n\n### Возраст: be, а не have\n- She **is** 30. / She's thirty **years old**. Не «She has 30».\n- How old **is** your brother?\n\n### Внешность и характер\n- **tall / short**, **young / old**\n- **friendly** — дружелюбный, **funny** — смешной, весёлый, **kind** — добрый\n- Прилагательное стоит **перед** существительным: a **kind** man, my **younger** sister.",
+      "examples": [
+        "I've got one daughter. She's five.",
+        "My grandparents live in a village.",
+        "My uncle is tall and very funny.",
+        "How old is your son? — He's twelve."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Your mother's sister is your…", "options": ["aunt", "cousin", "niece"], "answer": "aunt" },
+        { "id": "v2", "type": "gap", "prompt": "My father's father is my ___.", "answer": "grandfather" },
+        { "id": "v3", "type": "choice", "prompt": "Как сказать «Ему 20 лет»?", "options": ["He's 20.", "He has 20.", "He have 20 years."], "answer": "He's 20.", "explain": "Возраст — через be: He is 20." },
+        { "id": "v4", "type": "gap", "prompt": "One child, two ___.", "answer": "children", "explain": "child → children: особое множественное число." },
+        { "id": "v5", "type": "choice", "prompt": "My sister always helps people. She's very…", "options": ["kind", "tall", "old"], "answer": "kind" },
+        { "id": "v6", "type": "gap", "prompt": "My mum and dad are my ___.", "answer": "parents" },
+        { "id": "v7", "type": "choice", "prompt": "Какой порядок слов правильный?", "options": ["a friendly man", "a man friendly", "friendly a man"], "answer": "a friendly man", "explain": "Прилагательное — перед существительным." }
+      ],
+      "vocab": [
+        { "word": "mother", "ipa": "/ˈmʌðə/", "ru": "мать", "level": "A1", "tags": ["family"], "example": "My mother is a doctor." },
+        { "word": "father", "ipa": "/ˈfɑːðə/", "ru": "отец", "level": "A1", "tags": ["family"], "example": "My father works in a bank." },
+        { "word": "parents", "ipa": "/ˈpeərənts/", "ru": "родители", "level": "A1", "tags": ["family"], "example": "My parents live in Khujand." },
+        { "word": "brother", "ipa": "/ˈbrʌðə/", "ru": "брат", "level": "A1", "tags": ["family"], "example": "I've got an older brother." },
+        { "word": "sister", "ipa": "/ˈsɪstə/", "ru": "сестра", "level": "A1", "tags": ["family"], "example": "My sister is a student." },
+        { "word": "son", "ipa": "/sʌn/", "ru": "сын", "level": "A1", "tags": ["family"], "example": "Their son is three." },
+        { "word": "daughter", "ipa": "/ˈdɔːtə/", "ru": "дочь", "level": "A1", "tags": ["family"], "example": "She's got two daughters." },
+        { "word": "child", "ipa": "/tʃaɪld/", "ru": "ребёнок (мн. children)", "level": "A1", "tags": ["family"], "example": "Have you got any children?" },
+        { "word": "husband", "ipa": "/ˈhʌzbənd/", "ru": "муж", "level": "A1", "tags": ["family"], "example": "Her husband is a chef." },
+        { "word": "wife", "ipa": "/waɪf/", "ru": "жена", "level": "A1", "tags": ["family"], "example": "This is my wife, Aliya." },
+        { "word": "grandmother", "ipa": "/ˈɡrænmʌðə/", "ru": "бабушка", "level": "A1", "tags": ["family"], "example": "My grandmother makes great bread." },
+        { "word": "uncle", "ipa": "/ˈʌŋkəl/", "ru": "дядя", "level": "A1", "tags": ["family"], "example": "My uncle lives in Kazan." },
+        { "word": "aunt", "ipa": "/ɑːnt/", "ru": "тётя", "level": "A1", "tags": ["family"], "example": "My aunt is very funny." },
+        { "word": "cousin", "ipa": "/ˈkʌzən/", "ru": "двоюродный брат / сестра", "level": "A1", "tags": ["family"], "example": "My cousin is my best friend." },
+        { "word": "old", "ipa": "/əʊld/", "ru": "старый; (сколько) лет", "level": "A1", "tags": ["describing"], "example": "How old are you?" },
+        { "word": "young", "ipa": "/jʌŋ/", "ru": "молодой", "level": "A1", "tags": ["describing"], "example": "My parents are quite young." },
+        { "word": "tall", "ipa": "/tɔːl/", "ru": "высокий (о человеке)", "level": "A1", "tags": ["describing"], "example": "My brother is very tall." },
+        { "word": "kind", "ipa": "/kaɪnd/", "ru": "добрый", "level": "A1", "tags": ["describing"], "example": "She's a kind woman." },
+        { "word": "funny", "ipa": "/ˈfʌni/", "ru": "смешной, весёлый", "level": "A1", "tags": ["describing"], "example": "My dad is really funny." },
+        { "word": "friendly", "ipa": "/ˈfrendli/", "ru": "дружелюбный", "level": "A1", "tags": ["describing"], "example": "Our neighbours are friendly." }
+      ]
+    },
+    {
+      "id": "a1-u02-phonetics-th",
+      "level": "A1",
+      "unit": 2,
+      "section": "phonetics",
+      "title": "The th sounds: mother, three",
+      "titleRu": "Звуки th: /ð/ и /θ/",
+      "situation": "Вы говорите mother, brother, father и three — и хотите, чтобы вас поняли",
+      "explanation": "В русском нет звуков **th**, поэтому их заменяют на «з», «с», «д» или «ф». Носители поймут, но акцент будет сильным. Хорошая новость: это легко поставить.\n\n### Как произносить\n1. Кончик языка — **между зубами** или касается края верхних зубов.\n2. Выдыхайте воздух через щель между языком и зубами.\n3. Язык не прячьте: в зеркале его должно быть видно.\n\n### Два варианта\n- **/ð/** — звонкий, с голосом: **the, this, mother, brother, father, they**\n- **/θ/** — глухой, только воздух: **three, think, thanks, birthday, month**\n\n### Типичные замены\n- three → «фри» или «сри»: звучит как **free** или **tree**\n- they → «зэй» или «дэй»: звучит как **day**\n\nТренируйтесь на парах ниже: сначала слушайте, потом повторяйте вслух.",
+      "examples": [
+        "My mother and father are there.",
+        "Thank you. This is my brother.",
+        "My birthday is on the third of May."
+      ],
+      "minimalPairs": [
+        { "a": "three", "b": "tree", "ipaA": "/θriː/", "ipaB": "/triː/" },
+        { "a": "think", "b": "sink", "ipaA": "/θɪŋk/", "ipaB": "/sɪŋk/" },
+        { "a": "they", "b": "day", "ipaA": "/ðeɪ/", "ipaB": "/deɪ/" },
+        { "a": "thin", "b": "fin", "ipaA": "/θɪn/", "ipaB": "/fɪn/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Где th звонкий /ð/?", "options": ["brother", "three", "month"], "answer": "brother" },
+        { "id": "p2", "type": "choice", "prompt": "Где th глухой /θ/?", "options": ["thanks", "this", "father"], "answer": "thanks" },
+        { "id": "p3", "type": "listen", "audio": "three", "prompt": "Какое слово вы услышали?", "options": ["three", "tree", "free"], "answer": "three" },
+        { "id": "p4", "type": "listen", "audio": "day", "prompt": "Какое слово вы услышали?", "options": ["they", "day"], "answer": "day", "explain": "day — с /d/, they — с /ð/." },
+        { "id": "p5", "type": "listen", "audio": "think", "prompt": "Какое слово вы услышали?", "options": ["think", "sink", "pink"], "answer": "think" },
+        { "id": "p6", "type": "choice", "prompt": "Где должен быть язык при звуке th?", "options": ["Между зубами", "За верхними зубами, как для «т»", "Внизу, у нижних зубов"], "answer": "Между зубами" },
+        { "id": "p7", "type": "listen", "audio": "My mother and my brother.", "prompt": "Что вы услышали?", "options": ["My mother and my brother.", "My mother and my sister.", "My father and my brother."], "answer": "My mother and my brother." }
+      ]
+    },
+    {
+      "id": "a1-u02-spelling-plurals",
+      "level": "A1",
+      "unit": 2,
+      "section": "spelling",
+      "title": "Plurals: -s, -es, -ies",
+      "titleRu": "Множественное число на письме",
+      "situation": "Пишете, сколько у вас братьев, детей и друзей",
+      "explanation": "### Обычно: + s\n- brother → brother**s**, friend → friend**s**, cat → cat**s**\n\n### После s, ss, sh, ch, x: + es\n- bus → bus**es**, class → class**es**, watch → watch**es**, box → box**es**\n\n### Согласная + y → ies\n- family → famil**ies**, baby → bab**ies**, city → cit**ies**\n- Но гласная + y → просто s: boy → boy**s**, day → day**s**\n\n### Особые слова — запомнить\n- child → **children**, man → **men**, woman → **women**, person → **people**\n- wife → **wives**, life → **lives**",
+      "examples": [
+        "I've got two brothers and three cousins.",
+        "Our families are big.",
+        "There are ten people in the photo.",
+        "My sister has got two babies — twins!"
+      ],
+      "exercises": [
+        { "id": "s1", "type": "gap", "prompt": "one family — two ___", "answer": "families", "explain": "Согласная + y → ies." },
+        { "id": "s2", "type": "gap", "prompt": "one boy — three ___", "answer": "boys", "explain": "Гласная + y → просто s." },
+        { "id": "s3", "type": "gap", "prompt": "one woman — two ___", "answer": "women" },
+        { "id": "s4", "type": "choice", "prompt": "Как правильно?", "options": ["two watches", "two watchs", "two watchies"], "answer": "two watches", "explain": "После ch добавляем es." },
+        { "id": "s5", "type": "dictation", "text": "I've got two sisters.", "hint": "Четыре слова и точка" },
+        { "id": "s6", "type": "dictation", "text": "My children are at school.", "hint": "children — особая форма" },
+        { "id": "s7", "type": "choice", "prompt": "one person — two…", "options": ["people", "persons", "peoples"], "answer": "people" }
+      ]
+    },
+    {
+      "id": "a1-u02-reading-photo",
+      "level": "A1",
+      "unit": 2,
+      "section": "reading",
+      "title": "A family photo",
+      "titleRu": "Подпись к семейному фото",
+      "situation": "Друг прислал фото с праздника и рассказывает, кто на нём",
+      "explanation": "Сначала прочитайте текст целиком и попробуйте нарисовать в голове фото: кто где стоит. Потом ответьте на вопросы. Ищите в тексте ключевые слова из вопроса — ответ обычно рядом.",
+      "text": "Hi Kate! Here's the photo from my grandmother's birthday. She's 80 now! She's the woman in the middle with the flowers. On the left are my parents. My dad is the tall man with glasses. He's a taxi driver, and he's very funny. My mum is next to him. She's a nurse.\n\nOn the right is my brother Timur with his wife, Zarina, and their two children. Their son, Azim, is six and their daughter is only one. I haven't got any children, but I love my nephew and niece!\n\nThe young man at the back is my cousin Daler. He's a student in Moscow and he's here for the weekend. And the cat on the sofa? That's Bars, our family's favourite.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Whose birthday is it?", "options": ["The grandmother's", "Timur's", "Azim's"], "answer": "The grandmother's" },
+        { "id": "r2", "type": "gap", "prompt": "The grandmother is ___ years old.", "answer": ["80", "eighty"] },
+        { "id": "r3", "type": "choice", "prompt": "What is the dad's job?", "options": ["He's a taxi driver.", "He's a nurse.", "He's a student."], "answer": "He's a taxi driver." },
+        { "id": "r4", "type": "choice", "prompt": "Who is Zarina?", "options": ["Timur's wife", "The writer's sister", "Daler's mother"], "answer": "Timur's wife" },
+        { "id": "r5", "type": "choice", "prompt": "The writer has got two children. True or false?", "options": ["True", "False"], "answer": "False", "explain": "«I haven't got any children»." },
+        { "id": "r6", "type": "choice", "prompt": "Where does Daler study?", "options": ["In Moscow", "In Dushanbe", "The text doesn't say."], "answer": "In Moscow" },
+        { "id": "r7", "type": "choice", "prompt": "Who is Bars?", "options": ["A cat", "A cousin", "A dog"], "answer": "A cat" }
+      ]
+    },
+    {
+      "id": "a1-u02-listening-photos",
+      "level": "A1",
+      "unit": 2,
+      "section": "listening",
+      "title": "Who's that?",
+      "titleRu": "Кто это на фото?",
+      "situation": "Коллеги на перерыве показывают друг другу фото в телефоне",
+      "explanation": "Прослушайте диалог. Обращайте внимание на числа и на слова семьи: brother, sister, son. Если с первого раза непонятно — включите текст.",
+      "dialogue": [
+        { "speaker": "Nina", "text": "Is that your family?" },
+        { "speaker": "Sam", "text": "Yes, it's from our holiday. That's my wife, Laura." },
+        { "speaker": "Nina", "text": "She's beautiful! And who are the boys?" },
+        { "speaker": "Sam", "text": "They're our sons, Leo and Max. Leo is nine and Max is six." },
+        { "speaker": "Nina", "text": "They look like you! Have you got any brothers or sisters?" },
+        { "speaker": "Sam", "text": "I've got one sister. She lives in Canada with her husband." },
+        { "speaker": "Nina", "text": "Oh, nice. I haven't got any brothers or sisters. I'm an only child." },
+        { "speaker": "Sam", "text": "Really? And what about your parents?" },
+        { "speaker": "Nina", "text": "They live near me. My mum is a teacher, and my dad is retired." },
+        { "speaker": "Sam", "text": "That's great. Family is important." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What's the name of Sam's wife?", "options": ["Laura", "Nina", "Lena"], "answer": "Laura" },
+        { "id": "l2", "type": "choice", "prompt": "How old is Max?", "options": ["Six", "Nine", "Sixteen"], "answer": "Six" },
+        { "id": "l3", "type": "choice", "prompt": "Where does Sam's sister live?", "options": ["In Canada", "Near Sam", "In the USA"], "answer": "In Canada" },
+        { "id": "l4", "type": "choice", "prompt": "What does «I'm an only child» mean?", "options": ["У меня нет братьев и сестёр.", "У меня один ребёнок.", "Я младший в семье."], "answer": "У меня нет братьев и сестёр." },
+        { "id": "l5", "type": "listen", "audio": "My dad is retired.", "prompt": "Что сказала Нина о папе?", "options": ["My dad is retired.", "My dad is tired.", "My dad is a teacher."], "answer": "My dad is retired.", "explain": "retired — на пенсии." }
+      ]
+    },
+    {
+      "id": "a1-u02-writing-friend",
+      "level": "A1",
+      "unit": 2,
+      "section": "writing",
+      "title": "My best friend",
+      "titleRu": "Описание друга",
+      "situation": "Вы пишете в разговорный клуб короткий текст о близком человеке",
+      "explanation": "### План текста: 5–6 предложений\n1. Кто это: My best friend is… / This is my…\n2. Возраст и где живёт: He's 28. He lives in…\n3. Работа или учёба: She's a… / He works at…\n4. Внешность и характер: He's tall and very friendly.\n5. Что вы делаете вместе: We often… / We like…\n\n### Связки\n- **and** — и: She's kind **and** funny.\n- **but** — но: He's young, **but** he's very clever.\n- **also** — также, стоит перед глаголом: We **also** play chess.\n\nПроверьте **his / her**: о мужчине — his, о женщине — her.",
+      "examples": [
+        "My best friend is Bahrom. We're from the same school.",
+        "He's 27 and he lives in Tashkent with his wife.",
+        "He's quiet, but he's really funny."
+      ],
+      "task": {
+        "prompt": "Напишите 50–70 слов о вашем лучшем друге или члене семьи: кто он, возраст, работа, внешность, характер, что вы делаете вместе.",
+        "checklist": [
+          "Возраст через is, не через has",
+          "his / her выбраны правильно",
+          "Есть have got / has got",
+          "Прилагательные стоят перед существительными",
+          "Есть and, but или also"
+        ],
+        "model": "My best friend is Bahrom. He's 27 and he lives in Tashkent with his wife and their little daughter. He's a dentist. He's tall and quiet, but he's very funny when you know him. He's got a big dog called Tom. We often play football together, and we also like long walks. He's a really kind person."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "My friend Olga lives with ___ parents.", "options": ["her", "his", "she"], "answer": "her" },
+        { "id": "w2", "type": "gap", "prompt": "She's 30 and ___ lives in Minsk. (она)", "answer": "she" },
+        { "id": "w3", "type": "order", "words": ["also", "We", "chess", "play"], "answer": "We also play chess", "ru": "Мы также играем в шахматы", "explain": "also стоит перед смысловым глаголом." },
+        { "id": "w4", "type": "choice", "prompt": "Как правильно?", "options": ["He is a very kind man.", "He is a man very kind.", "He has a kind very."], "answer": "He is a very kind man." }
+      ]
+    },
+    {
+      "id": "a1-u02-speaking-family",
+      "level": "A1",
+      "unit": 2,
+      "section": "speaking",
+      "title": "Talk about your family",
+      "titleRu": "Расскажите о семье",
+      "situation": "Small talk: «So, tell me about your family»",
+      "explanation": "Цель — 45–60 секунд рассказывать о семье и поддерживать разговор вопросами.\n\n### Начать рассказ\n- **There are four people in my family.** — Нас в семье четверо.\n- **I've got…** / **I haven't got any…**\n- **My… is… years old. He's a…**\n\n### Поддержать разговор\n- **What about you?** — А у тебя?\n- **Are you close?** — Вы близки?\n- **Really? That's nice!** — Правда? Здорово!\n\nЕсли не хотите говорить о личном, можно рассказать о друге или придуманной семье — тренируется язык, а не биография.",
+      "examples": [
+        "There are four people in my family: my mum, my dad, my sister and me.",
+        "My sister is 22. She's a student.",
+        "Have you got any brothers or sisters?"
+      ],
+      "task": {
+        "prompt": "Запишите рассказ о семье на 45–60 секунд: сколько вас, кто они, возраст, работа, одна деталь о каждом. Закончите вопросом собеседнику.",
+        "checklist": [
+          "Начал(а) с There are… people in my family",
+          "Возраст через is",
+          "his / her без ошибок",
+          "th в mother, brother, father — язык между зубами",
+          "В конце задал(а) вопрос"
+        ],
+        "seconds": 60,
+        "model": "There are five people in my family: my mum, my dad, my two sisters and me. My mum is a teacher, and my dad is an engineer. My older sister, Malika, is 30. She's married and she's got a little son. My younger sister is 19. She's a student and she's very funny. We're very close. What about you? Have you got a big family?"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["people", "There", "four", "are", "in", "family", "my"], "answer": "There are four people in my family", "ru": "Нас в семье четверо" },
+        { "id": "sp2", "type": "choice", "prompt": "Собеседник сказал: «I've got three sisters». Как поддержать разговор?", "options": ["Really? Are you close?", "Yes, I am.", "Nice to meet you."], "answer": "Really? Are you close?" },
+        { "id": "sp3", "type": "order", "words": ["brothers", "you", "any", "got", "Have", "?"], "answer": "Have you got any brothers ?", "ru": "У тебя есть братья?" },
+        { "id": "sp4", "type": "choice", "prompt": "Как сказать «Мой брат старше меня»?", "options": ["My brother is older than me.", "My brother has more years.", "My brother is more old."], "answer": "My brother is older than me." }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "gap", "prompt": "My sister ___ got two children.", "answer": ["has", "'s"] },
+    { "id": "t2", "type": "choice", "prompt": "___ you got a car?", "options": ["Have", "Do", "Are"], "answer": "Have" },
+    { "id": "t3", "type": "choice", "prompt": "This is Lena and ___ husband.", "options": ["her", "his", "she"], "answer": "her" },
+    { "id": "t4", "type": "choice", "prompt": "Как сказать «Ей 25 лет»?", "options": ["She's 25.", "She has 25.", "She's got 25 years."], "answer": "She's 25." },
+    { "id": "t5", "type": "gap", "prompt": "My mother's brother is my ___.", "answer": "uncle" },
+    { "id": "t6", "type": "gap", "prompt": "one child — three ___", "answer": "children" },
+    { "id": "t7", "type": "gap", "prompt": "one city — two ___", "answer": "cities" },
+    { "id": "t8", "type": "choice", "prompt": "This is ___ car. (машина моего папы)", "options": ["my dad's", "my dads", "my dad is"], "answer": "my dad's" },
+    { "id": "t9", "type": "listen", "audio": "three", "prompt": "Какое слово вы услышали?", "options": ["three", "tree", "free"], "answer": "three" },
+    { "id": "t10", "type": "dictation", "text": "Have you got any brothers?" },
+    { "id": "t11", "type": "order", "words": ["people", "are", "my", "in", "There", "family", "five"], "answer": "There are five people in my family" },
+    { "id": "t12", "type": "choice", "prompt": "Have you got a cat? — No, ___.", "options": ["I haven't", "I don't", "I'm not"], "answer": "I haven't" }
+  ]
+}

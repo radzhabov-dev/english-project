@@ -1,0 +1,59 @@
+{
+  "questions": [
+    { "id": "about-yourself", "category": "intro", "question": "Tell me about yourself.", "ru": "Расскажите о себе.", "seconds": 90, "tips": ["60–90 секунд: настоящее → прошлое → будущее", "Начните с роли и опыта: I'm a frontend developer with three years of experience…", "Закончите тем, почему вам интересна эта вакансия"], "starters": ["I'm a frontend developer with … years of experience in …", "Right now I'm working at … where I …", "Before that, I …", "I'm looking for a role where I can …"] },
+    { "id": "why-new-job", "category": "intro", "question": "Why are you looking for a new job?", "ru": "Почему вы ищете новую работу?", "seconds": 60, "tips": ["Говорите о росте, а не о недостатках текущей компании", "Одна-две причины, коротко"], "starters": ["I've learned a lot at …, and now I'm ready for …", "I'd like to work on a product with …"] },
+    { "id": "why-company", "category": "intro", "question": "Why do you want to work for our company?", "ru": "Почему вы хотите работать именно у нас?", "seconds": 60, "tips": ["Назовите конкретный продукт, технологию или ценность компании", "Свяжите это со своим опытом"], "starters": ["I really like how your product …", "I noticed that your team uses …, and I have experience with …"] },
+    { "id": "salary", "category": "intro", "question": "What are your salary expectations?", "ru": "Какие у вас зарплатные ожидания?", "seconds": 45, "tips": ["Называйте вилку, а не одну цифру", "Уточните, gross или net и в какой валюте"], "starters": ["Based on my experience and the market, I'm looking for something in the range of …", "Is that gross or net?"] },
+    { "id": "notice-period", "category": "intro", "question": "What is your notice period?", "ru": "Сколько времени вам нужно, чтобы уволиться с текущей работы?", "seconds": 30, "tips": ["Notice period — срок уведомления о увольнении"], "starters": ["My notice period is two weeks, so I could start on …"] },
+    { "id": "challenging-project", "category": "behavioral", "question": "Tell me about the most challenging project you've worked on.", "ru": "Расскажите о самом сложном проекте.", "star": true, "seconds": 150, "tips": ["STAR: Situation → Task → Action → Result", "В Action — «I», а не «we»", "Result — с цифрой"], "starters": ["The most challenging project was … at …", "The main problem was …", "I decided to …", "As a result, …"] },
+    { "id": "disagreement", "category": "behavioral", "question": "Tell me about a time you disagreed with a teammate or a designer.", "ru": "Расскажите о случае, когда вы были не согласны с коллегой или дизайнером.", "star": true, "seconds": 150, "tips": ["Покажите, что вы спорите аргументами и данными", "Хороший финал: договорились, и отношения не пострадали"], "starters": ["In my last project, a designer wanted to …", "I was worried that …", "So I suggested …", "In the end, we agreed to …"] },
+    { "id": "mistake", "category": "behavioral", "question": "Tell me about a time you made a mistake or missed a deadline.", "ru": "Расскажите об ошибке или сорванном дедлайне.", "star": true, "seconds": 150, "tips": ["Выбирайте реальную, но не катастрофическую ошибку", "Главное — что вы сделали потом и чему научились"], "starters": ["Once I deployed a change that …", "I noticed the problem when …", "I immediately …", "Since then, I've always …"] },
+    { "id": "learn-fast", "category": "behavioral", "question": "Tell me about a time you had to learn a new technology quickly.", "ru": "Расскажите, как вам пришлось быстро освоить новую технологию.", "star": true, "seconds": 120, "tips": ["Покажите метод: документация, прототип, вопросы коллегам"], "starters": ["Our team decided to move to …, and I had two weeks to …", "First, I built a small prototype …"] },
+    { "id": "priorities", "category": "behavioral", "question": "Tell me about a time you had to manage multiple conflicting priorities.", "ru": "Расскажите, как вы справлялись с несколькими конфликтующими приоритетами.", "star": true, "seconds": 120, "tips": ["Расскажите, как вы договорились о приоритетах с менеджером"], "starters": ["I had two urgent tasks at the same time: …", "I talked to my manager and we decided …"] },
+    { "id": "performance", "category": "behavioral", "question": "Tell me about a time you improved performance or code quality.", "ru": "Расскажите, как вы улучшили производительность или качество кода.", "star": true, "seconds": 150, "tips": ["Обязательно цифры: было → стало", "Назовите инструмент измерения: Lighthouse, Web Vitals, profiler"], "starters": ["Our main page loaded in about … seconds.", "I measured it with … and found that …", "I introduced code splitting and …", "The LCP went down from … to …"] },
+    { "id": "feedback", "category": "behavioral", "question": "How do you handle feedback in code review?", "ru": "Как вы относитесь к замечаниям на код-ревью?", "seconds": 90, "tips": ["Покажите, что вы отделяете код от себя", "Пример: когда замечание оказалось полезным"], "starters": ["I see code review as a way to …", "If I don't agree with a comment, I …"] },
+    { "id": "three-years", "category": "intro", "question": "Where do you see yourself in three years?", "ru": "Кем вы видите себя через три года?", "seconds": 60, "tips": ["Рост внутри профессии, связанный с этой компанией"], "starters": ["In three years, I'd like to …", "I'm especially interested in growing in …"] },
+    { "id": "closure", "category": "technical", "question": "What is a closure?", "ru": "Что такое замыкание?", "seconds": 90, "tips": ["Определение своими словами + короткий пример + где применяется"], "starters": ["A closure is a function that remembers the variables from the scope where it was created.", "For example, …", "We use closures for …"] },
+    { "id": "event-loop", "category": "technical", "question": "Can you explain the event loop?", "ru": "Объясните event loop.", "seconds": 120, "tips": ["Call stack, microtasks, macrotasks — в таком порядке"], "starters": ["JavaScript has a single call stack …", "When the stack is empty, the event loop takes …", "Microtasks, like promise callbacks, run before …"] },
+    { "id": "let-const-var", "category": "technical", "question": "What's the difference between let, const and var?", "ru": "Чем отличаются let, const и var?", "seconds": 90, "tips": ["Scope, hoisting, reassignment"], "starters": ["The main difference is scope: var is function-scoped, while …", "const doesn't mean the value is immutable — …"] },
+    { "id": "rerender", "category": "technical", "question": "How does React decide when to re-render a component?", "ru": "Как React решает, когда перерисовать компонент?", "seconds": 120, "tips": ["State, props, context, родительский ререндер"], "starters": ["A component re-renders when its state changes, when …", "To avoid unnecessary re-renders, I …"] },
+    { "id": "page-faster", "category": "technical", "question": "How would you make a page load faster?", "ru": "Как бы вы ускорили загрузку страницы?", "seconds": 150, "tips": ["Сначала измерить, потом оптимизировать", "Bundle, images, caching, rendering strategy"], "starters": ["First, I'd measure it with …", "Then I'd look at the bundle size …", "For images, I'd …"] },
+    { "id": "accessible", "category": "technical", "question": "How do you make a component accessible?", "ru": "Как сделать компонент доступным?", "seconds": 120, "tips": ["Семантика, клавиатура, фокус, контраст, ARIA только когда нужно"], "starters": ["I start with semantic HTML, because …", "I check that it works with the keyboard …", "I test it with a screen reader …"] },
+    { "id": "questions-for-us", "category": "closing", "question": "Do you have any questions for us?", "ru": "Есть ли у вас вопросы к нам?", "seconds": 60, "tips": ["Всегда задавайте 2–3 вопроса", "Не про зарплату на первом этапе"], "starters": ["What does a typical day look like for this role?", "How is the frontend team structured?", "What are the biggest challenges for the team right now?"] }
+  ],
+  "phrases": [
+    { "situation": "Не поняли вопрос", "phrases": ["Could you rephrase that, please?", "Just to make sure I understand, you're asking about…?"] },
+    { "situation": "Нужно время подумать", "phrases": ["Let me think about it for a second.", "That's a good question."] },
+    { "situation": "Уточнить требования", "phrases": ["Can I assume the input is always valid?", "Should I handle edge cases like an empty array?"] },
+    { "situation": "Думать вслух", "phrases": ["My first idea is to…", "The brute-force approach would be…", "This runs in O(n) time because…"] },
+    { "situation": "Предложить вариант", "phrases": ["One option is…, but the trade-off is…", "I'd go with… because…"] },
+    { "situation": "Не знаете ответа", "phrases": ["I haven't worked with that directly, but my understanding is…"] },
+    { "situation": "Исправить себя", "phrases": ["Actually, let me correct that.", "Wait, I think there's a bug here."] },
+    { "situation": "Закончить ответ", "phrases": ["So, to sum up…", "Does that answer your question?"] }
+  ],
+  "mistakes": [
+    { "wrong": "I have 3 years experience.", "right": "I have 3 years of experience.", "note": "Нужен предлог of." },
+    { "wrong": "I work here since 2023.", "right": "I've been working here since 2023.", "note": "Действие длится до сих пор → Present Perfect Continuous." },
+    { "wrong": "We did the migration.", "right": "I did the migration.", "note": "В Action интервьюеру важен ваш личный вклад." },
+    { "wrong": "I fixed bug.", "right": "I fixed a bug. / I fixed the bug.", "note": "Не пропускайте артикли." },
+    { "wrong": "How it works?", "right": "How does it work?", "note": "В вопросе нужен вспомогательный глагол." },
+    { "wrong": "This task is actual.", "right": "This task is relevant.", "note": "actual = фактический, а не «актуальный»." }
+  ],
+  "pronunciation": [
+    { "word": "cache", "say": "cache", "ipa": "/kæʃ/" },
+    { "word": "queue", "say": "queue", "ipa": "/kjuː/" },
+    { "word": "height", "say": "height", "ipa": "/haɪt/" },
+    { "word": "width", "say": "width", "ipa": "/wɪdθ/" },
+    { "word": "async", "say": "async", "ipa": "/eɪˈsɪŋk/" },
+    { "word": "sudo", "say": "sue doo", "ipa": "/ˈsuːduː/" },
+    { "word": "Linux", "say": "Linux", "ipa": "/ˈlɪnəks/" },
+    { "word": "SQL", "say": "S Q L, or sequel" },
+    { "word": "char", "say": "char", "ipa": "/tʃɑːr/" },
+    { "word": "enum", "say": "ee num", "ipa": "/ˈiːnʌm/" },
+    { "word": "tuple", "say": "tuple", "ipa": "/ˈtʌpəl/" },
+    { "word": "Vue", "say": "view", "ipa": "/vjuː/" },
+    { "word": "Vite", "say": "veet", "ipa": "/viːt/" },
+    { "word": "Next.js", "say": "next jay ess" },
+    { "word": "npm", "say": "en pee em" }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "level": "B1",
+  "unit": 3,
+  "title": "Relationships and character",
+  "titleRu": "Отношения и характер",
+  "goal": "Описать характер человека и отношения с ним, рассказать, каким вы были раньше и как изменились, дать совет в сложной ситуации с людьми.",
+  "lessons": [
+    {
+      "id": "b1-u03-grammar-used-to-relatives",
+      "level": "B1",
+      "unit": 3,
+      "section": "grammar",
+      "title": "Used to and relative clauses: the friend who used to live next door",
+      "titleRu": "used to и придаточные с who / which / that",
+      "situation": "Вы рассказываете о друге детства и о том, как вы оба изменились",
+      "explanation": "### used to — привычки и состояния в прошлом, которых больше нет\n- I **used to** be very shy. — Раньше я был очень застенчивым (а теперь нет).\n- We **used to** play football every day.\n- Отрицание и вопрос: I **didn't use to** like him. **Did** you **use to** have long hair? — после did пишется **use** без d.\n- Не путайте с **be used to** + -ing — «привыкнуть»: I'm used to working late.\n\n### Relative clauses — кто, который\n- **who** — о людях: She's the friend **who** helped me move.\n- **which** — о предметах и животных: It's a book **which** changed my life.\n- **that** — о людях и предметах в разговорной речи: the man **that** lives upstairs.\n- **whose** — чей: He's the guy **whose** sister is an actress.\n- **where** — где: the café **where** we first met.\n\n### Можно ли опустить who / that?\nДа, если после него идёт **другое подлежащее**:\n- She's the girl (**who**) I met in Turkey. — I стал подлежащим, who можно опустить.\n- She's the girl **who** lives next door. — опустить нельзя.",
+      "examples": [
+        "I used to argue with my brother all the time, but now we're best friends.",
+        "Did you use to have a nickname at school?",
+        "Ali is the kind of person who always tells you the truth.",
+        "That's the café where my parents first met.",
+        "She's the colleague whose advice I trust most."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "I ___ be scared of dogs, but now I have two.", "options": ["used to", "use to", "am used to"], "answer": "used to" },
+        { "id": "g2", "type": "choice", "prompt": "Did you ___ live in a village?", "options": ["use to", "used to", "using to"], "answer": "use to", "explain": "После did — use без d." },
+        { "id": "g3", "type": "choice", "prompt": "He's the man ___ fixed my car.", "options": ["who", "which", "whose"], "answer": "who" },
+        { "id": "g4", "type": "choice", "prompt": "This is the photo ___ made me cry.", "options": ["which", "who", "where"], "answer": "which" },
+        { "id": "g5", "type": "choice", "prompt": "That's the woman ___ son plays in our team.", "options": ["whose", "who's", "which"], "answer": "whose" },
+        { "id": "g6", "type": "gap", "prompt": "It's the restaurant ___ we had our first date. (где)", "answer": "where" },
+        { "id": "g7", "type": "choice", "prompt": "В каком предложении who можно опустить?", "options": ["She's the person who I admire most.", "She's the person who helped me.", "He's the boy who lives here."], "answer": "She's the person who I admire most." },
+        { "id": "g8", "type": "order", "words": ["used", "We", "to", "be", "close", "friends"], "answer": "We used to be close friends", "ru": "Раньше мы были близкими друзьями" }
+      ]
+    },
+    {
+      "id": "b1-u03-vocabulary-character",
+      "level": "B1",
+      "unit": 3,
+      "section": "vocabulary",
+      "title": "Reliable, stubborn, easy-going",
+      "titleRu": "Черты характера и отношения",
+      "situation": "Вы описываете друга, начальника или партнёра",
+      "explanation": "### Положительные\n- **reliable** — надёжный, **honest** — честный, **generous** — щедрый\n- **easy-going** — лёгкий в общении, **patient** — терпеливый\n- **ambitious** — амбициозный, **confident** — уверенный\n- **sensible** — благоразумный (не «чувствительный»!)\n\n### Отрицательные\n- **stubborn** — упрямый, **selfish** — эгоистичный, **moody** — с переменчивым настроением\n- **bossy** — любящий командовать, **arrogant** — высокомерный\n- **sensitive** — ранимый, чувствительный — может быть и плюсом\n\n### Отношения — фразовые глаголы\n- **get on (well) with** — ладить с\n- **fall out with** — поссориться с\n- **make up** — помириться\n- **look up to** — восхищаться, брать пример\n- **rely on** — полагаться на\n- **go out with** — встречаться (романтически)\n- **break up** — расстаться\n- **have a lot in common** — иметь много общего",
+      "examples": [
+        "My boss is a bit bossy, but she's very fair.",
+        "I get on really well with my sister. We have a lot in common.",
+        "They fell out over money, but they made up a week later.",
+        "I've always looked up to my grandfather."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "He never changes his mind, even when he's wrong. He's…", "options": ["stubborn", "reliable", "sensible"], "answer": "stubborn" },
+        { "id": "v2", "type": "choice", "prompt": "«Чувствительный, ранимый» — это…", "options": ["sensitive", "sensible", "senseless"], "answer": "sensitive", "explain": "sensible — благоразумный." },
+        { "id": "v3", "type": "gap", "prompt": "Do you get ___ well with your neighbours?", "answer": "on" },
+        { "id": "v4", "type": "gap", "prompt": "We had an argument, but we made ___ the next day.", "answer": "up" },
+        { "id": "v5", "type": "choice", "prompt": "You can always ___ on Kate. She never lets you down.", "options": ["rely", "look", "fall"], "answer": "rely" },
+        { "id": "v6", "type": "choice", "prompt": "Человек, который любит всеми командовать, —…", "options": ["bossy", "generous", "patient"], "answer": "bossy" }
+      ],
+      "vocab": [
+        { "word": "reliable", "ipa": "/rɪˈlaɪəbəl/", "ru": "надёжный", "level": "B1", "tags": ["character"], "example": "She's the most reliable person I know." },
+        { "word": "honest", "ipa": "/ˈɒnɪst/", "ru": "честный", "level": "B1", "tags": ["character"], "example": "To be honest, I don't agree." },
+        { "word": "generous", "ipa": "/ˈdʒenərəs/", "ru": "щедрый", "level": "B1", "tags": ["character"], "example": "It was very generous of you." },
+        { "word": "easy-going", "ipa": "/ˌiːzi ˈɡəʊɪŋ/", "ru": "лёгкий в общении", "level": "B1", "tags": ["character"], "example": "He's very easy-going." },
+        { "word": "patient", "ipa": "/ˈpeɪʃənt/", "ru": "терпеливый", "level": "B1", "tags": ["character"], "example": "Be patient with beginners." },
+        { "word": "ambitious", "ipa": "/æmˈbɪʃəs/", "ru": "амбициозный", "level": "B1", "tags": ["character"], "example": "She's ambitious and hard-working." },
+        { "word": "stubborn", "ipa": "/ˈstʌbən/", "ru": "упрямый", "level": "B1", "tags": ["character"], "example": "Don't be so stubborn!" },
+        { "word": "selfish", "ipa": "/ˈselfɪʃ/", "ru": "эгоистичный", "level": "B1", "tags": ["character"], "example": "That was a selfish thing to do." },
+        { "word": "sensitive", "ipa": "/ˈsensətɪv/", "ru": "чувствительный, ранимый", "level": "B1", "tags": ["character"], "example": "He's sensitive about his weight." },
+        { "word": "sensible", "ipa": "/ˈsensəbəl/", "ru": "благоразумный", "level": "B1", "tags": ["character"], "example": "That's a sensible decision." },
+        { "word": "get on with", "ipa": "/ˌɡet ˈɒn wɪð/", "ru": "ладить с", "level": "B1", "tags": ["relationships"], "example": "I get on well with my boss." },
+        { "word": "fall out with", "ipa": "/ˌfɔːl ˈaʊt wɪð/", "ru": "поссориться с", "level": "B1", "tags": ["relationships"], "example": "She fell out with her best friend." },
+        { "word": "make up", "ipa": "/ˌmeɪk ˈʌp/", "ru": "помириться", "level": "B1", "tags": ["relationships"], "example": "Have you two made up yet?" },
+        { "word": "look up to", "ipa": "/ˌlʊk ˈʌp tuː/", "ru": "восхищаться, брать пример с", "level": "B1", "tags": ["relationships"], "example": "I look up to my older brother." },
+        { "word": "rely on", "ipa": "/rɪˈlaɪ ɒn/", "ru": "полагаться на", "level": "B1", "tags": ["relationships"], "example": "You can rely on me." },
+        { "word": "in common", "ipa": "/ɪn ˈkɒmən/", "ru": "общее (между людьми)", "level": "B1", "tags": ["relationships"], "example": "We have a lot in common." }
+      ]
+    },
+    {
+      "id": "b1-u03-phonetics-used-to",
+      "level": "B1",
+      "unit": 3,
+      "section": "phonetics",
+      "title": "Used to: /ˈjuːstə/",
+      "titleRu": "Как звучит used to и слабое «to»",
+      "situation": "Вы рассказываете о прошлом и хотите звучать естественно",
+      "explanation": "### used to — /ˈjuːstə/\n- Звучит как одно слово: **«юстэ»**.\n- **s** глухое, как в «use» (использование), а не звонкое /z/, как в глаголе «use» /juːz/.\n- **d** не слышно совсем: used_to → «юст-тэ» → «юстэ».\n\n### Сравните\n- I **use** /juːz/ my phone a lot. — использую\n- I **used to** /ˈjuːstə/ live there. — раньше жил\n- I'm **used to** /ˈjuːstə/ it. — привык\n\n### Слабое to перед согласной, сильное — в конце\n- I used to **/tə/** play chess.\n- Do you still play? — No, but I used **to /tuː/**.\n\n### Ритм\nI **USED** to be **SHY** — ударные used и shy, остальное быстро.",
+      "examples": [
+        "I used to be really shy.",
+        "We used to live next door to each other.",
+        "Do you still smoke? — No, but I used to."
+      ],
+      "minimalPairs": [
+        { "a": "use (verb)", "b": "used to", "ipaA": "/juːz/", "ipaB": "/ˈjuːstə/" },
+        { "a": "I use", "b": "I used", "ipaA": "/aɪ juːz/", "ipaB": "/aɪ juːzd/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Как звучит «used to»?", "options": ["/ˈjuːstə/ — «юстэ»", "/juːzd tuː/ — «юздту»", "/ʌsd tuː/"], "answer": "/ˈjuːstə/ — «юстэ»" },
+        { "id": "p2", "type": "listen", "audio": "I used to live in Bishkek.", "prompt": "Что вы услышали?", "options": ["I used to live in Bishkek.", "I use to live in Bishkek.", "I'm used to living in Bishkek."], "answer": "I used to live in Bishkek." },
+        { "id": "p3", "type": "listen", "audio": "I'm used to it.", "prompt": "Что значит фраза?", "options": ["Я к этому привык.", "Раньше я это делал.", "Я этим пользуюсь."], "answer": "Я к этому привык." },
+        { "id": "p4", "type": "choice", "prompt": "Где «to» звучит в сильной форме /tuː/?", "options": ["No, but I used to.", "I used to play.", "I want to go."], "answer": "No, but I used to." },
+        { "id": "p5", "type": "listen", "audio": "We used to be friends.", "prompt": "Они сейчас друзья?", "options": ["Нет, раньше были", "Да", "Скоро станут"], "answer": "Нет, раньше были" },
+        { "id": "p6", "type": "choice", "prompt": "Какие слова ударные в «I used to be shy»?", "options": ["used и shy", "I и to", "to и be"], "answer": "used и shy" }
+      ]
+    },
+    {
+      "id": "b1-u03-spelling-ous-ive",
+      "level": "B1",
+      "unit": 3,
+      "section": "spelling",
+      "title": "Generous, creative, responsible: adjective endings",
+      "titleRu": "Окончания прилагательных: -ous, -ive, -ible, -able",
+      "situation": "Вы пишете рекомендацию или описание человека",
+      "explanation": "Окончания звучат почти одинаково (/əs/, /ɪv/, /əbəl/), поэтому их путают на письме.\n\n### -ous /əs/\n- generous, ambitious, nervous, jealous, curious, cautious\n- Не «generus»: всегда **-ous**.\n- **ambitious, cautious** — с **-tious**; **curious** — с **-ious**.\n\n### -ive /ɪv/\n- creative, sensitive, active, talkative, aggressive\n- e на конце обязательна.\n\n### -able и -ible\n- **-able** — чаще, если без суффикса остаётся целое слово: reli**able** (rely), comfort**able**, reason**able**\n- **-ible** — если корень не самостоятельное слово: sens**ible**, respons**ible**, poss**ible**, terr**ible**\n\n### Удвоение и y → i\n- rely → rel**i**able, envy → env**i**ous",
+      "examples": [
+        "She's a generous, creative and very responsible person.",
+        "He's curious about everything.",
+        "It's a reasonable price for such a reliable car."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно?", "options": ["generous", "generus", "generouse"], "answer": "generous" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["responsible", "responsable", "responsibel"], "answer": "responsible" },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["reliable", "relyable", "relible"], "answer": "reliable" },
+        { "id": "s4", "type": "choice", "prompt": "Как правильно?", "options": ["ambitious", "ambicious", "ambitous"], "answer": "ambitious" },
+        { "id": "s5", "type": "dictation", "text": "She is very creative and curious.", "hint": "-ive и -ious" },
+        { "id": "s6", "type": "dictation", "text": "He's a sensible and reliable friend.", "hint": "-ible и -able" }
+      ]
+    },
+    {
+      "id": "b1-u03-reading-friendship",
+      "level": "B1",
+      "unit": 3,
+      "section": "reading",
+      "title": "Why do we lose friends?",
+      "titleRu": "Почему мы теряем друзей?",
+      "situation": "Научно-популярная статья о дружбе во взрослом возрасте",
+      "explanation": "В статье есть данные исследований и мнения. Отличайте факты (research shows, according to) от советов автора (you should, try to).",
+      "text": "Most of us used to have a big group of friends at school or university. So why do so many adults say they feel lonely? Researchers who study friendship have found some surprising answers.\n\nFirst, friendship needs time. According to one study, it takes about 50 hours together to turn a stranger into a casual friend, and more than 200 hours to become close friends. At school, those hours happened naturally. As adults, we have jobs, families and long commutes, and the hours disappear.\n\nSecond, people move. Friends who used to live five minutes away now live in another city or even another country. Messaging helps, but research shows that people who only communicate online feel less close than those who meet at least once a month.\n\nThird, we change. The friend who shared all your interests at nineteen may have very different values at thirty-five. This isn't anybody's fault, and it doesn't mean the friendship was a failure.\n\nSo what can we do? Experts suggest three things. Make regular plans that don't need organising every time — a monthly dinner, a weekly game of football. Say yes more often, even when you're tired. And don't wait for the other person: the friend who calls first is usually the one who keeps the friendship alive.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "How many hours does it take to become close friends?", "options": ["More than 200", "About 50", "About 20"], "answer": "More than 200" },
+        { "id": "r2", "type": "choice", "prompt": "Why was it easier to make friends at school?", "options": ["Hours together happened naturally.", "People were kinder.", "There was no internet."], "answer": "Hours together happened naturally." },
+        { "id": "r3", "type": "choice", "prompt": "What does research say about online communication?", "options": ["People who only talk online feel less close.", "It's as good as meeting.", "It's better than meeting."], "answer": "People who only talk online feel less close." },
+        { "id": "r4", "type": "choice", "prompt": "When friends change, the friendship was a failure. True or false?", "options": ["True", "False"], "answer": "False" },
+        { "id": "r5", "type": "choice", "prompt": "Which advice is NOT in the text?", "options": ["Find new friends at work.", "Make regular plans.", "Say yes more often."], "answer": "Find new friends at work." },
+        { "id": "r6", "type": "choice", "prompt": "Who usually keeps a friendship alive?", "options": ["The friend who calls first", "The friend who lives closer", "The older friend"], "answer": "The friend who calls first" }
+      ]
+    },
+    {
+      "id": "b1-u03-listening-advice",
+      "level": "B1",
+      "unit": 3,
+      "section": "listening",
+      "title": "I've fallen out with my best friend",
+      "titleRu": "Я поссорился с лучшим другом",
+      "situation": "Двое друзей обсуждают конфликт",
+      "explanation": "Слушайте, что случилось, как каждый описывает характер друга, и какой совет звучит в итоге. Обратите внимание на фразовые глаголы.",
+      "dialogue": [
+        { "speaker": "Sara", "text": "You look upset. What's wrong?" },
+        { "speaker": "Max", "text": "I've fallen out with Dan. We had a huge argument on Saturday." },
+        { "speaker": "Sara", "text": "Dan? But you two used to be inseparable! What happened?" },
+        { "speaker": "Max", "text": "He promised to help me move flats, and he didn't turn up. No call, no message. I had to carry everything with my dad." },
+        { "speaker": "Sara", "text": "That's not like him. He's usually so reliable." },
+        { "speaker": "Max", "text": "I know. And when I called him, he said I was overreacting. That made me even angrier." },
+        { "speaker": "Sara", "text": "Have you asked him why he didn't come? Maybe something happened." },
+        { "speaker": "Max", "text": "No… I was too angry to listen." },
+        { "speaker": "Sara", "text": "Look, you're both quite stubborn. If I were you, I'd meet him face to face, not over the phone. Tell him how you felt, and then listen." },
+        { "speaker": "Max", "text": "You're right. We've been friends for fifteen years. I don't want to lose him over a sofa." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "Why is Max angry with Dan?", "options": ["Dan didn't come to help him move.", "Dan broke his sofa.", "Dan forgot his birthday."], "answer": "Dan didn't come to help him move." },
+        { "id": "l2", "type": "choice", "prompt": "How does Sara describe Dan?", "options": ["Usually reliable", "Always late", "Very selfish"], "answer": "Usually reliable" },
+        { "id": "l3", "type": "choice", "prompt": "What did Dan say on the phone?", "options": ["That Max was overreacting", "That he was sorry", "That he was ill"], "answer": "That Max was overreacting" },
+        { "id": "l4", "type": "choice", "prompt": "What does Sara advise?", "options": ["Meet face to face and listen", "Send a message", "Wait for Dan to call"], "answer": "Meet face to face and listen" },
+        { "id": "l5", "type": "listen", "audio": "You two used to be inseparable!", "prompt": "Что значит эта фраза?", "options": ["Вы же были неразлучны!", "Вы двое всегда спорили!", "Вы никогда не дружили!"], "answer": "Вы же были неразлучны!" }
+      ]
+    },
+    {
+      "id": "b1-u03-writing-person",
+      "level": "B1",
+      "unit": 3,
+      "section": "writing",
+      "title": "A person who has influenced me",
+      "titleRu": "Человек, который на меня повлиял",
+      "situation": "Эссе-описание для конкурса или блога",
+      "explanation": "### План (150–180 слов)\n1. Кто это и как вы связаны: *The person who has influenced me most is…*\n2. Характер с примерами — **не просто список прилагательных**: не «She's kind», а «She's incredibly generous: she once…»\n3. Каким вы были раньше и что изменилось благодаря ему: *I used to… but thanks to her, I…*\n4. Вывод: *I hope I can be… for someone one day.*\n\n### Как сделать описание живым\n- **show, don't tell** — показывайте поступками\n- relative clauses связывают мысли: *He's someone who…, which…*\n- усилители: **incredibly, extremely, really, a bit, quite**",
+      "examples": [
+        "The person who has influenced me most is my first programming teacher.",
+        "She's incredibly patient: she once explained the same thing to me five times without getting annoyed.",
+        "I used to give up quickly, but thanks to her, I learned to keep going."
+      ],
+      "task": {
+        "prompt": "Напишите текст (150–180 слов) о человеке, который на вас повлиял: кто он, его характер с примерами, каким были вы раньше и что изменилось.",
+        "checklist": [
+          "Минимум три relative clauses: who / which / where / whose",
+          "used to про то, каким вы были",
+          "Каждое прилагательное подкреплено примером",
+          "Окончания -ous / -ible / -able без ошибок",
+          "Есть вывод"
+        ],
+        "model": "The person who has influenced me most is my grandfather, Rahim. He was a school teacher in a small village where everyone knew him.\n\nHe was incredibly patient. When I was a child, I used to ask him hundreds of questions every day, and he never told me to be quiet. Instead, he gave me books which answered them — and then asked me new questions.\n\nHe was also extremely generous, but in a quiet way. Every winter he bought coal for a neighbour whose husband had died, and he never told anyone. I only found out after his funeral.\n\nI used to be a very impatient and quite selfish teenager. Thanks to him, I learned that the most important things are often the ones nobody sees.\n\nI hope I can be someone who makes the same difference for my own children one day."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Какая фраза лучше показывает характер?", "options": ["She's generous: she once paid for my course.", "She's generous and kind and good.", "She is a generous."], "answer": "She's generous: she once paid for my course." },
+        { "id": "w2", "type": "gap", "prompt": "Thanks ___ him, I learned to be patient.", "answer": "to" },
+        { "id": "w3", "type": "order", "words": ["who", "The", "person", "influenced me most", "has", "is", "my mum"], "answer": "The person who has influenced me most is my mum", "ru": "Человек, который больше всего на меня повлиял, — моя мама" },
+        { "id": "w4", "type": "choice", "prompt": "Как усилить прилагательное?", "options": ["incredibly patient", "very much patient", "patient very"], "answer": "incredibly patient" }
+      ]
+    },
+    {
+      "id": "b1-u03-speaking-describe",
+      "level": "B1",
+      "unit": 3,
+      "section": "speaking",
+      "title": "Describe someone important to you",
+      "titleRu": "Опишите важного для вас человека",
+      "situation": "Разговор по душам или вопрос на собеседовании: «Who do you admire?»",
+      "explanation": "### Структура ответа\n1. **I'd like to talk about…** — Я бы хотел рассказать о…\n2. Как познакомились: **We met when… / I've known her since…**\n3. Характер + пример: **She's the kind of person who…**\n4. Изменения: **We used to…, but now…**\n5. Почему важен: **What I admire most about her is…**\n\n### Мягкие оценки\n- **He can be a bit stubborn at times.** — Иногда он бывает упрямым.\n- **She tends to…** — Она склонна…\n- **To be fair, …** — Справедливости ради…",
+      "examples": [
+        "I'd like to talk about my best friend, Ilya. We've known each other since we were six.",
+        "He's the kind of person who'll drive across the city at 2 a.m. if you need help.",
+        "He can be a bit stubborn at times, but to be fair, he's usually right."
+      ],
+      "task": {
+        "prompt": "Запишите рассказ (2 минуты) о близком человеке: как познакомились, его характер с примерами, как изменились ваши отношения, что вы в нём цените. Добавьте одну мягкую критику.",
+        "checklist": [
+          "Есть She's / He's the kind of person who…",
+          "used to /ˈjuːstə/ звучит естественно",
+          "Минимум два фразовых глагола: get on, fall out, look up to, rely on",
+          "Мягкая критика: can be a bit… at times",
+          "Говорил(а) около двух минут"
+        ],
+        "seconds": 120,
+        "model": "I'd like to talk about my older sister, Nigora. She's five years older than me, and when we were kids, we didn't get on at all. She used to be quite bossy, and I used to be really annoying, so we fell out almost every day. But when I moved to Moscow, she was the person who helped me most. She called every evening and even sent me money when I lost my first job. She's the kind of person who never says «I told you so». What I admire most about her is how honest she is — if my idea is bad, she'll tell me, but kindly. She can be a bit stubborn at times, but to be fair, so can I! Now I really look up to her, and I can rely on her for anything."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["the", "She's", "kind", "of", "person", "who", "helps", "everyone"], "answer": "She's the kind of person who helps everyone", "ru": "Она из тех, кто помогает всем" },
+        { "id": "sp2", "type": "choice", "prompt": "Как мягко сказать о недостатке?", "options": ["He can be a bit stubborn at times.", "He is stubborn and bad.", "He's the most stubborn person ever."], "answer": "He can be a bit stubborn at times." },
+        { "id": "sp3", "type": "order", "words": ["admire", "What", "I", "most", "is", "her honesty"], "answer": "What I admire most is her honesty", "ru": "Больше всего я восхищаюсь её честностью" },
+        { "id": "sp4", "type": "choice", "prompt": "Как начать рассказ?", "options": ["I'd like to talk about…", "I will speak about the theme…", "Now I tell you…"], "answer": "I'd like to talk about…" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "I ___ hate vegetables when I was a child.", "options": ["used to", "use to", "was used to"], "answer": "used to" },
+    { "id": "t2", "type": "choice", "prompt": "Did you ___ play an instrument?", "options": ["use to", "used to", "using"], "answer": "use to" },
+    { "id": "t3", "type": "choice", "prompt": "She's the teacher ___ helped me most.", "options": ["who", "which", "whose"], "answer": "who" },
+    { "id": "t4", "type": "choice", "prompt": "That's the man ___ dog bit me.", "options": ["whose", "who", "which"], "answer": "whose" },
+    { "id": "t5", "type": "gap", "prompt": "I don't get ___ with my new boss.", "answer": "on" },
+    { "id": "t6", "type": "choice", "prompt": "Благоразумный — это…", "options": ["sensible", "sensitive", "sensual"], "answer": "sensible" },
+    { "id": "t7", "type": "choice", "prompt": "Как правильно?", "options": ["responsible", "responsable", "responsibel"], "answer": "responsible" },
+    { "id": "t8", "type": "listen", "audio": "We used to be neighbours.", "prompt": "Они сейчас соседи?", "options": ["Нет, раньше были", "Да", "Скоро будут"], "answer": "Нет, раньше были" },
+    { "id": "t9", "type": "order", "words": ["a lot", "We", "in common", "have"], "answer": "We have a lot in common" },
+    { "id": "t10", "type": "dictation", "text": "He's the friend who helped me move." },
+    { "id": "t11", "type": "choice", "prompt": "They argued, but they made ___ the next day.", "options": ["up", "out", "off"], "answer": "up" },
+    { "id": "t12", "type": "choice", "prompt": "He never changes his mind. He's so ___!", "options": ["stubborn", "generous", "patient"], "answer": "stubborn" }
+  ]
+}

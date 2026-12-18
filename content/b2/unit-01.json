@@ -1,0 +1,969 @@
+{
+  "level": "B2",
+  "unit": 1,
+  "title": "Success and failure",
+  "titleRu": "Успех и неудача",
+  "goal": "Обсуждать прошлые решения и их последствия, рассуждать о том, что было бы иначе, и говорить о неудачах без драмы — как на собеседовании B2.",
+  "lessons": [
+    {
+      "id": "b2-u01-grammar-third-mixed",
+      "level": "B2",
+      "unit": 1,
+      "section": "grammar",
+      "title": "If I hadn't failed, I wouldn't have tried again. Third and mixed conditionals",
+      "titleRu": "Третье и смешанное условные",
+      "situation": "Вы анализируете решения прошлого и их влияние на сегодня",
+      "explanation": "### Third conditional — нереальное прошлое\nПрошлое уже случилось, мы представляем другой вариант.\n**If + Past Perfect, … would have + V3**\n- If I **had prepared** better, I **would have passed** the interview. — но я не подготовился и не прошёл\n- She **wouldn't have met** her husband if she **hadn't missed** that train.\n- **could have / might have** вместо would have: If we'd started earlier, we **might have won**.\n\n### Mixed conditional — прошлое → настоящее\nДругое прошлое изменило бы **настоящее**:\n**If + Past Perfect, … would + глагол (сейчас)**\n- If I **had taken** that job in London, I **would be** rich now.\n- If she **hadn't moved** abroad, she **wouldn't speak** three languages.\n\n### Наоборот: постоянное свойство → прошлое\n**If + Past Simple, … would have + V3**\n- If I **were** more patient, I **wouldn't have shouted** at him. — я в целом нетерпеливый\n\n### Ошибки\n- ✗ If I **would have** known… → ✓ If I **had known**…\n- В разговоре had и would сокращаются до 'd: If I**'d** known, I**'d** have told you.",
+      "examples": [
+        "If our first startup hadn't failed, we would never have learned how to sell.",
+        "If I'd listened to my parents, I'd be a lawyer now.",
+        "We might have saved the project if we had talked to users earlier.",
+        "If he weren't so stubborn, he would have accepted the offer."
+      ],
+      "exercises": [
+        {
+          "id": "g1",
+          "type": "choice",
+          "prompt": "If I ___ about the meeting, I would have come.",
+          "options": [
+            "had known",
+            "knew",
+            "would have known"
+          ],
+          "answer": "had known"
+        },
+        {
+          "id": "g2",
+          "type": "choice",
+          "prompt": "If she had studied medicine, she ___ a doctor now.",
+          "options": [
+            "would be",
+            "would have been",
+            "will be"
+          ],
+          "answer": "would be",
+          "explain": "Прошлое → настоящее: mixed conditional."
+        },
+        {
+          "id": "g3",
+          "type": "choice",
+          "prompt": "We ___ the deadline if the server hadn't crashed.",
+          "options": [
+            "would have met",
+            "would meet",
+            "had met"
+          ],
+          "answer": "would have met"
+        },
+        {
+          "id": "g4",
+          "type": "choice",
+          "prompt": "If I were braver, I ___ for that promotion last year.",
+          "options": [
+            "would have applied",
+            "would apply",
+            "had applied"
+          ],
+          "answer": "would have applied"
+        },
+        {
+          "id": "g5",
+          "type": "gap",
+          "prompt": "If they ___ (not / invest) in AI early, they wouldn't be market leaders today.",
+          "answer": [
+            "hadn't invested",
+            "had not invested"
+          ]
+        },
+        {
+          "id": "g6",
+          "type": "choice",
+          "prompt": "Где ошибка?",
+          "options": [
+            "If I would have seen you, I would have said hello.",
+            "If I had seen you, I would have said hello.",
+            "I'd have said hello if I'd seen you."
+          ],
+          "answer": "If I would have seen you, I would have said hello."
+        },
+        {
+          "id": "g7",
+          "type": "order",
+          "words": [
+            "I'd",
+            "taken",
+            "If",
+            "the job",
+            ",",
+            "in Berlin now",
+            "I'd",
+            "live"
+          ],
+          "answer": "If I'd taken the job , I'd live in Berlin now",
+          "ru": "Если бы я тогда согласился на работу, сейчас жил бы в Берлине"
+        },
+        {
+          "id": "g8",
+          "type": "choice",
+          "prompt": "If you had asked me, I ___ helped you.",
+          "options": [
+            "could have",
+            "could",
+            "can have"
+          ],
+          "answer": "could have"
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-vocabulary-success",
+      "level": "B2",
+      "unit": 1,
+      "section": "vocabulary",
+      "title": "Setbacks, breakthroughs and resilience",
+      "titleRu": "Неудачи, прорывы и стойкость",
+      "situation": "Вы обсуждаете карьеру, стартапы и личные цели",
+      "explanation": "### Неудача\n- **setback** — неудача, временное препятствие\n- **fall through** — сорваться (о планах): The deal **fell through**.\n- **go bankrupt / go bust** — обанкротиться\n- **a dead end** — тупик\n- **learn the hard way** — научиться на горьком опыте\n\n### Успех\n- **breakthrough** — прорыв\n- **pay off** — окупиться, принести результат: All that practice **paid off**.\n- **make it** — добиться успеха, успеть\n- **live up to expectations** — оправдать ожидания\n- **a milestone** — веха\n\n### Качества\n- **resilience / resilient** — стойкость, умение восстанавливаться\n- **persistence / persistent** — упорство\n- **determination** — решимость\n- **self-discipline**\n\n### Коллокации\n- **take responsibility for**, **bounce back from** (a failure), **set / reach a goal**, **against all odds** — вопреки всему",
+      "examples": [
+        "Our first funding round fell through, but it was a setback, not a disaster.",
+        "Years of persistence finally paid off when the app reached a million users.",
+        "Resilience is the ability to bounce back from failure.",
+        "Against all odds, the small team made it to the final."
+      ],
+      "exercises": [
+        {
+          "id": "v1",
+          "type": "choice",
+          "prompt": "The deal ___ at the last minute. (сорвалась)",
+          "options": [
+            "fell through",
+            "fell down",
+            "fell out"
+          ],
+          "answer": "fell through"
+        },
+        {
+          "id": "v2",
+          "type": "gap",
+          "prompt": "All those late nights finally paid ___.",
+          "answer": "off"
+        },
+        {
+          "id": "v3",
+          "type": "choice",
+          "prompt": "Умение быстро восстанавливаться после неудач —…",
+          "options": [
+            "resilience",
+            "resistance",
+            "residence"
+          ],
+          "answer": "resilience"
+        },
+        {
+          "id": "v4",
+          "type": "choice",
+          "prompt": "The film didn't live up to my ___.",
+          "options": [
+            "expectations",
+            "expectancies",
+            "hopes up"
+          ],
+          "answer": "expectations"
+        },
+        {
+          "id": "v5",
+          "type": "gap",
+          "prompt": "She bounced ___ quickly after losing her job.",
+          "answer": "back"
+        },
+        {
+          "id": "v6",
+          "type": "choice",
+          "prompt": "Научиться на горьком опыте —…",
+          "options": [
+            "learn the hard way",
+            "learn the long way",
+            "learn the bad road"
+          ],
+          "answer": "learn the hard way"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "setback",
+          "ipa": "/ˈsetbæk/",
+          "ru": "неудача, препятствие",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "It was a setback, but we recovered."
+        },
+        {
+          "word": "fall through",
+          "ipa": "/ˌfɔːl ˈθruː/",
+          "ru": "сорваться (о планах)",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "Our holiday plans fell through."
+        },
+        {
+          "word": "go bankrupt",
+          "ipa": "/ˌɡəʊ ˈbæŋkrʌpt/",
+          "ru": "обанкротиться",
+          "level": "B2",
+          "tags": [
+            "business"
+          ],
+          "example": "The company went bankrupt in 2009."
+        },
+        {
+          "word": "dead end",
+          "ipa": "/ˌded ˈend/",
+          "ru": "тупик",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "The research led to a dead end."
+        },
+        {
+          "word": "learn the hard way",
+          "ipa": "/ˌlɜːn ðə ˌhɑːd ˈweɪ/",
+          "ru": "учиться на горьком опыте",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "I learned the hard way to back up my work."
+        },
+        {
+          "word": "breakthrough",
+          "ipa": "/ˈbreɪkθruː/",
+          "ru": "прорыв",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "It was a major scientific breakthrough."
+        },
+        {
+          "word": "pay off",
+          "ipa": "/ˌpeɪ ˈɒf/",
+          "ru": "окупиться, принести плоды",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "Hard work always pays off."
+        },
+        {
+          "word": "make it",
+          "ipa": "/ˈmeɪk ɪt/",
+          "ru": "добиться успеха; успеть",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "She finally made it as an actress."
+        },
+        {
+          "word": "live up to",
+          "ipa": "/ˌlɪv ˈʌp tuː/",
+          "ru": "оправдать (ожидания)",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "The sequel didn't live up to the hype."
+        },
+        {
+          "word": "milestone",
+          "ipa": "/ˈmaɪlstəʊn/",
+          "ru": "веха, важный этап",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "Reaching 10,000 users was a milestone."
+        },
+        {
+          "word": "resilience",
+          "ipa": "/rɪˈzɪliəns/",
+          "ru": "стойкость, жизнестойкость",
+          "level": "B2",
+          "tags": [
+            "character"
+          ],
+          "example": "Resilience matters more than talent."
+        },
+        {
+          "word": "persistence",
+          "ipa": "/pəˈsɪstəns/",
+          "ru": "упорство",
+          "level": "B2",
+          "tags": [
+            "character"
+          ],
+          "example": "Her persistence impressed everyone."
+        },
+        {
+          "word": "determination",
+          "ipa": "/dɪˌtɜːmɪˈneɪʃən/",
+          "ru": "решимость",
+          "level": "B2",
+          "tags": [
+            "character"
+          ],
+          "example": "He showed great determination."
+        },
+        {
+          "word": "bounce back",
+          "ipa": "/ˌbaʊns ˈbæk/",
+          "ru": "восстановиться, оправиться",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "The team bounced back after the defeat."
+        },
+        {
+          "word": "against all odds",
+          "ipa": "/əˌɡenst ɔːl ˈɒdz/",
+          "ru": "вопреки всему",
+          "level": "B2",
+          "tags": [
+            "success"
+          ],
+          "example": "Against all odds, they won."
+        },
+        {
+          "word": "take responsibility",
+          "ipa": "/ˌteɪk rɪˌspɒnsəˈbɪləti/",
+          "ru": "брать ответственность",
+          "level": "B2",
+          "tags": [
+            "work"
+          ],
+          "example": "A good leader takes responsibility for mistakes."
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-phonetics-would-have",
+      "level": "B2",
+      "unit": 1,
+      "section": "phonetics",
+      "title": "I would've /ˈwʊdəv/, I wouldn't have /ˈwʊdntəv/",
+      "titleRu": "Как звучат would have, could have, should have",
+      "situation": "Носители проглатывают have почти полностью",
+      "explanation": "### have после модальных → /əv/\n- would have → **would've** /ˈwʊdəv/ — «вудэв»\n- could have → **could've** /ˈkʊdəv/\n- should have → **should've** /ˈʃʊdəv/\n- might have → **might've** /ˈmaɪtəv/\n\n### В отрицании — ещё короче\n- wouldn't have → /ˈwʊdntəv/ — «вуднтэв»\n- couldn't have → /ˈkʊdntəv/\n\n### С 'd\nI'**d**'**ve** told you → /aɪd əv ˈtəʊld/ — «айдэвтоулд»\n\n### Ловушка на письме\nИз-за звучания носители иногда пишут **would of** — это **ошибка**. Правильно: would've / would have.\n\n### Ударение\nУдарение на глаголе-смысле: I would've **TOLD** you. If I'd **KNOWN**…",
+      "examples": [
+        "I would've helped you if you'd asked.",
+        "You should've told me earlier!",
+        "We couldn't have done it without you."
+      ],
+      "exercises": [
+        {
+          "id": "p1",
+          "type": "listen",
+          "audio": "I would've called you.",
+          "prompt": "Что вы услышали?",
+          "options": [
+            "I would've called you.",
+            "I will call you.",
+            "I would call you."
+          ],
+          "answer": "I would've called you."
+        },
+        {
+          "id": "p2",
+          "type": "listen",
+          "audio": "You should've told me.",
+          "prompt": "Что значит фраза?",
+          "options": [
+            "Тебе следовало мне сказать.",
+            "Ты должен мне сказать.",
+            "Ты мне сказал."
+          ],
+          "answer": "Тебе следовало мне сказать."
+        },
+        {
+          "id": "p3",
+          "type": "listen",
+          "audio": "We couldn't have done it without you.",
+          "prompt": "Что вы услышали?",
+          "options": [
+            "We couldn't have done it without you.",
+            "We could have done it without you.",
+            "We can't do it without you."
+          ],
+          "answer": "We couldn't have done it without you."
+        },
+        {
+          "id": "p4",
+          "type": "choice",
+          "prompt": "Как пишется правильно?",
+          "options": [
+            "I would've known.",
+            "I would of known.",
+            "I would'of known."
+          ],
+          "answer": "I would've known."
+        },
+        {
+          "id": "p5",
+          "type": "choice",
+          "prompt": "Как звучит «might have»?",
+          "options": [
+            "/ˈmaɪtəv/",
+            "/maɪt hæv/",
+            "/maɪv/"
+          ],
+          "answer": "/ˈmaɪtəv/"
+        },
+        {
+          "id": "p6",
+          "type": "listen",
+          "audio": "If I'd known, I'd have come.",
+          "prompt": "Что вы услышали?",
+          "options": [
+            "If I'd known, I'd have come.",
+            "If I know, I'll come.",
+            "If I knew, I'd come."
+          ],
+          "answer": "If I'd known, I'd have come."
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-spelling-commas",
+      "level": "B2",
+      "unit": 1,
+      "section": "spelling",
+      "title": "Commas after introductory clauses and linkers",
+      "titleRu": "Запятые после вводных частей",
+      "situation": "Вы пишете эссе или мотивационное письмо, где запятые влияют на впечатление",
+      "explanation": "В английском запятых **меньше**, чем в русском. Например, перед **that** запятая **не ставится**: I think that… ✗ I think, that…\n\n### Ставим запятую\n- После **придаточного в начале**: **If I had known,** I would have come. **When the project failed,** we started again.\n- Но не ставим, если придаточное в конце: I would have come **if I had known**.\n- После **вводных слов и связок в начале**: **However,** … **In fact,** … **As a result,** … **Looking back,** …\n- Вокруг **вставки**: The project, **in my opinion,** was a success.\n- Перед **and / but / so**, соединяющими **два полных предложения** (если они длинные): We lost our biggest client**,** but we survived.\n\n### Не ставим\n- Перед **that**, **because** (обычно), **who** в определяющих: The man **who** called… (без запятой)\n- Между подлежащим и сказуемым: ✗ The main reason for our failure, was…",
+      "examples": [
+        "Looking back, I'm glad the deal fell through.",
+        "If we hadn't failed, we wouldn't have learned so much.",
+        "We wouldn't have learned so much if we hadn't failed.",
+        "I realised that I had made a mistake."
+      ],
+      "exercises": [
+        {
+          "id": "s1",
+          "type": "choice",
+          "prompt": "Как правильно?",
+          "options": [
+            "If I had known, I would have told you.",
+            "If I had known I would have told you.",
+            "If, I had known I would have told you."
+          ],
+          "answer": "If I had known, I would have told you."
+        },
+        {
+          "id": "s2",
+          "type": "choice",
+          "prompt": "Как правильно?",
+          "options": [
+            "I think that it was a mistake.",
+            "I think, that it was a mistake.",
+            "I think that, it was a mistake."
+          ],
+          "answer": "I think that it was a mistake."
+        },
+        {
+          "id": "s3",
+          "type": "choice",
+          "prompt": "Как правильно?",
+          "options": [
+            "However, the result was good.",
+            "However the result was good.",
+            "However; the result was good."
+          ],
+          "answer": "However, the result was good."
+        },
+        {
+          "id": "s4",
+          "type": "choice",
+          "prompt": "Как правильно?",
+          "options": [
+            "The main reason was money.",
+            "The main reason, was money.",
+            "The main, reason was money."
+          ],
+          "answer": "The main reason was money."
+        },
+        {
+          "id": "s5",
+          "type": "dictation",
+          "text": "Looking back, I'm glad it happened.",
+          "hint": "Запятая после вводной части"
+        },
+        {
+          "id": "s6",
+          "type": "dictation",
+          "text": "We would have won if we had trained harder.",
+          "hint": "if в середине — без запятой"
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-reading-failure-cv",
+      "level": "B2",
+      "unit": 1,
+      "section": "reading",
+      "title": "Why I published my CV of failures",
+      "titleRu": "Почему я опубликовал «резюме неудач»",
+      "situation": "Колонка учёного о неудачах в карьере",
+      "explanation": "Текст B2 — с аргументацией и иронией. Обращайте внимание на позицию автора: где он описывает факты, а где высказывает мнение. Вопросы проверяют понимание подтекста.",
+      "text": "A few years ago, I did something that my colleagues considered either brave or completely mad: I published a «CV of failures». Instead of listing my degrees, publications and awards, it listed every scholarship I hadn't got, every job that had rejected me and every paper that journals had turned down. It was considerably longer than my real CV.\n\nI didn't do it to look humble. I did it because I was tired of a particular illusion. When young researchers look at people like me, they see an unbroken line of success. They don't see the dozens of rejections behind each achievement, so when they fail — and they will — they assume something is wrong with them.\n\nThe response surprised me. Within a week, the document had been downloaded tens of thousands of times, and hundreds of people had written to me. A student told me that she had been about to leave academia after her third rejected application; reading the list, she decided to try once more. She got the place.\n\nI should be honest about the limits of this idea, though. A CV of failures is easy to publish once you've succeeded. If I had written it at twenty-five, with no successes to balance it, it would have looked less like wisdom and more like a cry for help. Failure only becomes a good story when it has a happy ending, and that's precisely what makes the stories we tell about it slightly dishonest.\n\nStill, I believe the exercise is worth doing privately. Write down what didn't work and why. Some failures will turn out to have been bad luck; others will show a pattern you'd rather not see. Either way, you'll learn more from that list than from the one you show to employers. And, if nothing else, you'll discover that rejection, like rain, falls on everyone.",
+      "exercises": [
+        {
+          "id": "r1",
+          "type": "choice",
+          "prompt": "What did the author's «CV of failures» include?",
+          "options": [
+            "Rejections and things he didn't achieve",
+            "His degrees and awards",
+            "Mistakes made by colleagues"
+          ],
+          "answer": "Rejections and things he didn't achieve"
+        },
+        {
+          "id": "r2",
+          "type": "choice",
+          "prompt": "Why did he publish it?",
+          "options": [
+            "To break the illusion of constant success",
+            "To look humble",
+            "To find a new job"
+          ],
+          "answer": "To break the illusion of constant success"
+        },
+        {
+          "id": "r3",
+          "type": "choice",
+          "prompt": "What happened to the student who wrote to him?",
+          "options": [
+            "She applied again and got the place.",
+            "She left academia.",
+            "She published her own CV of failures."
+          ],
+          "answer": "She applied again and got the place."
+        },
+        {
+          "id": "r4",
+          "type": "choice",
+          "prompt": "What limitation of the idea does the author admit?",
+          "options": [
+            "It's easy to publish once you've already succeeded.",
+            "Nobody reads such CVs.",
+            "Employers don't like it."
+          ],
+          "answer": "It's easy to publish once you've already succeeded."
+        },
+        {
+          "id": "r5",
+          "type": "choice",
+          "prompt": "Why are stories about failure «slightly dishonest», in his view?",
+          "options": [
+            "They are usually told only when there's a happy ending.",
+            "People exaggerate the failures.",
+            "They are invented."
+          ],
+          "answer": "They are usually told only when there's a happy ending."
+        },
+        {
+          "id": "r6",
+          "type": "choice",
+          "prompt": "What does «rejection, like rain, falls on everyone» mean?",
+          "options": [
+            "Everyone experiences rejection.",
+            "Rejection is temporary.",
+            "Rejection is good for growth."
+          ],
+          "answer": "Everyone experiences rejection."
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-listening-interview",
+      "level": "B2",
+      "unit": 1,
+      "section": "listening",
+      "title": "Tell me about a time you failed",
+      "titleRu": "Расскажите о своей неудаче",
+      "situation": "Поведенческий вопрос на собеседовании",
+      "explanation": "Это один из самых сложных вопросов на собеседовании. Слушайте, как кандидат берёт ответственность, а не ищет виноватых, и как переходит к выводам. Обратите внимание на would've и should've.",
+      "dialogue": [
+        {
+          "speaker": "Interviewer",
+          "text": "Could you tell me about a time when something you were responsible for didn't go well?"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "Sure. Two years ago I led the launch of a new booking feature for our mobile app. We'd spent four months on it, and on the day it went live, bookings actually dropped by fifteen per cent."
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "What went wrong?"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "Honestly, we'd built what we thought users wanted, not what they'd asked for. We'd tested it internally, but we hadn't shown it to a single real customer. If we'd done even five user interviews, we would've noticed that the new flow had an extra step that confused people."
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "How did you handle it?"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "First, I told my manager straight away and took responsibility — it was my call to skip user testing because of the deadline. Then we rolled back to the old version within a day, ran a week of interviews, and relaunched a simpler version a month later. That one increased bookings by eight per cent."
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "And what did you learn?"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "That a deadline is never a good reason to skip talking to users. I should've pushed back on the date. Now every feature on my team gets tested with at least five customers before launch, no exceptions."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l1",
+          "type": "choice",
+          "prompt": "What happened on launch day?",
+          "options": [
+            "Bookings dropped by 15%.",
+            "The app crashed.",
+            "Bookings went up by 15%."
+          ],
+          "answer": "Bookings dropped by 15%."
+        },
+        {
+          "id": "l2",
+          "type": "choice",
+          "prompt": "What was the main mistake?",
+          "options": [
+            "They hadn't tested it with real customers.",
+            "The developers made bugs.",
+            "The design was too old."
+          ],
+          "answer": "They hadn't tested it with real customers."
+        },
+        {
+          "id": "l3",
+          "type": "choice",
+          "prompt": "What did the candidate do first?",
+          "options": [
+            "Told the manager and took responsibility",
+            "Fixed the bug quietly",
+            "Blamed the designers"
+          ],
+          "answer": "Told the manager and took responsibility"
+        },
+        {
+          "id": "l4",
+          "type": "gap",
+          "prompt": "The relaunched version increased bookings by ___ per cent.",
+          "answer": [
+            "eight",
+            "8"
+          ]
+        },
+        {
+          "id": "l5",
+          "type": "listen",
+          "audio": "I should've pushed back on the date.",
+          "prompt": "Что значит фраза?",
+          "options": [
+            "Мне следовало настоять на переносе срока.",
+            "Мне надо было отодвинуть стол.",
+            "Я должен был ускорить работу."
+          ],
+          "answer": "Мне следовало настоять на переносе срока."
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-writing-reflection",
+      "level": "B2",
+      "unit": 1,
+      "section": "writing",
+      "title": "A reflective essay: a lesson I learned the hard way",
+      "titleRu": "Эссе-рефлексия: урок, полученный на горьком опыте",
+      "situation": "Блог, мотивационное письмо или эссе для поступления",
+      "explanation": "### Что отличает B2 от B1\n- Не просто «что случилось», а **анализ**: почему, что могло быть иначе, что изменилось.\n- Разнообразная грамматика: third / mixed conditional, Past Perfect, инверсия-лайт (*Only later did I realise…* — бонус).\n- Точная лексика вместо общих слов: **setback** вместо bad thing, **pay off** вместо be good.\n\n### Структура (220–260 слов)\n1. **Hook**: яркое начало-сцена или вывод: *The worst week of my career taught me more than any course.*\n2. **Context**: коротко, без лишних деталей.\n3. **What went wrong and why**: с честным разбором своей роли.\n4. **Counterfactual**: *If I had…, I would have… / If I hadn't…, I wouldn't be…*\n5. **What changed**: конкретные привычки сейчас.\n6. **Closing line**: обобщение без клише.",
+      "examples": [
+        "The worst week of my career taught me more than my entire degree.",
+        "Looking back, the warning signs had been there for months.",
+        "If I hadn't lost that client, I would never have learned to say no.",
+        "Only later did I realise how much I had underestimated the risk."
+      ],
+      "task": {
+        "prompt": "Напишите эссе-рефлексию (220–260 слов) об уроке, который вы получили на горьком опыте: работа, учёба, деньги, отношения или здоровье. Обязательно проанализируйте, что было бы, если бы вы поступили иначе, и что вы делаете по-другому сейчас.",
+        "checklist": [
+          "Сильное первое предложение",
+          "Минимум два third или mixed conditional",
+          "Минимум пять слов из урока: setback, pay off, resilience…",
+          "Запятые после вводных частей; нет запятой перед that",
+          "Конкретное изменение в поведении, а не общие слова"
+        ],
+        "model": "The most expensive lesson of my life cost me exactly $4,000 and three months of sleep.\n\nIn my second year as a freelance developer, a client offered me my biggest project so far: an online store for a chain of furniture shops. The budget was generous, the deadline was tight, and I was too flattered to ask questions. I didn't sign a proper contract, and I agreed to start without an advance payment.\n\nLooking back, the warning signs had been there from the start. The client changed the requirements every week, never answered emails about money, and kept saying that payment would come «after the launch». When the store finally went live, he disappeared.\n\nIf I had insisted on a written contract, I would have had something to take to court. If I had asked for even 30% in advance, the loss would have been bearable. And if I hadn't been so eager to please, I would probably have noticed that he was treating me like an employee, not a partner.\n\nThe setback hurt, but it paid off in an unexpected way. Today, I don't write a single line of code without a signed agreement and an advance payment, and I've lost count of the bad clients this rule has filtered out. More importantly, I've learned that saying no is a professional skill, not a sign of weakness.\n\nResilience, I now think, isn't about never falling. It's about making sure you never fall in the same place twice."
+      },
+      "exercises": [
+        {
+          "id": "w1",
+          "type": "choice",
+          "prompt": "Какое начало сильнее?",
+          "options": [
+            "The most expensive lesson of my life cost me $4,000.",
+            "In this essay I will write about a lesson.",
+            "Once upon a time there was a problem."
+          ],
+          "answer": "The most expensive lesson of my life cost me $4,000."
+        },
+        {
+          "id": "w2",
+          "type": "choice",
+          "prompt": "Какой глагол точнее заменит «was good in the end»?",
+          "options": [
+            "paid off",
+            "made good",
+            "turned good"
+          ],
+          "answer": "paid off"
+        },
+        {
+          "id": "w3",
+          "type": "order",
+          "words": [
+            "later",
+            "Only",
+            "did",
+            "I",
+            "realise",
+            "the risk"
+          ],
+          "answer": "Only later did I realise the risk",
+          "ru": "Лишь позже я осознал риск"
+        },
+        {
+          "id": "w4",
+          "type": "choice",
+          "prompt": "Где правильная пунктуация?",
+          "options": [
+            "Looking back, the signs were clear.",
+            "Looking back the signs, were clear.",
+            "Looking, back the signs were clear."
+          ],
+          "answer": "Looking back, the signs were clear."
+        }
+      ]
+    },
+    {
+      "id": "b2-u01-speaking-failure",
+      "level": "B2",
+      "unit": 1,
+      "section": "speaking",
+      "title": "Talk about a failure professionally",
+      "titleRu": "Говорить о неудаче профессионально",
+      "situation": "Собеседование: «What's your biggest mistake?» / «Tell me about a time you failed»",
+      "explanation": "### Чего ждёт интервьюер\nНе идеальности, а **зрелости**: вы признаёте ошибку, не обвиняете других, делаете выводы.\n\n### Формула\n1. **Ситуация** коротко: *In my previous role, I was responsible for…*\n2. **Ошибка — своими словами**: *I made the call to… / I underestimated…*\n3. **Последствия** — честно, с цифрой.\n4. **Что сделали, чтобы исправить**: *I took responsibility and…*\n5. **Вывод + что изменилось**: *If I'd…, I would have… Now I always…*\n\n### Фразы B2\n- **In hindsight, …** — Оглядываясь назад…\n- **It was my call.** — Это было моё решение.\n- **I take full responsibility for that.**\n- **The silver lining was that…** — Положительной стороной было…\n- **It's a mistake I haven't repeated since.**\n\n### Чего избегать\n- «I'm a perfectionist» — клише.\n- Обвинять коллег или клиента.\n- Выбирать катастрофу, которая ставит под сомнение вашу компетентность.",
+      "examples": [
+        "In hindsight, I should have raised the issue much earlier.",
+        "It was my call, and I take full responsibility for that.",
+        "The silver lining was that we built a much better testing process.",
+        "It's a mistake I haven't repeated since."
+      ],
+      "task": {
+        "prompt": "Запишите ответ на вопрос «Tell me about a time you failed» (около 2 минут) по формуле из пяти шагов. Используйте третье или смешанное условное и минимум три фразы B2 из урока.",
+        "checklist": [
+          "Ошибка признана своими словами, без обвинения других",
+          "Есть последствия с цифрой или фактом",
+          "Third / mixed conditional: If I'd…, I would have…",
+          "would've / should've звучат естественно",
+          "Конкретное изменение: Now I always…"
+        ],
+        "seconds": 120,
+        "model": "In my previous role, I was responsible for migrating our company's website to a new framework. I estimated that it would take six weeks, and I promised the business team a launch date. It was my call, and I made it without really investigating the old code. In fact, the migration took almost four months, and the marketing team had to cancel a campaign they had already paid for.\n\nIn hindsight, I underestimated the complexity because I wanted to look confident. If I'd spent even two days analysing the codebase, I would've given a much more realistic estimate, and the campaign wouldn't have been cancelled.\n\nWhen I realised we were behind, I told my manager immediately and took full responsibility. We split the migration into smaller releases, so users started getting improvements every two weeks. The silver lining was that this approach worked so well that the whole department adopted it.\n\nNow I always add a short investigation phase before I give any estimate, and I give a range instead of a single date. It's a mistake I haven't repeated since."
+      },
+      "exercises": [
+        {
+          "id": "sp1",
+          "type": "order",
+          "words": [
+            "full",
+            "I",
+            "take",
+            "responsibility",
+            "for that"
+          ],
+          "answer": "I take full responsibility for that",
+          "ru": "Я беру на себя полную ответственность за это"
+        },
+        {
+          "id": "sp2",
+          "type": "choice",
+          "prompt": "«Оглядываясь назад» —…",
+          "options": [
+            "In hindsight",
+            "In backsight",
+            "On behind"
+          ],
+          "answer": "In hindsight"
+        },
+        {
+          "id": "sp3",
+          "type": "choice",
+          "prompt": "Какой ответ на «What's your biggest weakness?» хуже всего?",
+          "options": [
+            "I'm a perfectionist, I work too hard.",
+            "I used to underestimate tasks, so now I add an investigation phase.",
+            "Public speaking was hard for me, so I joined a speaking club."
+          ],
+          "answer": "I'm a perfectionist, I work too hard."
+        },
+        {
+          "id": "sp4",
+          "type": "order",
+          "words": [
+            "lining",
+            "The",
+            "silver",
+            "was",
+            "a better process"
+          ],
+          "answer": "The silver lining was a better process",
+          "ru": "Плюсом стал более качественный процесс"
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "choice",
+      "prompt": "If I ___ harder, I would have passed.",
+      "options": [
+        "had studied",
+        "studied",
+        "would have studied"
+      ],
+      "answer": "had studied"
+    },
+    {
+      "id": "t2",
+      "type": "choice",
+      "prompt": "If he hadn't moved to Canada, he ___ English so well now.",
+      "options": [
+        "wouldn't speak",
+        "wouldn't have spoken",
+        "didn't speak"
+      ],
+      "answer": "wouldn't speak"
+    },
+    {
+      "id": "t3",
+      "type": "choice",
+      "prompt": "We ___ the match if our best player hadn't been injured.",
+      "options": [
+        "might have won",
+        "might win",
+        "had won"
+      ],
+      "answer": "might have won"
+    },
+    {
+      "id": "t4",
+      "type": "choice",
+      "prompt": "If she were more organised, she ___ the deadline last week.",
+      "options": [
+        "wouldn't have missed",
+        "wouldn't miss",
+        "hadn't missed"
+      ],
+      "answer": "wouldn't have missed"
+    },
+    {
+      "id": "t5",
+      "type": "gap",
+      "prompt": "The deal fell ___ at the last minute.",
+      "answer": "through"
+    },
+    {
+      "id": "t6",
+      "type": "gap",
+      "prompt": "All that practice finally paid ___.",
+      "answer": "off"
+    },
+    {
+      "id": "t7",
+      "type": "choice",
+      "prompt": "The ability to recover from difficulties is…",
+      "options": [
+        "resilience",
+        "residence",
+        "resistance"
+      ],
+      "answer": "resilience"
+    },
+    {
+      "id": "t8",
+      "type": "choice",
+      "prompt": "Как правильно?",
+      "options": [
+        "I would have helped.",
+        "I would of helped.",
+        "I would'of helped."
+      ],
+      "answer": "I would have helped."
+    },
+    {
+      "id": "t9",
+      "type": "listen",
+      "audio": "You should've asked me.",
+      "prompt": "Что значит фраза?",
+      "options": [
+        "Тебе следовало спросить меня.",
+        "Ты должен спросить меня.",
+        "Ты спросил меня."
+      ],
+      "answer": "Тебе следовало спросить меня."
+    },
+    {
+      "id": "t10",
+      "type": "dictation",
+      "text": "If I had known, I would have told you."
+    },
+    {
+      "id": "t11",
+      "type": "order",
+      "words": [
+        "hindsight",
+        "In",
+        ",",
+        "it was",
+        "a mistake"
+      ],
+      "answer": "In hindsight , it was a mistake"
+    },
+    {
+      "id": "t12",
+      "type": "choice",
+      "prompt": "Как правильно?",
+      "options": [
+        "I realised that I was wrong.",
+        "I realised, that I was wrong.",
+        "I realised that, I was wrong."
+      ],
+      "answer": "I realised that I was wrong."
+    }
+  ]
+}

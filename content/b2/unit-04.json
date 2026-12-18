@@ -1,0 +1,255 @@
+{
+  "level": "B2",
+  "unit": 4,
+  "title": "Education and learning",
+  "titleRu": "Образование и обучение",
+  "goal": "Обсуждать системы образования и способы обучения, ссылаться на исследования и общее мнение безлично, аргументированно сравнивать подходы.",
+  "lessons": [
+    {
+      "id": "b2-u04-grammar-impersonal-passive",
+      "level": "B2",
+      "unit": 4,
+      "section": "grammar",
+      "title": "It is believed that… / Finland is said to have the best schools",
+      "titleRu": "Безличный и сложный пассив",
+      "situation": "Вы пересказываете исследования и распространённые мнения, не называя источник",
+      "explanation": "Когда источник неизвестен, неважен или это «общее мнение», в английском используют **безличный пассив**. Это типично для новостей, статей и эссе.\n\n### Вариант 1: It + passive + that\n- **It is said that** Finnish schools give very little homework.\n- **It is believed that** children learn languages more easily.\n- **It has been shown that** sleep improves memory.\n- Глаголы: say, believe, think, know, report, claim, expect, estimate, consider\n\n### Вариант 2: Subject + passive + to-infinitive\nТот же смысл, но подлежащее — сам предмет разговора:\n- Finnish schools **are said to give** very little homework.\n- Children **are believed to learn** languages more easily.\n\n### Время инфинитива\n- Одновременно: He **is thought to be** the best teacher. — считается, что он (сейчас) лучший\n- Раньше: He **is thought to have studied** at Oxford. — считается, что учился\n- Процесс сейчас: The school **is reported to be planning** changes.\n\n### have something done — услуга\n- I **had my essay checked** by a tutor. — Мне проверил (кто-то другой).",
+      "examples": [
+        "It is estimated that 40% of students work while studying.",
+        "Einstein is said to have failed a maths exam — but that's a myth.",
+        "The new curriculum is expected to be introduced next year.",
+        "I had my CV reviewed by a career adviser."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "___ that reading aloud improves pronunciation.", "options": ["It is believed", "It believes", "They are believed"], "answer": "It is believed" },
+        { "id": "g2", "type": "choice", "prompt": "The university is said ___ the best library in Europe.", "options": ["to have", "having", "that it has"], "answer": "to have" },
+        { "id": "g3", "type": "choice", "prompt": "Shakespeare is thought ___ school at the age of 14.", "options": ["to have left", "to leave", "leaving"], "answer": "to have left", "explain": "Действие в прошлом — perfect infinitive." },
+        { "id": "g4", "type": "choice", "prompt": "The minister is expected ___ the reform tomorrow.", "options": ["to announce", "to have announced", "announcing"], "answer": "to announce" },
+        { "id": "g5", "type": "gap", "prompt": "It has been ___ that sleep improves memory. (show)", "answer": "shown" },
+        { "id": "g6", "type": "choice", "prompt": "I had my thesis ___ by a professional editor.", "options": ["proofread", "to proofread", "proofreading"], "answer": "proofread" },
+        { "id": "g7", "type": "order", "words": ["are", "Students", "reported", "to be", "unhappy", "with the changes"], "answer": "Students are reported to be unhappy with the changes", "ru": "Сообщается, что студенты недовольны изменениями" },
+        { "id": "g8", "type": "choice", "prompt": "Где ошибка?", "options": ["It is said him to be a genius.", "He is said to be a genius.", "It is said that he is a genius."], "answer": "It is said him to be a genius." }
+      ]
+    },
+    {
+      "id": "b2-u04-vocabulary-education",
+      "level": "B2",
+      "unit": 4,
+      "section": "vocabulary",
+      "title": "Curriculum, tuition fees and lifelong learning",
+      "titleRu": "Система образования",
+      "situation": "Вы сравниваете системы образования и способы учиться",
+      "explanation": "### Система\n- **curriculum** — учебная программа, **syllabus** — программа курса\n- **state / private school** — государственная / частная\n- **tuition fees** — плата за обучение, **scholarship** — стипендия (за заслуги)\n- **undergraduate / postgraduate** — бакалавриат / магистратура и выше\n- **compulsory** — обязательный, **optional / elective** — по выбору\n- **assessment** — оценивание, **continuous assessment** — накопительная оценка\n\n### Учёба\n- **rote learning / learn by heart** — зубрёжка / учить наизусть\n- **critical thinking** — критическое мышление\n- **hands-on** — практический\n- **self-taught** — самоучка\n- **lifelong learning** — обучение в течение всей жизни\n- **drop out of** — бросить (учёбу)\n- **catch up (with)** — нагнать\n- **fall behind** — отстать\n\n### Оценки\n- **grade** (амер.) / **mark** (брит.), **pass with distinction** — сдать с отличием",
+      "examples": [
+        "Tuition fees in the UK have tripled in the last fifteen years.",
+        "The curriculum focuses too much on rote learning and too little on critical thinking.",
+        "She dropped out of university and became a self-taught developer.",
+        "If you fall behind, it's hard to catch up."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Плата за обучение —…", "options": ["tuition fees", "teaching costs", "school taxes"], "answer": "tuition fees" },
+        { "id": "v2", "type": "choice", "prompt": "Зубрёжка —…", "options": ["rote learning", "root learning", "heart learning"], "answer": "rote learning" },
+        { "id": "v3", "type": "gap", "prompt": "He dropped ___ of college after one year.", "answer": "out" },
+        { "id": "v4", "type": "choice", "prompt": "Maths is ___ — every student must take it.", "options": ["compulsory", "optional", "elective"], "answer": "compulsory" },
+        { "id": "v5", "type": "gap", "prompt": "I was ill for a month and fell ___.", "answer": "behind" },
+        { "id": "v6", "type": "choice", "prompt": "Практический, «руками» —…", "options": ["hands-on", "hand-made", "on-hands"], "answer": "hands-on" }
+      ],
+      "vocab": [
+        { "word": "curriculum", "ipa": "/kəˈrɪkjələm/", "ru": "учебная программа", "level": "B2", "tags": ["education"], "example": "Coding is now part of the curriculum." },
+        { "word": "tuition fees", "ipa": "/tjuˈɪʃən fiːz/", "ru": "плата за обучение", "level": "B2", "tags": ["education"], "example": "Tuition fees are very high." },
+        { "word": "scholarship", "ipa": "/ˈskɒləʃɪp/", "ru": "стипендия (грант)", "level": "B2", "tags": ["education"], "example": "She won a full scholarship." },
+        { "word": "undergraduate", "ipa": "/ˌʌndəˈɡrædʒuət/", "ru": "студент бакалавриата", "level": "B2", "tags": ["education"], "example": "an undergraduate course" },
+        { "word": "postgraduate", "ipa": "/ˌpəʊstˈɡrædʒuət/", "ru": "магистрант, аспирант", "level": "B2", "tags": ["education"], "example": "postgraduate studies" },
+        { "word": "compulsory", "ipa": "/kəmˈpʌlsəri/", "ru": "обязательный", "level": "B2", "tags": ["education"], "example": "Education is compulsory until 16." },
+        { "word": "assessment", "ipa": "/əˈsesmənt/", "ru": "оценивание", "level": "B2", "tags": ["education"], "example": "Continuous assessment reduces exam stress." },
+        { "word": "rote learning", "ipa": "/ˈrəʊt ˌlɜːnɪŋ/", "ru": "зубрёжка", "level": "B2", "tags": ["education"], "example": "Rote learning is boring but sometimes useful." },
+        { "word": "critical thinking", "ipa": "/ˌkrɪtɪkəl ˈθɪŋkɪŋ/", "ru": "критическое мышление", "level": "B2", "tags": ["education"], "example": "Schools should teach critical thinking." },
+        { "word": "hands-on", "ipa": "/ˌhændz ˈɒn/", "ru": "практический", "level": "B2", "tags": ["education"], "example": "I prefer hands-on learning." },
+        { "word": "self-taught", "ipa": "/ˌself ˈtɔːt/", "ru": "самоучка", "level": "B2", "tags": ["education"], "example": "He's a self-taught programmer." },
+        { "word": "lifelong learning", "ipa": "/ˌlaɪflɒŋ ˈlɜːnɪŋ/", "ru": "обучение всю жизнь", "level": "B2", "tags": ["education"], "example": "Lifelong learning is essential in IT." },
+        { "word": "drop out", "ipa": "/ˌdrɒp ˈaʊt/", "ru": "бросить учёбу", "level": "B2", "tags": ["education"], "example": "Many students drop out in the first year." },
+        { "word": "fall behind", "ipa": "/ˌfɔːl bɪˈhaɪnd/", "ru": "отстать", "level": "B2", "tags": ["education"], "example": "Don't fall behind with your homework." },
+        { "word": "catch up", "ipa": "/ˌkætʃ ˈʌp/", "ru": "нагнать", "level": "B2", "tags": ["education"], "example": "I need to catch up on two lectures." },
+        { "word": "estimate", "ipa": "/ˈestɪmeɪt/", "ru": "оценивать (приблизительно)", "level": "B2", "tags": ["grammar"], "example": "It is estimated that 1 in 5 students work full-time." }
+      ]
+    },
+    {
+      "id": "b2-u04-phonetics-stress-shift",
+      "level": "B2",
+      "unit": 4,
+      "section": "phonetics",
+      "title": "a REcord, to reCORD: noun–verb stress shift",
+      "titleRu": "Ударение: существительное или глагол",
+      "situation": "Одно и то же слово звучит по-разному в зависимости от части речи",
+      "explanation": "Во многих двусложных словах ударение показывает часть речи:\n- **существительное / прилагательное** — ударение на **первом** слоге\n- **глагол** — на **втором**\n\n### Пары\n- a **RE**cord — to re**CORD**\n- a **PRE**sent (подарок) — to pre**SENT** (представить)\n- a **PRO**gress — to pro**GRESS**\n- an **OB**ject — to ob**JECT** (возражать)\n- a **CON**duct (поведение) — to con**DUCT** (проводить)\n- a **CON**flict — to con**FLICT**\n- an **IN**crease — to in**CREASE**\n- a **PER**mit (разрешение) — to per**MIT**\n- **PER**fect (прил.) — to per**FECT** (совершенствовать)\n\n### Гласный тоже меняется\nВ безударном слоге — /ə/ или /ɪ/: a **RE**cord /ˈrekɔːd/ — to re**CORD** /rɪˈkɔːd/.\n\n### Исключения\n**reSPECT, conTROL, deBATE, reSEARCH** (брит.) — одинаково в обеих частях речи.",
+      "examples": [
+        "Students' PROgress is assessed every term. — They proGRESS quickly.",
+        "Did you reCORD the lecture? — I'll keep a REcord.",
+        "She'll preSENT her research at the conference."
+      ],
+      "minimalPairs": [
+        { "a": "a record", "b": "to record", "ipaA": "/ˈrekɔːd/", "ipaB": "/rɪˈkɔːd/" },
+        { "a": "a present", "b": "to present", "ipaA": "/ˈprezənt/", "ipaB": "/prɪˈzent/" },
+        { "a": "an increase", "b": "to increase", "ipaA": "/ˈɪŋkriːs/", "ipaB": "/ɪnˈkriːs/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Где ударение в «We need to record the lesson»?", "options": ["re-CORD", "RE-cord"], "answer": "re-CORD" },
+        { "id": "p2", "type": "choice", "prompt": "Где ударение в «There's been an increase in fees»?", "options": ["IN-crease", "in-CREASE"], "answer": "IN-crease" },
+        { "id": "p3", "type": "listen", "audio": "She will present her project.", "prompt": "Какая часть речи «present»?", "options": ["Глагол (представить)", "Существительное (подарок)"], "answer": "Глагол (представить)" },
+        { "id": "p4", "type": "listen", "audio": "I object to this decision.", "prompt": "Что значит фраза?", "options": ["Я возражаю против этого решения.", "Это объект решения.", "Я объясняю это решение."], "answer": "Я возражаю против этого решения." },
+        { "id": "p5", "type": "choice", "prompt": "Где ударение в «Your progress is excellent»?", "options": ["PRO-gress", "pro-GRESS"], "answer": "PRO-gress" },
+        { "id": "p6", "type": "choice", "prompt": "Какое слово НЕ меняет ударение?", "options": ["respect", "record", "conflict"], "answer": "respect" }
+      ]
+    },
+    {
+      "id": "b2-u04-spelling-non-defining",
+      "level": "B2",
+      "unit": 4,
+      "section": "spelling",
+      "title": "My teacher, who was strict, … : commas in relative clauses",
+      "titleRu": "Запятые в определительных придаточных",
+      "situation": "Одна запятая меняет смысл предложения",
+      "explanation": "### Defining — без запятых\nПридаточное **определяет, о ком/чём речь**. Без него непонятно, кого имеем в виду.\n- The students **who failed the exam** must retake it. — только те, кто провалил\n- Можно **that** вместо who / which.\n\n### Non-defining — в запятых\nПридаточное добавляет **дополнительную информацию** о том, кто уже понятен. Его можно убрать.\n- My brother**,** who teaches maths**,** lives in Kazan. — брат один, дополнительная информация\n- Oxford**,** which was founded in the 12th century**,** is …\n- В non-defining **нельзя that**: ✗ Oxford, that was founded…\n- **Нельзя опустить** who / which.\n\n### Смысл меняется!\n- The students**,** who failed the exam**,** must retake it. — все студенты провалили и все пересдают\n- The students who failed the exam must retake it. — пересдают только провалившие\n\n### which о целом предложении\n- He passed with distinction**, which** surprised everyone. — запятая обязательна",
+      "examples": [
+        "My first English teacher, who was very strict, taught me to love grammar.",
+        "The course that I took last year was excellent.",
+        "She got a full scholarship, which meant she didn't pay any fees."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно? (у меня одна мама)", "options": ["My mother, who is a teacher, lives in Tver.", "My mother who is a teacher lives in Tver.", "My mother, that is a teacher, lives in Tver."], "answer": "My mother, who is a teacher, lives in Tver." },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["The book that I need is in the library.", "The book, that I need, is in the library.", "The book, which I need is in the library."], "answer": "The book that I need is in the library." },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["He passed, which surprised everyone.", "He passed which surprised everyone.", "He passed, that surprised everyone."], "answer": "He passed, which surprised everyone." },
+        { "id": "s4", "type": "choice", "prompt": "«The students, who were tired, went home» значит…", "options": ["Все студенты устали и ушли.", "Ушли только уставшие студенты."], "answer": "Все студенты устали и ушли." },
+        { "id": "s5", "type": "dictation", "text": "Moscow State University, which was founded in 1755, is the oldest in Russia.", "hint": "Дополнительная информация — в запятых" },
+        { "id": "s6", "type": "dictation", "text": "The teacher who helped me most was my coach.", "hint": "Определяющее — без запятых" }
+      ]
+    },
+    {
+      "id": "b2-u04-reading-learning-myths",
+      "level": "B2",
+      "unit": 4,
+      "section": "reading",
+      "title": "Three learning myths that refuse to die",
+      "titleRu": "Три живучих мифа об обучении",
+      "situation": "Научно-популярная статья о том, как мы учимся",
+      "explanation": "Статья построена по схеме «миф → что говорят исследования → практический вывод». Обратите внимание на безличный пассив: им обозначают распространённые мнения и данные исследований.",
+      "text": "Few areas of life are as full of confident myths as education. Teachers, parents and students repeat them with the best intentions, yet researchers have been trying to bury some of them for decades.\n\nMyth 1: people have «learning styles». It is widely believed that each of us is a visual, auditory or kinaesthetic learner, and that we learn best when teaching matches our style. The idea is intuitive and flattering, which explains its popularity. However, when it has been tested in controlled experiments, students taught in their «preferred» style have not been shown to learn more. What matters far more is matching the method to the content: maps are best learned visually, pronunciation through listening, whatever your «style».\n\nMyth 2: re-reading and highlighting are effective revision. Ask students how they prepare for exams, and most will describe reading their notes again, often with a highlighter in hand. These methods feel productive because the material becomes familiar. Familiarity, though, is not the same as memory. Techniques that feel harder — testing yourself, explaining ideas without notes, spacing revision over several weeks — are estimated to be up to twice as effective. The discomfort is, in fact, the point.\n\nMyth 3: some people are just «not maths people» or «bad at languages». This belief is thought to be one of the most damaging in education, because it becomes self-fulfilling. Students who believe their ability is fixed tend to give up when work gets difficult, whereas those who see ability as something that grows are more likely to persist. That said, the popular version of this idea has been oversimplified: simply telling children to «have a growth mindset» achieves little unless teachers also give them strategies and feedback.\n\nThe common thread? The methods that actually work often feel slower, harder and less satisfying than the myths. Which, perhaps, is exactly why the myths survive.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Why is the idea of learning styles so popular, according to the author?", "options": ["It is intuitive and flattering.", "It has been proven by research.", "Teachers are paid to use it."], "answer": "It is intuitive and flattering." },
+        { "id": "r2", "type": "choice", "prompt": "What matters more than learning style?", "options": ["Matching the method to the content", "The student's personality", "The teacher's experience"], "answer": "Matching the method to the content" },
+        { "id": "r3", "type": "choice", "prompt": "Why do re-reading and highlighting feel effective?", "options": ["The material becomes familiar.", "They take a long time.", "Teachers recommend them."], "answer": "The material becomes familiar." },
+        { "id": "r4", "type": "choice", "prompt": "Which technique is recommended?", "options": ["Testing yourself and spacing revision", "Highlighting key points", "Re-reading notes the night before"], "answer": "Testing yourself and spacing revision" },
+        { "id": "r5", "type": "choice", "prompt": "What is the author's criticism of the popular «growth mindset» idea?", "options": ["Just telling children about it achieves little without strategies.", "It is completely wrong.", "It only works for maths."], "answer": "Just telling children about it achieves little without strategies." },
+        { "id": "r6", "type": "choice", "prompt": "Why do the myths survive, according to the conclusion?", "options": ["Effective methods feel harder and less satisfying.", "Nobody has researched them.", "They are taught at universities."], "answer": "Effective methods feel harder and less satisfying." }
+      ]
+    },
+    {
+      "id": "b2-u04-listening-debate",
+      "level": "B2",
+      "unit": 4,
+      "section": "listening",
+      "title": "Is a university degree still worth it?",
+      "titleRu": "Стоит ли ещё высшее образование?",
+      "situation": "Фрагмент радиодебатов",
+      "explanation": "Два гостя с противоположными позициями. Отмечайте аргументы, цифры и то, в чём они всё-таки соглашаются. Обратите внимание на безличный пассив для ссылок на данные.",
+      "dialogue": [
+        { "speaker": "Host", "text": "Tonight's question: is a university degree still worth the cost? Dr Hughes, you run a university department. Let's start with you." },
+        { "speaker": "Dr Hughes", "text": "Thank you. The data is clear. Graduates are estimated to earn, on average, around thirty per cent more over their lifetime than non-graduates. And it's not only money: a degree teaches you to think critically, to argue, to manage your own time." },
+        { "speaker": "Host", "text": "Sam, you dropped out of university and founded a company that now employs two hundred people." },
+        { "speaker": "Sam", "text": "I did. And I'd say that average figure hides a lot. It's been reported that almost a third of graduates are in jobs that don't require a degree at all. Meanwhile, they're carrying tens of thousands in debt." },
+        { "speaker": "Dr Hughes", "text": "But that's an argument for better career guidance, not for abolishing degrees. Nobody wants a self-taught surgeon." },
+        { "speaker": "Sam", "text": "Fair enough — for medicine, law, engineering, absolutely. But in my industry, software, half of my best people are self-taught. We stopped asking for degrees five years ago, and the quality of our hires actually increased." },
+        { "speaker": "Host", "text": "Is there anything you agree on?" },
+        { "speaker": "Dr Hughes", "text": "I think we'd both agree that a degree shouldn't be the only route. Apprenticeships deserve far more respect than they get." },
+        { "speaker": "Sam", "text": "Completely. And universities could learn a lot from apprenticeships — especially about hands-on learning." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "gap", "prompt": "Graduates are estimated to earn about ___ per cent more over their lifetime.", "answer": ["thirty", "30"] },
+        { "id": "l2", "type": "choice", "prompt": "What is Sam's background?", "options": ["He dropped out and founded a company.", "He is a professor.", "He is a surgeon."], "answer": "He dropped out and founded a company." },
+        { "id": "l3", "type": "choice", "prompt": "What statistic does Sam mention?", "options": ["Almost a third of graduates are in jobs that don't need a degree.", "Half of graduates are unemployed.", "Most graduates have no debt."], "answer": "Almost a third of graduates are in jobs that don't need a degree." },
+        { "id": "l4", "type": "choice", "prompt": "What happened after Sam's company stopped asking for degrees?", "options": ["The quality of hires increased.", "They couldn't find staff.", "Salaries went down."], "answer": "The quality of hires increased." },
+        { "id": "l5", "type": "choice", "prompt": "What do both speakers agree on?", "options": ["Apprenticeships deserve more respect.", "Degrees are useless.", "Tuition should be free."], "answer": "Apprenticeships deserve more respect." }
+      ]
+    },
+    {
+      "id": "b2-u04-writing-proposal",
+      "level": "B2",
+      "unit": 4,
+      "section": "writing",
+      "title": "An article: the best way to learn a language",
+      "titleRu": "Статья: лучший способ выучить язык",
+      "situation": "Конкурс статей для студенческого журнала",
+      "explanation": "**Статья** (article) — жанр B2-экзаменов, отличный от эссе: она должна **увлечь читателя**.\n\n### Особенности\n- **Цепляющий заголовок**: вопрос, игра слов, неожиданное утверждение.\n- **Обращение к читателю**: *Have you ever…? You might think…, but…*\n- **Живой, но грамотный стиль**: допустимы сокращения, риторические вопросы.\n- **Личный опыт + факты**: *It has been shown that… In my experience…*\n- **Сильная концовка**: совет, призыв, неожиданный вывод.\n\n### Структура (230–270 слов)\n1. Заголовок\n2. Вступление-крючок с вопросом к читателю\n3. 2–3 абзаца с идеями (каждый — одна мысль)\n4. Вывод с обращением к читателю",
+      "examples": [
+        "Forget the Textbook: What Really Works When Learning a Language",
+        "Have you ever studied a language for years and still frozen when a waiter spoke to you?",
+        "It has been shown that just twenty minutes of daily practice beats a three-hour weekly class.",
+        "So close this magazine, open your mouth and make your first mistake today."
+      ],
+      "task": {
+        "prompt": "Напишите статью (230–270 слов) для студенческого журнала: «What's the best way to learn a foreign language?» Используйте личный опыт и ссылки на исследования (безличный пассив).",
+        "checklist": [
+          "Цепляющий заголовок и вопрос к читателю в начале",
+          "Минимум два безличных пассива: It is believed / is said to",
+          "Хотя бы одно non-defining relative clause с запятыми",
+          "Каждый абзац — одна идея",
+          "Сильная концовка с обращением к читателю"
+        ],
+        "model": "Stop Studying English (And Start Using It)\n\nHave you ever spent years learning English at school, only to freeze completely the first time a real person asked you a question? If so, you're not alone — and it isn't your fault.\n\nIt is widely believed that the key to a language is grammar. Grammar matters, of course, but it is estimated that most of what we remember comes from repeated, meaningful use, not from rules. My own breakthrough came not in a classroom but in an online game, where my teammates, who were from Canada and Australia, didn't care about my mistakes as long as I could explain where the enemy was.\n\nThe second secret is little and often. Research into memory has shown that twenty minutes a day is far more effective than a three-hour lesson once a week. Your brain needs time to forget a little and then remember again — that's how words move into long-term memory.\n\nFinally, embrace discomfort. Speaking feels awkward, and listening to native speakers can be exhausting. But the moments when you struggle are exactly the moments when you're learning. Polyglots are often said to have a special talent; in reality, most of them are simply people who got used to making mistakes in public.\n\nSo here's my challenge to you. Tonight, instead of opening your textbook, record yourself speaking English for two minutes. Listen back. Cringe a little. Then do it again tomorrow. In six months, you'll be amazed at the difference."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Какой заголовок лучше для статьи?", "options": ["Stop Studying English (And Start Using It)", "Article About Language Learning", "My Essay"], "answer": "Stop Studying English (And Start Using It)" },
+        { "id": "w2", "type": "choice", "prompt": "Чем статья отличается от эссе?", "options": ["Она увлекает и обращается к читателю.", "Она всегда формальная.", "В ней нет абзацев."], "answer": "Она увлекает и обращается к читателю." },
+        { "id": "w3", "type": "order", "words": ["been", "It has", "shown", "that", "short daily practice", "works best"], "answer": "It has been shown that short daily practice works best", "ru": "Доказано, что короткая ежедневная практика эффективнее всего" },
+        { "id": "w4", "type": "choice", "prompt": "Как правильно?", "options": ["My teacher, who was from Canada, was patient.", "My teacher who was from Canada, was patient.", "My teacher, that was from Canada, was patient."], "answer": "My teacher, who was from Canada, was patient." }
+      ]
+    },
+    {
+      "id": "b2-u04-speaking-compare",
+      "level": "B2",
+      "unit": 4,
+      "section": "speaking",
+      "title": "Compare education systems and methods",
+      "titleRu": "Сравнить системы и методы обучения",
+      "situation": "Вопрос на экзамене или собеседовании: «How has your education prepared you for this job?»",
+      "explanation": "### Сравнение\n- **Compared to…, … is much more…**\n- **Whereas in Russia…, in Finland…**\n- **One major difference is that…**\n- **Both systems have their strengths.**\n\n### Ссылка на данные без точного источника\n- **I've read that… / Apparently, …**\n- **It's generally believed that…**\n- **Studies suggest that…**\n\n### Оценить своё образование\n- **What my education gave me was…**\n- **Looking back, I wish there had been more…**\n- **Most of what I use at work I learned on the job / by myself.**\n\n### Смягчить критику\n- **To be fair, …**\n- **It's not that…, it's more that…**",
+      "examples": [
+        "Compared to my school, Finnish schools are said to give much less homework.",
+        "What my degree gave me was the ability to learn quickly, not specific skills.",
+        "It's not that the teachers were bad, it's more that the system rewarded memorising."
+      ],
+      "task": {
+        "prompt": "Запишите ответ (около 2 минут): как ваше образование (школа, университет, курсы, самообучение) подготовило вас к работе? Сравните его с другой системой или методом, оцените сильные и слабые стороны.",
+        "checklist": [
+          "Есть сравнение: Compared to… / Whereas…",
+          "Минимум один безличный пассив: It's generally believed that…",
+          "Мягкая критика: It's not that…, it's more that…",
+          "Ударение в парах: PROgress / proGRESS, REcord / reCORD",
+          "Личный вывод о себе"
+        ],
+        "seconds": 120,
+        "model": "I studied economics at a fairly traditional university, where most of the assessment was based on final exams. Looking back, what my education gave me was discipline and a solid foundation in maths. It's not that the teaching was bad — some of my professors were brilliant — it's more that the system rewarded memorising rather than understanding. Whereas in many Western universities students are graded continuously, we had one big exam at the end of each term, so most people crammed the night before.\n\nTo be fair, that pressure taught me to cope with stress. But honestly, most of the skills I use as a developer, I learned by myself — online courses, documentation, and building my own projects. It's generally believed that you need a computer science degree to work in IT, but in my team, almost half of the engineers are self-taught.\n\nIf I could change one thing, I wish there had been more hands-on projects and teamwork. That's what real work is actually like."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["that", "It's not", "the teachers were bad", ", it's more that", "the system was old"], "answer": "It's not that the teachers were bad , it's more that the system was old", "ru": "Не то чтобы учителя были плохими, скорее система устарела" },
+        { "id": "sp2", "type": "choice", "prompt": "Как сравнить две системы?", "options": ["Whereas in Russia…, in Finland…", "When in Russia, then in Finland…", "In Russia is, but Finland is…"], "answer": "Whereas in Russia…, in Finland…" },
+        { "id": "sp3", "type": "choice", "prompt": "«Жаль, что не было больше практики» —…", "options": ["I wish there had been more practice.", "I wish there was more practice before.", "I wish would be more practice."], "answer": "I wish there had been more practice." },
+        { "id": "sp4", "type": "choice", "prompt": "«Справедливости ради» —…", "options": ["To be fair,", "For the justice,", "Fairly saying,"], "answer": "To be fair," }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "___ that the exam will be easier this year.", "options": ["It is expected", "It expects", "They are expected"], "answer": "It is expected" },
+    { "id": "t2", "type": "choice", "prompt": "The professor is said ___ three languages.", "options": ["to speak", "speaking", "that speaks"], "answer": "to speak" },
+    { "id": "t3", "type": "choice", "prompt": "He is believed ___ from Harvard in 1998.", "options": ["to have graduated", "to graduate", "graduating"], "answer": "to have graduated" },
+    { "id": "t4", "type": "choice", "prompt": "I had my essay ___ by a tutor.", "options": ["checked", "to check", "checking"], "answer": "checked" },
+    { "id": "t5", "type": "choice", "prompt": "Плата за обучение —…", "options": ["tuition fees", "teaching price", "school bills"], "answer": "tuition fees" },
+    { "id": "t6", "type": "gap", "prompt": "She dropped ___ of university after a year.", "answer": "out" },
+    { "id": "t7", "type": "choice", "prompt": "Обязательный (предмет) —…", "options": ["compulsory", "optional", "elective"], "answer": "compulsory" },
+    { "id": "t8", "type": "choice", "prompt": "Где ударение в «to record a podcast»?", "options": ["re-CORD", "RE-cord"], "answer": "re-CORD" },
+    { "id": "t9", "type": "choice", "prompt": "Как правильно? (у меня один брат)", "options": ["My brother, who is a doctor, lives in Kazan.", "My brother who is a doctor lives in Kazan.", "My brother, that is a doctor, lives in Kazan."], "answer": "My brother, who is a doctor, lives in Kazan." },
+    { "id": "t10", "type": "dictation", "text": "It is believed that sleep improves memory." },
+    { "id": "t11", "type": "order", "words": ["are", "Students", "said", "to be", "stressed"], "answer": "Students are said to be stressed" },
+    { "id": "t12", "type": "choice", "prompt": "He passed with distinction, ___ surprised everyone.", "options": ["which", "that", "who"], "answer": "which" }
+  ]
+}

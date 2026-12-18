@@ -1,0 +1,255 @@
+{
+  "level": "A2",
+  "unit": 4,
+  "title": "Health and feeling well",
+  "titleRu": "Здоровье и самочувствие",
+  "goal": "Описать симптомы врачу или в аптеке, понять рекомендации и дать совет другу, который плохо себя чувствует.",
+  "lessons": [
+    {
+      "id": "a2-u04-grammar-should-must",
+      "level": "A2",
+      "unit": 4,
+      "section": "grammar",
+      "title": "Should, must, have to: You should see a doctor",
+      "titleRu": "Совет и необходимость: should / must / have to",
+      "situation": "Друг заболел, а врач объясняет, что делать",
+      "explanation": "### Should — совет\n- You **should** drink more water. — Тебе стоит…\n- You **shouldn't** go to work today. — Тебе не стоит…\n- **Should** I take a painkiller? — Мне стоит…?\n\n### Must — сильная необходимость, правило или собственное решение\n- You **must** take this medicine three times a day. (слова врача)\n- I **must** call my mum. (я сам так решил)\n\n### Have to — необходимость по внешним обстоятельствам\n- I **have to** work tomorrow. — Мне приходится (работа требует).\n- She **has to** stay in bed. — Ей нужно (так велел врач).\n- В прошедшем времени только had to: I **had to** go to hospital.\n\n### Главная ловушка — отрицания\n- **mustn't** — **нельзя**: You **mustn't** drink alcohol with these pills.\n- **don't have to** — **не обязательно**: You **don't have to** come back if you feel better.\n\nПосле should, must и have to — глагол без to (кроме have **to**): should **go**, must **stay**.",
+      "examples": [
+        "You look terrible. You should go home and rest.",
+        "You must take two tablets after every meal.",
+        "I can't come tonight — I have to see the dentist.",
+        "You mustn't eat anything before the blood test.",
+        "You don't have to make an appointment. Just come in."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "You've got a cold. You ___ stay at home.", "options": ["should", "shouldn't", "mustn't"], "answer": "should" },
+        { "id": "g2", "type": "choice", "prompt": "You ___ smoke in the hospital. It's forbidden.", "options": ["mustn't", "don't have to", "should"], "answer": "mustn't" },
+        { "id": "g3", "type": "choice", "prompt": "It's free. You ___ pay.", "options": ["don't have to", "mustn't", "shouldn't to"], "answer": "don't have to", "explain": "Не обязательно — don't have to." },
+        { "id": "g4", "type": "gap", "prompt": "She ___ to wear glasses for reading. (have)", "answer": "has" },
+        { "id": "g5", "type": "gap", "prompt": "Yesterday I ___ to go to the hospital. (прош. время от have to)", "answer": "had" },
+        { "id": "g6", "type": "choice", "prompt": "Где ошибка?", "options": ["You should to rest.", "You should rest.", "You have to rest."], "answer": "You should to rest.", "explain": "После should — без to." },
+        { "id": "g7", "type": "order", "words": ["I", "Should", "a doctor", "see", "?"], "answer": "Should I see a doctor ?", "ru": "Мне стоит сходить к врачу?" },
+        { "id": "g8", "type": "choice", "prompt": "Врач: «You ___ take these pills with food.» (обязательно)", "options": ["must", "can", "don't have to"], "answer": "must" }
+      ]
+    },
+    {
+      "id": "a2-u04-vocabulary-symptoms",
+      "level": "A2",
+      "unit": 4,
+      "section": "vocabulary",
+      "title": "I've got a headache",
+      "titleRu": "Тело, симптомы и лечение",
+      "situation": "Вы описываете самочувствие врачу или фармацевту",
+      "explanation": "### Что болит\n- **I've got a headache / a stomachache / a toothache / a backache** — болит голова / живот / зуб / спина\n- **I've got a sore throat** — болит горло\n- **My leg hurts. / It hurts here.** — болит нога / болит здесь\n\n### Симптомы\n- **a cold** — простуда, **the flu** — грипп\n- **a temperature / a fever** — температура\n- **a cough** — кашель, **a runny nose** — насморк\n- **I feel sick** — меня тошнит (брит.), **I feel dizzy** — кружится голова\n- **I'm allergic to…** — у меня аллергия на…\n\n### Лечение\n- **make an appointment** — записаться на приём\n- **prescription** — рецепт, **pills / tablets** — таблетки\n- **painkillers** — обезболивающее\n- **rest** — отдыхать, **get better** — поправиться\n\nОбратите внимание: в английском **have got** a headache, а не «my head hurts me».",
+      "examples": [
+        "I've got a sore throat and a runny nose.",
+        "I feel dizzy. Can I sit down?",
+        "I'd like to make an appointment with a doctor.",
+        "I'm allergic to penicillin."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Болит горло — это…", "options": ["a sore throat", "a throatache", "a bad neck"], "answer": "a sore throat" },
+        { "id": "v2", "type": "gap", "prompt": "I've got a ___. My head hurts.", "answer": "headache" },
+        { "id": "v3", "type": "choice", "prompt": "My knee ___ when I walk.", "options": ["hurts", "aches me", "is pain"], "answer": "hurts" },
+        { "id": "v4", "type": "choice", "prompt": "Записаться к врачу — это…", "options": ["make an appointment", "do a meeting", "take a date"], "answer": "make an appointment" },
+        { "id": "v5", "type": "gap", "prompt": "I hope you get ___ soon! (поправишься)", "answer": "better" },
+        { "id": "v6", "type": "choice", "prompt": "Лекарство от боли — это…", "options": ["painkillers", "prescriptions", "temperatures"], "answer": "painkillers" }
+      ],
+      "vocab": [
+        { "word": "headache", "ipa": "/ˈhedeɪk/", "ru": "головная боль", "level": "A2", "tags": ["health"], "example": "I've got a terrible headache." },
+        { "word": "stomachache", "ipa": "/ˈstʌməkeɪk/", "ru": "боль в животе", "level": "A2", "tags": ["health"], "example": "I ate too much and got a stomachache." },
+        { "word": "sore throat", "ipa": "/ˌsɔː ˈθrəʊt/", "ru": "больное горло", "level": "A2", "tags": ["health"], "example": "Tea with honey helps a sore throat." },
+        { "word": "cough", "ipa": "/kɒf/", "ru": "кашель; кашлять", "level": "A2", "tags": ["health"], "example": "How long have you had this cough?" },
+        { "word": "runny nose", "ipa": "/ˌrʌni ˈnəʊz/", "ru": "насморк", "level": "A2", "tags": ["health"], "example": "I've got a cold and a runny nose." },
+        { "word": "temperature", "ipa": "/ˈtemprətʃə/", "ru": "температура", "level": "A2", "tags": ["health"], "example": "She's got a high temperature." },
+        { "word": "the flu", "ipa": "/ðə ˈfluː/", "ru": "грипп", "level": "A2", "tags": ["health"], "example": "Half the office has the flu." },
+        { "word": "hurt", "ipa": "/hɜːt/", "ru": "болеть; причинять боль", "level": "A2", "tags": ["health"], "example": "My back hurts." },
+        { "word": "dizzy", "ipa": "/ˈdɪzi/", "ru": "чувствующий головокружение", "level": "A2", "tags": ["health"], "example": "I feel dizzy when I stand up." },
+        { "word": "allergic", "ipa": "/əˈlɜːdʒɪk/", "ru": "аллергичный", "level": "A2", "tags": ["health"], "example": "I'm allergic to cats." },
+        { "word": "appointment", "ipa": "/əˈpɔɪntmənt/", "ru": "запись на приём", "level": "A2", "tags": ["health"], "example": "I have a doctor's appointment at ten." },
+        { "word": "prescription", "ipa": "/prɪˈskrɪpʃən/", "ru": "рецепт (врача)", "level": "A2", "tags": ["health"], "example": "You need a prescription for this." },
+        { "word": "painkiller", "ipa": "/ˈpeɪnkɪlə/", "ru": "обезболивающее", "level": "A2", "tags": ["health"], "example": "Take a painkiller and lie down." },
+        { "word": "medicine", "ipa": "/ˈmedsən/", "ru": "лекарство", "level": "A2", "tags": ["health"], "example": "Did you take your medicine?" },
+        { "word": "get better", "ipa": "/ˌɡet ˈbetə/", "ru": "поправляться", "level": "A2", "tags": ["health"], "example": "Get better soon!" },
+        { "word": "should", "ipa": "/ʃʊd/", "ru": "следует (совет)", "level": "A2", "tags": ["grammar"], "example": "You should rest." }
+      ]
+    },
+    {
+      "id": "a2-u04-phonetics-tricky-words",
+      "level": "A2",
+      "unit": 4,
+      "section": "phonetics",
+      "title": "Stomach, cough, muscle: say it right",
+      "titleRu": "Трудные слова темы «здоровье»",
+      "situation": "Вы у врача и хотите, чтобы вас поняли с первого раза",
+      "explanation": "В словах о здоровье написание сильно расходится с произношением.\n\n### ch = /k/\n- **ache** /eɪk/, head**ache** /ˈhedeɪk/, **stomach** /ˈstʌmək/\n- Не «стомач»: **«стáмэк»**.\n\n### -ough — пять вариантов\n- c**ough** /kɒf/ — «коф»\n- en**ough** /ɪˈnʌf/ — «инáф»\n- thr**ough** /θruː/ — «сру» (с th)\n- th**ough** /ðəʊ/ — «зоу» (с th)\n- b**ough**t /bɔːt/ — «бот»\n\n### Немые буквы\n- mu**s**cle /ˈmʌsəl/ — c не читается\n- **k**nee /niː/ — k не читается\n- **w**rist /rɪst/ — w не читается\n- medi**c**ine /ˈmedsən/ — в британском всего два слога\n\n### Ударение\n**TEM**perature (три слога: «тЭмпрэчэ»), al**LER**gic, ap**POINT**ment.",
+      "examples": [
+        "I've got a stomachache and a bad cough.",
+        "My knee and my wrist hurt.",
+        "Take this medicine for your muscles."
+      ],
+      "minimalPairs": [
+        { "a": "cough", "b": "cuff", "ipaA": "/kɒf/", "ipaB": "/kʌf/" },
+        { "a": "knee", "b": "need", "ipaA": "/niː/", "ipaB": "/niːd/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Как звучит ch в «stomach»?", "options": ["/k/", "/tʃ/", "/ʃ/"], "answer": "/k/" },
+        { "id": "p2", "type": "choice", "prompt": "Какая буква не читается в «knee»?", "options": ["k", "n", "e"], "answer": "k" },
+        { "id": "p3", "type": "choice", "prompt": "Как читается «cough»?", "options": ["/kɒf/ — «коф»", "/kaʊ/ — «кау»", "/kʌtʃ/ — «кач»"], "answer": "/kɒf/ — «коф»" },
+        { "id": "p4", "type": "listen", "audio": "I've got a stomachache.", "prompt": "Что болит?", "options": ["Живот", "Голова", "Спина"], "answer": "Живот" },
+        { "id": "p5", "type": "listen", "audio": "My wrist hurts.", "prompt": "Что болит?", "options": ["Запястье", "Голова", "Колено"], "answer": "Запястье" },
+        { "id": "p6", "type": "choice", "prompt": "Где ударение в «appointment»?", "options": ["ap-POINT-ment", "AP-point-ment", "ap-point-MENT"], "answer": "ap-POINT-ment" }
+      ]
+    },
+    {
+      "id": "a2-u04-spelling-compounds",
+      "level": "A2",
+      "unit": 4,
+      "section": "spelling",
+      "title": "Headache, toothache, painkiller: compound words",
+      "titleRu": "Сложные слова: слитно, раздельно, через дефис",
+      "situation": "Вы пишете сообщение начальнику, что заболели",
+      "explanation": "Английские сложные слова пишутся тремя способами, и это надо запоминать.\n\n### Слитно\n- **headache, toothache, backache, painkiller, bedroom, weekend, healthcare**\n\n### Раздельно\n- **sore throat, runny nose, first aid** — первая помощь, **blood test, eye drops**\n\n### Через дефис — чаще прилагательные из двух слов перед существительным\n- a **well-known** doctor, a **two-day** course, a **long-term** problem\n- Но: The course lasts **two days**. (после существительного — раздельно)\n\n### Сообщение «я заболел»\n- **I'm off sick today.** — Я сегодня на больничном.\n- **I've got a high temperature, so I'm going to stay at home.**",
+      "examples": [
+        "Sorry, I'm off sick today. I've got a bad headache and a sore throat.",
+        "The doctor gave me a three-day course of antibiotics.",
+        "Do you have any eye drops?"
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно?", "options": ["toothache", "tooth ache", "tooth-ache"], "answer": "toothache" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["first aid", "firstaid", "first-aid kit"], "answer": "first aid" },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["a two-day course", "a two days course", "a twoday course"], "answer": "a two-day course" },
+        { "id": "s4", "type": "gap", "prompt": "I took a pain___ and went to bed. (обезболивающее)", "answer": "killer", "explain": "painkiller — слитно." },
+        { "id": "s5", "type": "dictation", "text": "I'm off sick today.", "hint": "Апостроф в I'm" },
+        { "id": "s6", "type": "dictation", "text": "I've got a sore throat and a headache.", "hint": "headache — слитно" }
+      ]
+    },
+    {
+      "id": "a2-u04-reading-sleep",
+      "level": "A2",
+      "unit": 4,
+      "section": "reading",
+      "title": "Five myths about sleep",
+      "titleRu": "Пять мифов о сне",
+      "situation": "Статья в журнале о здоровье",
+      "explanation": "Статья построена как список. Для каждого мифа найдите, что думают люди и что на самом деле. Вопросы с True / False проверяют именно эту разницу.",
+      "text": "We spend about a third of our lives asleep, but there are many strange ideas about sleep. Here are five of them.\n\n1. «Everyone needs eight hours.» Not exactly. Most adults need between seven and nine hours, but some people feel great after seven, and teenagers often need more than nine.\n\n2. «You can catch up on sleep at the weekend.» A long lie-in on Sunday helps a little, but it doesn't fix a week of short nights. You should try to go to bed at the same time every day — even on Saturdays.\n\n3. «Watching TV in bed helps you relax.» In fact, light from screens tells your brain that it's daytime. Doctors say you shouldn't use your phone or watch TV for an hour before sleep.\n\n4. «A glass of wine helps you sleep.» Alcohol can help you fall asleep faster, but your sleep is worse in the second half of the night, and you wake up more tired.\n\n5. «If you can't sleep, you should stay in bed.» Actually, it's better to get up after twenty minutes, go to another room and do something quiet, like reading a paper book. Go back to bed when you feel sleepy.\n\nAnd one thing that is true: exercise helps. But you don't have to run a marathon — a thirty-minute walk is enough.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "How much sleep do most adults need?", "options": ["7–9 hours", "Exactly 8 hours", "More than 9 hours"], "answer": "7–9 hours" },
+        { "id": "r2", "type": "choice", "prompt": "A long lie-in at the weekend fixes a week of short nights. True or false?", "options": ["True", "False"], "answer": "False" },
+        { "id": "r3", "type": "choice", "prompt": "Why shouldn't you use your phone before sleep?", "options": ["The light tells your brain it's daytime.", "It's too noisy.", "It makes you hungry."], "answer": "The light tells your brain it's daytime." },
+        { "id": "r4", "type": "choice", "prompt": "What does alcohol do, according to the article?", "options": ["It makes sleep worse later in the night.", "It helps you sleep better all night.", "It has no effect."], "answer": "It makes sleep worse later in the night." },
+        { "id": "r5", "type": "gap", "prompt": "If you can't sleep, get up after ___ minutes.", "answer": ["twenty", "20"] },
+        { "id": "r6", "type": "choice", "prompt": "What kind of exercise is enough?", "options": ["A thirty-minute walk", "A marathon", "Two hours at the gym"], "answer": "A thirty-minute walk" }
+      ]
+    },
+    {
+      "id": "a2-u04-listening-doctor",
+      "level": "A2",
+      "unit": 4,
+      "section": "listening",
+      "title": "At the doctor's",
+      "titleRu": "На приёме у врача",
+      "situation": "Пациент описывает симптомы, врач даёт рекомендации",
+      "explanation": "Слушайте, какие симптомы у пациента и как долго, а затем — что советует врач. Обратите внимание на should, must и don't have to в речи врача.",
+      "dialogue": [
+        { "speaker": "Doctor", "text": "Good morning. What seems to be the problem?" },
+        { "speaker": "Patient", "text": "I've had a bad cough and a sore throat for about five days." },
+        { "speaker": "Doctor", "text": "Have you got a temperature?" },
+        { "speaker": "Patient", "text": "Yes, it was thirty-eight this morning. And I feel really tired." },
+        { "speaker": "Doctor", "text": "Let me listen to your chest… Breathe in… and out. OK, it's not serious. It's a virus." },
+        { "speaker": "Patient", "text": "Do I need antibiotics?" },
+        { "speaker": "Doctor", "text": "No, antibiotics don't help with viruses. You should drink a lot of warm water and rest for a few days. You mustn't go to work this week." },
+        { "speaker": "Patient", "text": "Can I take something for the throat?" },
+        { "speaker": "Doctor", "text": "Yes, these throat sweets are good. You don't have to get a prescription — you can buy them at any pharmacy. If you don't feel better in a week, come back." },
+        { "speaker": "Patient", "text": "Thank you, doctor." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "How long has the patient had a cough?", "options": ["About five days", "About two weeks", "Since this morning"], "answer": "About five days" },
+        { "id": "l2", "type": "gap", "prompt": "The patient's temperature was ___ degrees this morning.", "answer": ["thirty-eight", "38"] },
+        { "id": "l3", "type": "choice", "prompt": "Why doesn't the doctor give antibiotics?", "options": ["It's a virus.", "The patient is allergic.", "They are too expensive."], "answer": "It's a virus." },
+        { "id": "l4", "type": "choice", "prompt": "What mustn't the patient do?", "options": ["Go to work this week", "Drink warm water", "Buy throat sweets"], "answer": "Go to work this week" },
+        { "id": "l5", "type": "listen", "audio": "What seems to be the problem?", "prompt": "Что спросил врач?", "options": ["На что жалуетесь?", "Где проблема?", "Это серьёзно?"], "answer": "На что жалуетесь?" }
+      ]
+    },
+    {
+      "id": "a2-u04-writing-advice",
+      "level": "A2",
+      "unit": 4,
+      "section": "writing",
+      "title": "Advice to a friend",
+      "titleRu": "Совет другу",
+      "situation": "Друг пишет, что постоянно устаёт и плохо спит",
+      "explanation": "### Как давать советы\n- **You should… / You shouldn't…**\n- **Why don't you…?** — Почему бы тебе не…?\n- **Have you tried…ing?** — Ты пробовал…?\n- **If I were you, I'd…** — На твоём месте я бы…\n- **It might be a good idea to…** — Возможно, стоит…\n\n### Структура ответа\n1. Сочувствие: **I'm sorry to hear that. / That sounds hard.**\n2. 2–3 совета с разными фразами.\n3. Поддержка: **I hope you feel better soon! / Let me know how it goes.**",
+      "examples": [
+        "I'm sorry to hear you're not sleeping well.",
+        "Why don't you go for a walk in the evening?",
+        "Have you tried switching off your phone an hour before bed?"
+      ],
+      "task": {
+        "prompt": "Друг пишет: «I'm always tired, I sleep badly and I've got headaches at work». Ответьте ему (70–90 слов): посочувствуйте, дайте три совета разными фразами и поддержите.",
+        "checklist": [
+          "Есть сочувствие в начале",
+          "Три совета тремя разными конструкциями",
+          "После should — глагол без to",
+          "Have you tried + -ing",
+          "Тёплое завершение"
+        ],
+        "model": "Hi Sam,\n\nI'm sorry to hear that you're always tired — that sounds really hard. I think you should go to bed at the same time every day, even at weekends. Have you tried switching off your phone an hour before sleep? It really helped me. And why don't you take a short walk at lunchtime? Fresh air is great for headaches. If you don't feel better in two weeks, you should see a doctor.\n\nI hope you feel better soon! Let me know how it goes.\n\nTake care,\nDina"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Have you tried ___ less coffee?", "options": ["drinking", "drink", "to drink"], "answer": "drinking" },
+        { "id": "w2", "type": "gap", "prompt": "Why ___ you go to bed earlier?", "answer": "don't" },
+        { "id": "w3", "type": "order", "words": ["sorry", "I'm", "to", "that", "hear"], "answer": "I'm sorry to hear that", "ru": "Жаль это слышать" },
+        { "id": "w4", "type": "choice", "prompt": "If I were you, ___ see a doctor.", "options": ["I'd", "I will", "I"], "answer": "I'd" }
+      ]
+    },
+    {
+      "id": "a2-u04-speaking-symptoms",
+      "level": "A2",
+      "unit": 4,
+      "section": "speaking",
+      "title": "Describe your symptoms",
+      "titleRu": "Объясните врачу, что болит",
+      "situation": "Приём у врача или разговор в аптеке за границей",
+      "explanation": "### Схема у врача\n1. Что: **I've got… / My… hurts.**\n2. Как долго: **for three days / since Monday**\n3. Подробности: **It's worse at night. / It hurts when I…**\n4. Важное: **I'm allergic to… / I'm taking…** (принимаю лекарство)\n5. Вопросы: **Is it serious? / How often should I take it? / Should I stay at home?**\n\n### В аптеке\n- **Can you recommend something for…?** — Что посоветуете от…?\n- **Do I need a prescription for this?**",
+      "examples": [
+        "I've had a headache since Monday. It's worse in the evening.",
+        "It hurts when I swallow.",
+        "Can you recommend something for a cough?"
+      ],
+      "task": {
+        "prompt": "Запишите две части (до 90 секунд): 1) вы у врача: опишите 2–3 симптома, как давно, что усиливает боль, и задайте два вопроса; 2) дайте устный совет другу, который простудился.",
+        "checklist": [
+          "Использовал(а) I've got / My … hurts",
+          "Сказал(а), как давно: for / since",
+          "Задал(а) два вопроса врачу",
+          "В советах should / shouldn't / why don't you",
+          "stomach, cough, ache — правильное произношение"
+        ],
+        "seconds": 90,
+        "model": "Good morning, doctor. I've had a bad stomachache for two days. It's worse after I eat, and I feel a bit dizzy in the mornings. I haven't got a temperature. Oh, and I'm allergic to aspirin. Is it serious? Should I stay at home?\n\nOh no, you've got a cold? You should stay in bed today and drink a lot of tea with lemon. Why don't you ask your boss to work from home tomorrow? And you shouldn't go to the gym until you feel better."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["recommend", "Can", "for", "you", "something", "a cough", "?"], "answer": "Can you recommend something for a cough ?", "ru": "Что посоветуете от кашля?" },
+        { "id": "sp2", "type": "choice", "prompt": "Как сказать «Больно, когда я глотаю»?", "options": ["It hurts when I swallow.", "It is pain when swallow.", "Me hurts swallow."], "answer": "It hurts when I swallow." },
+        { "id": "sp3", "type": "order", "words": ["should", "How", "often", "take", "I", "it", "?"], "answer": "How often should I take it ?", "ru": "Как часто его принимать?" },
+        { "id": "sp4", "type": "choice", "prompt": "Как сказать «болит с понедельника»?", "options": ["It has hurt since Monday.", "It hurts from Monday.", "It hurts since Monday ago."], "answer": "It has hurt since Monday." }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "You look tired. You ___ go to bed early.", "options": ["should", "mustn't", "don't have to"], "answer": "should" },
+    { "id": "t2", "type": "choice", "prompt": "You ___ use your phone on the plane during take-off. It's not allowed.", "options": ["mustn't", "don't have to", "should"], "answer": "mustn't" },
+    { "id": "t3", "type": "choice", "prompt": "The museum is free, so you ___ buy a ticket.", "options": ["don't have to", "mustn't", "shouldn't to"], "answer": "don't have to" },
+    { "id": "t4", "type": "gap", "prompt": "Last week I ___ to stay at home because I was ill.", "answer": "had" },
+    { "id": "t5", "type": "choice", "prompt": "Болит горло — это…", "options": ["I've got a sore throat.", "I've got a throatache.", "My throat aches me."], "answer": "I've got a sore throat." },
+    { "id": "t6", "type": "gap", "prompt": "I'd like to make an ___ with Dr Smith.", "answer": "appointment" },
+    { "id": "t7", "type": "choice", "prompt": "Как читается «cough»?", "options": ["/kɒf/", "/kaʊ/", "/kuːtʃ/"], "answer": "/kɒf/" },
+    { "id": "t8", "type": "choice", "prompt": "Как правильно?", "options": ["painkiller", "pain killer", "pain-killer"], "answer": "painkiller" },
+    { "id": "t9", "type": "order", "words": ["a doctor", "should", "You", "see"], "answer": "You should see a doctor" },
+    { "id": "t10", "type": "dictation", "text": "I've had a headache since Monday." },
+    { "id": "t11", "type": "choice", "prompt": "Have you tried ___ more water?", "options": ["drinking", "drink", "to drinking"], "answer": "drinking" },
+    { "id": "t12", "type": "listen", "audio": "My knee hurts.", "prompt": "Что болит?", "options": ["Колено", "Шея", "Нос"], "answer": "Колено" }
+  ]
+}

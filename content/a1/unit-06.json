@@ -1,0 +1,264 @@
+{
+  "level": "A1",
+  "unit": 6,
+  "title": "My town",
+  "titleRu": "Мой город",
+  "goal": "Описать свой город и район, спросить и объяснить дорогу, понять простое объявление на вокзале.",
+  "lessons": [
+    {
+      "id": "a1-u06-grammar-there-is",
+      "level": "A1",
+      "unit": 6,
+      "section": "grammar",
+      "title": "There is, there are. The bank is next to the café.",
+      "titleRu": "There is / there are и предлоги места",
+      "situation": "Вы рассказываете, что есть в вашем районе, и объясняете, где что находится",
+      "explanation": "### There is / there are — «есть, находится»\nКогда сообщаем, что **что-то где-то есть**, начинаем с there:\n- **There's** a park near my house. (there is + один предмет)\n- **There are** two cafés in my street. (there are + несколько)\n\nВ русском мы начинаем с места: «В моём районе есть парк». В английском место обычно ставят в конец.\n\n### Отрицание и вопрос\n- **There isn't** a cinema. / **There aren't any** shops.\n- **Is there** a bank near here? — Yes, there is. / No, there isn't.\n- **Are there any** good restaurants? — Yes, there are.\n\n### Где? Предлоги места\n- **in** — в: in the park, in Lenin Street\n- **on** — на: on the corner, on the second floor\n- **next to** — рядом с, **opposite** — напротив\n- **between** — между, **behind** — за, **in front of** — перед\n- **near** — недалеко от",
+      "examples": [
+        "There's a small park near my flat.",
+        "There are three supermarkets in my area.",
+        "Is there a pharmacy near here? — Yes, there's one on the corner.",
+        "The bank is opposite the station, next to the post office."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "___ a big park in my town.", "options": ["There's", "There are", "It's"], "answer": "There's" },
+        { "id": "g2", "type": "choice", "prompt": "___ two cinemas in the city centre.", "options": ["There are", "There is", "They are"], "answer": "There are" },
+        { "id": "g3", "type": "choice", "prompt": "___ there a bus stop near here?", "options": ["Is", "Are", "Does"], "answer": "Is" },
+        { "id": "g4", "type": "gap", "prompt": "There ___ any shops in my street. (отрицание)", "answer": ["aren't", "are not"] },
+        { "id": "g5", "type": "choice", "prompt": "Is there a hospital here? — No, ___.", "options": ["there isn't", "it isn't", "there aren't"], "answer": "there isn't" },
+        { "id": "g6", "type": "choice", "prompt": "The café is ___ the bank and the shop.", "options": ["between", "opposite", "next"], "answer": "between" },
+        { "id": "g7", "type": "gap", "prompt": "The museum is ___ to the park. (рядом с)", "answer": "next" },
+        { "id": "g8", "type": "order", "words": ["a", "Is", "there", "near", "here", "pharmacy", "?"], "answer": "Is there a pharmacy near here ?", "ru": "Здесь рядом есть аптека?" },
+        { "id": "g9", "type": "choice", "prompt": "Где ошибка?", "options": ["In my town is a river.", "There's a river in my town.", "My town has got a river."], "answer": "In my town is a river.", "explain": "Нужно There's a river in my town." },
+        { "id": "g10", "type": "choice", "prompt": "The flat is ___ the fifth floor.", "options": ["on", "in", "at"], "answer": "on" }
+      ]
+    },
+    {
+      "id": "a1-u06-vocabulary-places",
+      "level": "A1",
+      "unit": 6,
+      "section": "vocabulary",
+      "title": "Places in town and directions",
+      "titleRu": "Места в городе и как пройти",
+      "situation": "Вы гуляете по новому городу и ищете нужное место",
+      "explanation": "### Места\n- **station** — вокзал, станция, **bus stop** — остановка\n- **pharmacy** (амер. drugstore) — аптека, **hospital** — больница\n- **bank, post office** — почта, **supermarket, square** — площадь\n- **museum, library** — библиотека, **cinema** — кинотеатр\n\n### Как пройти\n- **go straight on** — идите прямо\n- **turn left / turn right** — поверните налево / направо\n- **take the first / second street on the left** — второй поворот налево\n- **it's on your left / right** — это будет слева / справа\n- **go past** the bank — пройдите мимо банка\n- **at the traffic lights** — на светофоре\n\n### Далеко?\n- **Is it far?** — It's about **five minutes' walk**. / It's **two stops** by bus.",
+      "examples": [
+        "Excuse me, where's the station?",
+        "Go straight on and turn left at the traffic lights.",
+        "The museum is on your right, opposite the library.",
+        "Is it far? — No, it's about ten minutes' walk."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Где купить лекарства?", "options": ["pharmacy", "library", "post office"], "answer": "pharmacy" },
+        { "id": "v2", "type": "choice", "prompt": "«Идите прямо» — это…", "options": ["Go straight on.", "Turn right.", "Go back."], "answer": "Go straight on." },
+        { "id": "v3", "type": "gap", "prompt": "Turn ___ at the traffic lights. (налево)", "answer": "left" },
+        { "id": "v4", "type": "gap", "prompt": "Go ___ the supermarket and the bank is on your right. (мимо)", "answer": "past" },
+        { "id": "v5", "type": "choice", "prompt": "Где брать книги бесплатно?", "options": ["library", "bookshop", "museum"], "answer": "library" },
+        { "id": "v6", "type": "choice", "prompt": "Is it far? — No, it's five minutes'…", "options": ["walk", "walking", "foot"], "answer": "walk" },
+        { "id": "v7", "type": "gap", "prompt": "Excuse me, ___ is the post office? (где)", "answer": "where" }
+      ],
+      "vocab": [
+        { "word": "station", "ipa": "/ˈsteɪʃən/", "ru": "вокзал, станция", "level": "A1", "tags": ["town"], "example": "The station is in the centre." },
+        { "word": "bus stop", "ipa": "/ˈbʌs stɒp/", "ru": "автобусная остановка", "level": "A1", "tags": ["town"], "example": "Is there a bus stop near here?" },
+        { "word": "pharmacy", "ipa": "/ˈfɑːməsi/", "ru": "аптека", "level": "A1", "tags": ["town"], "example": "The pharmacy is open 24 hours." },
+        { "word": "hospital", "ipa": "/ˈhɒspɪtəl/", "ru": "больница", "level": "A1", "tags": ["town"], "example": "She works at the city hospital." },
+        { "word": "post office", "ipa": "/ˈpəʊst ˌɒfɪs/", "ru": "почта", "level": "A1", "tags": ["town"], "example": "The post office closes at six." },
+        { "word": "library", "ipa": "/ˈlaɪbrəri/", "ru": "библиотека", "level": "A1", "tags": ["town"], "example": "I study at the library." },
+        { "word": "square", "ipa": "/skweə/", "ru": "площадь", "level": "A1", "tags": ["town"], "example": "Let's meet in the main square." },
+        { "word": "street", "ipa": "/striːt/", "ru": "улица", "level": "A1", "tags": ["town"], "example": "I live in a quiet street." },
+        { "word": "near", "ipa": "/nɪə/", "ru": "рядом, недалеко", "level": "A1", "tags": ["position"], "example": "Is there a bank near here?" },
+        { "word": "next to", "ipa": "/ˈnekst tə/", "ru": "рядом с", "level": "A1", "tags": ["position"], "example": "The café is next to the bank." },
+        { "word": "opposite", "ipa": "/ˈɒpəzɪt/", "ru": "напротив", "level": "A1", "tags": ["position"], "example": "The hotel is opposite the park." },
+        { "word": "between", "ipa": "/bɪˈtwiːn/", "ru": "между", "level": "A1", "tags": ["position"], "example": "It's between the shop and the bank." },
+        { "word": "turn left", "ipa": "/ˌtɜːn ˈleft/", "ru": "повернуть налево", "level": "A1", "tags": ["directions"], "example": "Turn left at the corner." },
+        { "word": "go straight on", "ipa": "/ˌɡəʊ streɪt ˈɒn/", "ru": "идти прямо", "level": "A1", "tags": ["directions"], "example": "Go straight on for two minutes." },
+        { "word": "corner", "ipa": "/ˈkɔːnə/", "ru": "угол", "level": "A1", "tags": ["directions"], "example": "There's a café on the corner." },
+        { "word": "traffic lights", "ipa": "/ˈtræfɪk laɪts/", "ru": "светофор", "level": "A1", "tags": ["directions"], "example": "Turn right at the traffic lights." },
+        { "word": "far", "ipa": "/fɑː/", "ru": "далеко", "level": "A1", "tags": ["directions"], "example": "Is it far from here?" },
+        { "word": "quiet", "ipa": "/ˈkwaɪət/", "ru": "тихий", "level": "A1", "tags": ["describing"], "example": "My area is quiet." },
+        { "word": "busy", "ipa": "/ˈbɪzi/", "ru": "оживлённый; занятой", "level": "A1", "tags": ["describing"], "example": "The centre is very busy." },
+        { "word": "excuse me", "ipa": "/ɪkˈskjuːz miː/", "ru": "извините (чтобы обратиться)", "level": "A1", "tags": ["phrases"], "example": "Excuse me, where's the bank?" }
+      ]
+    },
+    {
+      "id": "a1-u06-phonetics-w-v",
+      "level": "A1",
+      "unit": 6,
+      "section": "phonetics",
+      "title": "W or V: west, very, walk",
+      "titleRu": "Звуки /w/ и /v/",
+      "situation": "Вы говорите «walk», «where», «view» и «very» — и они должны звучать по-разному",
+      "explanation": "Русскоязычные часто произносят **w** как «в». Тогда **west** звучит как **vest** (жилет), а **wine** — как **vine**.\n\n### /w/ — губы, без зубов\n- Вытяните губы трубочкой, как для «у», и быстро раскройте их: **w**-alk, **w**-here, **w**-est.\n- Зубы губ **не касаются**.\n\n### /v/ — зубы на губе\n- Верхние зубы слегка касаются нижней губы, как для русского «в»: **v**-ery, **v**-iew, **v**-illage.\n\n### Слова города\n- /w/: **walk, west, way, where, what**\n- /v/: **visit, view, village, avenue**",
+      "examples": [
+        "Where's the west station?",
+        "It's a very nice view.",
+        "We walk to the village every weekend."
+      ],
+      "minimalPairs": [
+        { "a": "west", "b": "vest", "ipaA": "/west/", "ipaB": "/vest/" },
+        { "a": "wine", "b": "vine", "ipaA": "/waɪn/", "ipaB": "/vaɪn/" },
+        { "a": "wet", "b": "vet", "ipaA": "/wet/", "ipaB": "/vet/" },
+        { "a": "while", "b": "vile", "ipaA": "/waɪl/", "ipaB": "/vaɪl/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Как произносить /w/?", "options": ["Губы трубочкой, зубы не касаются губ", "Верхние зубы на нижней губе", "Как русское «в»"], "answer": "Губы трубочкой, зубы не касаются губ" },
+        { "id": "p2", "type": "listen", "audio": "west", "prompt": "Какое слово вы услышали?", "options": ["west", "vest"], "answer": "west" },
+        { "id": "p3", "type": "listen", "audio": "vet", "prompt": "Какое слово вы услышали?", "options": ["wet", "vet"], "answer": "vet" },
+        { "id": "p4", "type": "choice", "prompt": "В каком слове звук /v/?", "options": ["village", "walk", "where"], "answer": "village" },
+        { "id": "p5", "type": "listen", "audio": "wine", "prompt": "Какое слово вы услышали?", "options": ["wine", "vine"], "answer": "wine" },
+        { "id": "p6", "type": "listen", "audio": "We visit the west of the town.", "prompt": "Что вы услышали?", "options": ["We visit the west of the town.", "We visit the vest of the town.", "We wait in the west of the town."], "answer": "We visit the west of the town." },
+        { "id": "p7", "type": "choice", "prompt": "В каком слове звук /w/?", "options": ["way", "view", "very"], "answer": "way" }
+      ]
+    },
+    {
+      "id": "a1-u06-spelling-addresses",
+      "level": "A1",
+      "unit": 6,
+      "section": "spelling",
+      "title": "Addresses and abbreviations",
+      "titleRu": "Как писать адрес",
+      "situation": "Вы пишете адрес для доставки или для друга, который едет к вам",
+      "explanation": "### Порядок в английском адресе\nОт малого к большому — наоборот по сравнению с русской традицией:\n1. Номер дома и улица: **15 Park Street**\n2. Квартира: **Flat 4** (амер. Apartment 4, Apt 4)\n3. Город и индекс: **London SE1 7PB**\n4. Страна: **United Kingdom**\n\nНомер дома стоит **перед** улицей: не «Park Street 15», а **15 Park Street**.\n\n### Сокращения\n- **St** — Street, **Rd** — Road, **Ave** — Avenue, **Sq** — Square\n- **Apt** — apartment, **No.** — number\n\n### С большой буквы\nВсе слова названия: **Green Park Road**, **Central Square**.",
+      "examples": [
+        "My address is Flat 12, 7 Station Road, Manchester.",
+        "The office is at 25 Baker Street.",
+        "Apt 3B, 120 Green Ave, New York."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно написать адрес?", "options": ["15 Park Street", "Park Street 15", "park street 15"], "answer": "15 Park Street" },
+        { "id": "s2", "type": "choice", "prompt": "Что значит «Rd»?", "options": ["Road", "Red", "Round"], "answer": "Road" },
+        { "id": "s3", "type": "gap", "prompt": "Ave = ___", "answer": "Avenue" },
+        { "id": "s4", "type": "choice", "prompt": "Где ошибка в написании?", "options": ["7 station road", "7 Station Road", "7 Station Rd"], "answer": "7 station road", "explain": "Названия улиц — с большой буквы." },
+        { "id": "s5", "type": "dictation", "text": "I live at 5 Green Street.", "hint": "Номер — цифрой" },
+        { "id": "s6", "type": "dictation", "text": "The bank is in Central Square.", "hint": "Название площади — с большой буквы" },
+        { "id": "s7", "type": "choice", "prompt": "«Квартира 4» в британском адресе — это…", "options": ["Flat 4", "Room 4", "House 4"], "answer": "Flat 4" }
+      ]
+    },
+    {
+      "id": "a1-u06-reading-town",
+      "level": "A1",
+      "unit": 6,
+      "section": "reading",
+      "title": "Welcome to Riverside",
+      "titleRu": "Описание небольшого города",
+      "situation": "Вы читаете сайт городка, куда едете в гости",
+      "explanation": "Прочитайте текст и представьте карту. Многие вопросы о том, что где находится, — обратите внимание на предлоги места.",
+      "text": "Welcome to Riverside! Riverside is a small town in the north of England. About 20,000 people live here. The town is on a river, and there are two old bridges.\n\nIn the centre there's a market square with a beautiful old church. The town museum is opposite the church, and it's free on Sundays. Next to the museum there's a library and a small cinema.\n\nThere aren't any big shopping centres in Riverside, but there are lots of small shops and cafés in High Street. The best place for breakfast is Rosie's Café, between the bank and the bookshop.\n\nThe train station is about ten minutes' walk from the centre. There are trains to Manchester every hour. There's also a bus stop in front of the station.\n\nIn summer, people walk and swim by the river. It's quiet and green — a perfect place for a weekend!",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Where is Riverside?", "options": ["In the north of England", "In the south of England", "Near London"], "answer": "In the north of England" },
+        { "id": "r2", "type": "choice", "prompt": "What is opposite the church?", "options": ["The museum", "The library", "The bank"], "answer": "The museum" },
+        { "id": "r3", "type": "choice", "prompt": "When is the museum free?", "options": ["On Sundays", "Every day", "In summer"], "answer": "On Sundays" },
+        { "id": "r4", "type": "choice", "prompt": "There's a big shopping centre in Riverside. True or false?", "options": ["True", "False"], "answer": "False" },
+        { "id": "r5", "type": "choice", "prompt": "Where is Rosie's Café?", "options": ["Between the bank and the bookshop", "Next to the museum", "In front of the station"], "answer": "Between the bank and the bookshop" },
+        { "id": "r6", "type": "choice", "prompt": "How often are there trains to Manchester?", "options": ["Every hour", "Every ten minutes", "Twice a day"], "answer": "Every hour" },
+        { "id": "r7", "type": "gap", "prompt": "There are two old ___ in Riverside. (мосты)", "answer": "bridges" }
+      ]
+    },
+    {
+      "id": "a1-u06-listening-directions",
+      "level": "A1",
+      "unit": 6,
+      "section": "listening",
+      "title": "Excuse me, where's the museum?",
+      "titleRu": "Как пройти? и объявление на вокзале",
+      "situation": "Турист спрашивает дорогу, а потом слышит объявление на вокзале",
+      "explanation": "Первая часть — объяснение дороги: представьте маршрут в голове и считайте повороты. Вторая — объявление на вокзале: слушайте номер платформы и время.",
+      "dialogue": [
+        { "speaker": "Tourist", "text": "Excuse me, is there a museum near here?" },
+        { "speaker": "Woman", "text": "Yes, the History Museum. Go straight on, past the bank." },
+        { "speaker": "Tourist", "text": "Past the bank, OK." },
+        { "speaker": "Woman", "text": "Then turn left at the traffic lights. The museum is on your right, opposite the park." },
+        { "speaker": "Tourist", "text": "Is it far?" },
+        { "speaker": "Woman", "text": "No, it's about five minutes' walk." },
+        { "speaker": "Tourist", "text": "Thank you very much!" },
+        { "speaker": "Announcer", "text": "Attention, please. The ten fifteen train to Oxford leaves from platform three. Platform three for the ten fifteen train to Oxford." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What does the tourist want to find?", "options": ["A museum", "A bank", "A park"], "answer": "A museum" },
+        { "id": "l2", "type": "choice", "prompt": "Where must he turn left?", "options": ["At the traffic lights", "At the bank", "At the park"], "answer": "At the traffic lights" },
+        { "id": "l3", "type": "choice", "prompt": "The museum is opposite…", "options": ["the park", "the bank", "the station"], "answer": "the park" },
+        { "id": "l4", "type": "choice", "prompt": "Which platform is the Oxford train?", "options": ["3", "10", "15"], "answer": "3" },
+        { "id": "l5", "type": "listen", "audio": "The ten fifteen train to Oxford.", "prompt": "Во сколько поезд?", "options": ["10:15", "10:50", "15:10"], "answer": "10:15" }
+      ]
+    },
+    {
+      "id": "a1-u06-writing-postcard",
+      "level": "A1",
+      "unit": 6,
+      "section": "writing",
+      "title": "A postcard about my town",
+      "titleRu": "Открытка о своём городе",
+      "situation": "Друг по переписке спрашивает, какой у вас город",
+      "explanation": "### План: 5–7 предложений\n1. Обращение: **Dear Sam, / Hi Sam!**\n2. Где город и какой он: **My town is in the south of… It's big and busy.**\n3. Что в нём есть: **There's… There are…**\n4. Ваше любимое место: **My favourite place is… because…**\n5. Чего нет: **There isn't a… but…**\n6. Приглашение и подпись: **Come and visit! Love, / Best wishes,** + имя\n\n### Прилагательные для города\n**big / small, busy / quiet, old / modern, beautiful, green, clean, noisy** — шумный.",
+      "examples": [
+        "Hi Sam! My town is in the south of Tajikistan. It's small, but it's very green.",
+        "There's a big market and there are a lot of parks.",
+        "My favourite place is the old bridge because the view is beautiful."
+      ],
+      "task": {
+        "prompt": "Напишите открытку другу (50–70 слов) о своём городе: где он, какой, что в нём есть, ваше любимое место и почему, приглашение в гости.",
+        "checklist": [
+          "There is / there are без ошибок",
+          "Минимум три прилагательных",
+          "Есть because",
+          "Названия с большой буквы",
+          "Есть обращение и подпись"
+        ],
+        "model": "Hi Sam! Greetings from Khujand! It's a big old city in the north of Tajikistan, on the Syr Darya river. There's a huge market called Panjshanbe, and there are a lot of parks. My favourite place is the river at night because it's quiet and beautiful. There isn't an airport in the centre, but it's not far. Come and visit! Best wishes, Dilnoza"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как закончить открытку другу?", "options": ["Best wishes, Anna", "Yours faithfully, Anna", "Goodbye forever, Anna"], "answer": "Best wishes, Anna" },
+        { "id": "w2", "type": "gap", "prompt": "My favourite place is the park ___ it's quiet. (потому что)", "answer": "because" },
+        { "id": "w3", "type": "order", "words": ["and", "visit", "Come", "!"], "answer": "Come and visit !", "ru": "Приезжай в гости!" },
+        { "id": "w4", "type": "choice", "prompt": "Шумный город — это…", "options": ["a noisy town", "a quiet town", "a clean town"], "answer": "a noisy town" }
+      ]
+    },
+    {
+      "id": "a1-u06-speaking-directions",
+      "level": "A1",
+      "unit": 6,
+      "section": "speaking",
+      "title": "Describe your area and give directions",
+      "titleRu": "Расскажите о районе и объясните дорогу",
+      "situation": "Друг впервые едет к вам и звонит с остановки",
+      "explanation": "Две задачи: рассказать о своём районе и объяснить, как дойти от остановки до вашего дома.\n\n### О районе\n- **I live in… It's a quiet / busy area.**\n- **There's a… and there are some…**\n- **The best thing about my area is…**\n\n### Объяснить дорогу\n- **Get off at…** — Выйди на остановке…\n- **Go straight on / Turn left at…**\n- **It's the white building next to…**\n- **Call me when you're there.** — Позвони, когда будешь на месте.",
+      "examples": [
+        "I live in a quiet area near the river.",
+        "Get off at the Central Park stop.",
+        "My building is the tall grey one opposite the pharmacy."
+      ],
+      "task": {
+        "prompt": "Запишите около минуты: 1) что есть в вашем районе (3–4 места); 2) как дойти от ближайшей остановки до вашего дома или любимого кафе.",
+        "checklist": [
+          "There is / there are",
+          "Минимум три предлога места",
+          "Минимум две команды: go, turn, get off",
+          "w и v различаются",
+          "Говорил(а) без длинных пауз"
+        ],
+        "seconds": 60,
+        "model": "I live in a quiet area in the north of the city. There's a big park, a supermarket and two good cafés. There isn't a cinema, but the metro is near. To get to my flat, get off at Park Street. Go straight on, past the pharmacy, and turn left at the traffic lights. My building is the tall grey one, opposite the school. Call me when you're there!"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["off", "Get", "at", "the", "stop", "next"], "answer": "Get off at the next stop", "ru": "Выйди на следующей остановке" },
+        { "id": "sp2", "type": "choice", "prompt": "Как вежливо обратиться к прохожему?", "options": ["Excuse me, …", "Hey you, …", "Listen, …"], "answer": "Excuse me, …" },
+        { "id": "sp3", "type": "order", "words": ["building", "My", "the", "is", "grey", "one"], "answer": "My building is the grey one", "ru": "Мой дом — серый" },
+        { "id": "sp4", "type": "choice", "prompt": "Вы не поняли объяснение дороги. Что сказать?", "options": ["Sorry, can you say that again, please?", "I don't understand you, bye.", "Speak normal."], "answer": "Sorry, can you say that again, please?" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "___ a good restaurant near my flat.", "options": ["There's", "There are", "It has"], "answer": "There's" },
+    { "id": "t2", "type": "choice", "prompt": "___ there any banks near here?", "options": ["Are", "Is", "Do"], "answer": "Are" },
+    { "id": "t3", "type": "gap", "prompt": "There ___ a cinema in my town. (отрицание)", "answer": ["isn't", "is not"] },
+    { "id": "t4", "type": "choice", "prompt": "The café is ___ the park. (напротив)", "options": ["opposite", "between", "behind"], "answer": "opposite" },
+    { "id": "t5", "type": "gap", "prompt": "Turn ___ at the corner. (направо)", "answer": "right" },
+    { "id": "t6", "type": "choice", "prompt": "Где купить лекарства?", "options": ["pharmacy", "post office", "library"], "answer": "pharmacy" },
+    { "id": "t7", "type": "listen", "audio": "west", "prompt": "Какое слово вы услышали?", "options": ["west", "vest"], "answer": "west" },
+    { "id": "t8", "type": "choice", "prompt": "Как правильно написать адрес?", "options": ["10 Station Road", "Station Road 10", "10 station road"], "answer": "10 Station Road" },
+    { "id": "t9", "type": "order", "words": ["far", "it", "Is", "?"], "answer": "Is it far ?" },
+    { "id": "t10", "type": "dictation", "text": "Is there a bank near here?" },
+    { "id": "t11", "type": "choice", "prompt": "Is there a hospital here? — Yes, ___.", "options": ["there is", "it is", "there are"], "answer": "there is" },
+    { "id": "t12", "type": "gap", "prompt": "Go ___ on, then turn left. (прямо)", "answer": "straight" }
+  ]
+}

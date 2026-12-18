@@ -1,0 +1,263 @@
+{
+  "level": "A1",
+  "unit": 7,
+  "title": "Free time",
+  "titleRu": "Свободное время",
+  "goal": "Рассказать о хобби и о том, что вы умеете; сказать, что делаете прямо сейчас; пригласить друга и принять или вежливо отклонить приглашение.",
+  "lessons": [
+    {
+      "id": "a1-u07-grammar-can-continuous",
+      "level": "A1",
+      "unit": 7,
+      "section": "grammar",
+      "title": "Can and Present Continuous: I can swim. I'm playing chess now.",
+      "titleRu": "Can / can't и Present Continuous",
+      "situation": "Вы рассказываете, что умеете, и отвечаете на звонок: «What are you doing?»",
+      "explanation": "### Can — уметь, мочь\n- I **can** swim. She **can** play the guitar.\n- Форма одна для всех: he **can**, не «cans». После can — глагол без to: **can play**, не «can to play».\n- Отрицание: **can't** (cannot). I **can't** cook.\n- Вопрос: **Can** you dance? — Yes, I can. / No, I can't.\n\n### Present Continuous — то, что происходит сейчас\nam / is / are + глагол с **-ing**:\n- I**'m reading** a book. — Я читаю (прямо сейчас).\n- She**'s watching** a film. / They**'re playing** football.\n- **What are you doing?** — Что делаешь?\n\n### Сравните с Present Simple\n- I **play** tennis every Saturday. — привычка\n- I**'m playing** tennis **now**. — в данный момент\n\nСлова-подсказки: Continuous — **now, at the moment, today, look!**; Simple — **every day, usually, often**.\n\n### Like + -ing\nО хобби: I **like reading**. She **loves dancing**. He **doesn't like running**.",
+      "examples": [
+        "I can play the piano, but I can't sing.",
+        "Can you ride a bike? — Yes, I can.",
+        "Sorry, I can't talk now. I'm driving.",
+        "I usually go running in the morning, but today I'm staying at home.",
+        "My son loves drawing."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "She ___ speak three languages.", "options": ["can", "cans", "can to"], "answer": "can", "explain": "can не меняется: she can." },
+        { "id": "g2", "type": "choice", "prompt": "___ you play the guitar?", "options": ["Can", "Are", "Do can"], "answer": "Can" },
+        { "id": "g3", "type": "gap", "prompt": "I ___ swim. I'm afraid of water. (не умею)", "answer": ["can't", "cannot"] },
+        { "id": "g4", "type": "gap", "prompt": "Look! The children ___ playing in the snow.", "answer": "are" },
+        { "id": "g5", "type": "choice", "prompt": "What ___ you doing now?", "options": ["are", "do", "is"], "answer": "are" },
+        { "id": "g6", "type": "choice", "prompt": "I ___ tennis every Sunday.", "options": ["play", "am playing", "playing"], "answer": "play", "explain": "every Sunday — привычка → Present Simple." },
+        { "id": "g7", "type": "choice", "prompt": "Shh! The baby ___.", "options": ["is sleeping", "sleeps", "sleep"], "answer": "is sleeping", "explain": "Происходит сейчас → Continuous." },
+        { "id": "g8", "type": "order", "words": ["reading", "I'm", "book", "a", "good"], "answer": "I'm reading a good book", "ru": "Я читаю хорошую книгу (сейчас)" },
+        { "id": "g9", "type": "gap", "prompt": "I love ___ to music. (listen)", "answer": "listening" },
+        { "id": "g10", "type": "choice", "prompt": "Где ошибка?", "options": ["He can to dance.", "He can dance.", "He likes dancing."], "answer": "He can to dance.", "explain": "После can — без to." }
+      ]
+    },
+    {
+      "id": "a1-u07-vocabulary-hobbies",
+      "level": "A1",
+      "unit": 7,
+      "section": "vocabulary",
+      "title": "Hobbies, sports and going out",
+      "titleRu": "Хобби, спорт и развлечения",
+      "situation": "Новые знакомые спрашивают: «What do you do in your free time?»",
+      "explanation": "### Play, go или do?\n- **play** + игры с мячом и игры: **play** football, tennis, chess, computer games\n- **go** + занятия на -ing: **go** swimming, running, shopping, skiing\n- **do** + индивидуальные занятия: **do** yoga, karate, exercise\n- Музыкальные инструменты — с **the**: play **the** guitar, **the** piano\n\n### Развлечения\n- **watch films / series** — смотреть фильмы / сериалы\n- **go to the cinema / to a concert** — пойти в кино / на концерт\n- **meet friends** — встречаться с друзьями\n- **listen to music**, **read books**, **draw** — рисовать, **take photos** — фотографировать\n\n### Как часто\n**once a week** — раз в неделю, **twice a month** — два раза в месяц, **every day**.",
+      "examples": [
+        "In my free time I play chess and go swimming.",
+        "She does yoga twice a week.",
+        "Do you want to go to the cinema tonight?",
+        "My brother plays the guitar in a band."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "I ___ football with my friends.", "options": ["play", "go", "do"], "answer": "play" },
+        { "id": "v2", "type": "choice", "prompt": "We ___ swimming on Saturdays.", "options": ["go", "play", "do"], "answer": "go" },
+        { "id": "v3", "type": "choice", "prompt": "She ___ yoga every morning.", "options": ["does", "plays", "goes"], "answer": "does" },
+        { "id": "v4", "type": "gap", "prompt": "He plays ___ piano. (артикль)", "answer": "the" },
+        { "id": "v5", "type": "choice", "prompt": "«Два раза в неделю» — это…", "options": ["twice a week", "two in week", "double week"], "answer": "twice a week" },
+        { "id": "v6", "type": "gap", "prompt": "What do you do in your ___ time? (свободное)", "answer": "free" },
+        { "id": "v7", "type": "choice", "prompt": "«Фотографировать» — это…", "options": ["take photos", "make photos", "do photos"], "answer": "take photos" }
+      ],
+      "vocab": [
+        { "word": "free time", "ipa": "/ˌfriː ˈtaɪm/", "ru": "свободное время", "level": "A1", "tags": ["hobbies"], "example": "What do you do in your free time?" },
+        { "word": "hobby", "ipa": "/ˈhɒbi/", "ru": "хобби", "level": "A1", "tags": ["hobbies"], "example": "My hobby is photography." },
+        { "word": "play", "ipa": "/pleɪ/", "ru": "играть", "level": "A1", "tags": ["hobbies"], "example": "Do you play tennis?" },
+        { "word": "swim", "ipa": "/swɪm/", "ru": "плавать", "level": "A1", "tags": ["sport"], "example": "Can you swim?" },
+        { "word": "run", "ipa": "/rʌn/", "ru": "бегать", "level": "A1", "tags": ["sport"], "example": "I run in the park." },
+        { "word": "dance", "ipa": "/dɑːns/", "ru": "танцевать", "level": "A1", "tags": ["hobbies"], "example": "She loves dancing." },
+        { "word": "sing", "ipa": "/sɪŋ/", "ru": "петь", "level": "A1", "tags": ["hobbies"], "example": "I can't sing." },
+        { "word": "draw", "ipa": "/drɔː/", "ru": "рисовать", "level": "A1", "tags": ["hobbies"], "example": "My daughter draws every day." },
+        { "word": "cook", "ipa": "/kʊk/", "ru": "готовить (еду)", "level": "A1", "tags": ["hobbies"], "example": "I like cooking for friends." },
+        { "word": "chess", "ipa": "/tʃes/", "ru": "шахматы", "level": "A1", "tags": ["games"], "example": "Let's play chess." },
+        { "word": "guitar", "ipa": "/ɡɪˈtɑː/", "ru": "гитара", "level": "A1", "tags": ["music"], "example": "He plays the guitar." },
+        { "word": "film", "ipa": "/fɪlm/", "ru": "фильм", "level": "A1", "tags": ["going out"], "example": "Let's watch a film." },
+        { "word": "concert", "ipa": "/ˈkɒnsət/", "ru": "концерт", "level": "A1", "tags": ["going out"], "example": "The concert starts at eight." },
+        { "word": "game", "ipa": "/ɡeɪm/", "ru": "игра; матч", "level": "A1", "tags": ["games"], "example": "Do you play computer games?" },
+        { "word": "team", "ipa": "/tiːm/", "ru": "команда", "level": "A1", "tags": ["sport"], "example": "What's your favourite team?" },
+        { "word": "ride a bike", "ipa": "/ˌraɪd ə ˈbaɪk/", "ru": "кататься на велосипеде", "level": "A1", "tags": ["sport"], "example": "I ride a bike to work." },
+        { "word": "once a week", "ipa": "/ˌwʌns ə ˈwiːk/", "ru": "раз в неделю", "level": "A1", "tags": ["frequency"], "example": "I go to the gym once a week." },
+        { "word": "together", "ipa": "/təˈɡeðə/", "ru": "вместе", "level": "A1", "tags": ["going out"], "example": "Let's go together." },
+        { "word": "boring", "ipa": "/ˈbɔːrɪŋ/", "ru": "скучный", "level": "A1", "tags": ["describing"], "example": "The film is boring." },
+        { "word": "interesting", "ipa": "/ˈɪntrəstɪŋ/", "ru": "интересный", "level": "A1", "tags": ["describing"], "example": "It's an interesting book." }
+      ]
+    },
+    {
+      "id": "a1-u07-phonetics-can",
+      "level": "A1",
+      "unit": 7,
+      "section": "phonetics",
+      "title": "Can or can't?",
+      "titleRu": "Сильная и слабая форма can",
+      "situation": "Друг говорит, умеет ли он плавать, — а вы не уверены, что услышали",
+      "explanation": "В быстрой речи **can** и **can't** различаются не столько звуком **t**, который часто проглатывают, сколько **гласной и ударением**.\n\n### can в утверждении — слабо, без ударения\n- I can **SWIM** → /aɪ kən ˈswɪm/ — звучит коротко «кн», ударение на глаголе.\n\n### can't — сильно, с ударением\n- I **CAN'T** swim → британское /kɑːnt/ — долгое «а», американское /kænt/ — открытое «э».\n\n### can в конце фразы — сильно\n- Yes, I **CAN** /kæn/.\n\n### Правило для слуха\nСлышите короткое безударное **«кн»** — это **can**. Слышите ударное, протяжное **«кант» / «кэнт»** — это **can't**.",
+      "examples": [
+        "I can swim, but I can't dance.",
+        "Can you cook? — Yes, I can.",
+        "She can't come tonight."
+      ],
+      "minimalPairs": [
+        { "a": "I can go", "b": "I can't go", "ipaA": "/aɪ kən ˈɡəʊ/", "ipaB": "/aɪ ˈkɑːnt ɡəʊ/" },
+        { "a": "she can sing", "b": "she can't sing", "ipaA": "/ʃi kən ˈsɪŋ/", "ipaB": "/ʃi ˈkɑːnt sɪŋ/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "listen", "audio": "I can swim.", "prompt": "Что вы услышали?", "options": ["I can swim.", "I can't swim."], "answer": "I can swim." },
+        { "id": "p2", "type": "listen", "audio": "I can't dance.", "prompt": "Что вы услышали?", "options": ["I can dance.", "I can't dance."], "answer": "I can't dance." },
+        { "id": "p3", "type": "listen", "audio": "She can't come tonight.", "prompt": "Она придёт сегодня?", "options": ["Нет", "Да"], "answer": "Нет" },
+        { "id": "p4", "type": "choice", "prompt": "Где ударение во фразе «I can play chess»?", "options": ["На play и chess", "На can", "На I"], "answer": "На play и chess", "explain": "can в утверждении — слабая форма /kən/." },
+        { "id": "p5", "type": "choice", "prompt": "В каком случае can звучит сильно /kæn/?", "options": ["Yes, I can.", "I can swim.", "Can you help?"], "answer": "Yes, I can.", "explain": "В конце фразы и в коротком ответе — сильная форма." },
+        { "id": "p6", "type": "listen", "audio": "We can meet at six.", "prompt": "Что вы услышали?", "options": ["We can meet at six.", "We can't meet at six."], "answer": "We can meet at six." },
+        { "id": "p7", "type": "listen", "audio": "He can't drive.", "prompt": "Что вы услышали?", "options": ["He can drive.", "He can't drive."], "answer": "He can't drive." }
+      ]
+    },
+    {
+      "id": "a1-u07-spelling-ing",
+      "level": "A1",
+      "unit": 7,
+      "section": "spelling",
+      "title": "Swimming, dancing, playing: -ing forms",
+      "titleRu": "Правописание -ing: удвоение и немая e",
+      "situation": "Вы пишете другу, чем сейчас заняты, и рассказываете о хобби",
+      "explanation": "### Обычно + ing\n- play → play**ing**, read → read**ing**, cook → cook**ing**\n\n### Немая e пропадает\n- danc**e** → danc**ing**, writ**e** → writ**ing**, mak**e** → mak**ing**\n- Но **ee** остаётся: see → see**ing**\n\n### Удвоение согласной\nЕсли слово короткое и кончается на **согласная + одна ударная гласная + согласная**, последняя буква удваивается:\n- s**wim** → swi**mm**ing, r**un** → ru**nn**ing, s**it** → si**tt**ing, g**et** → ge**tt**ing, s**hop** → sho**pp**ing\n- Не удваиваем w, x, y: play**ing**, fix**ing**\n- Не удваиваем, если гласных две: rea**d**ing, coo**k**ing\n\n### ie → y\n- lie → **lying**, die → **dying**",
+      "examples": [
+        "I'm sitting in a café and writing to you.",
+        "We're going swimming tomorrow.",
+        "She loves running and shopping."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "gap", "prompt": "swim → ___", "answer": "swimming" },
+        { "id": "s2", "type": "gap", "prompt": "dance → ___", "answer": "dancing" },
+        { "id": "s3", "type": "gap", "prompt": "run → ___", "answer": "running" },
+        { "id": "s4", "type": "gap", "prompt": "read → ___", "answer": "reading", "explain": "Две гласные ea — не удваиваем." },
+        { "id": "s5", "type": "choice", "prompt": "Как правильно?", "options": ["playing", "plaing", "playying"], "answer": "playing" },
+        { "id": "s6", "type": "dictation", "text": "I'm sitting in the park.", "hint": "sit → удвоение" },
+        { "id": "s7", "type": "dictation", "text": "She likes swimming.", "hint": "swim → удвоение" }
+      ]
+    },
+    {
+      "id": "a1-u07-reading-club",
+      "level": "A1",
+      "unit": 7,
+      "section": "reading",
+      "title": "Community centre: classes for adults",
+      "titleRu": "Расписание кружков для взрослых",
+      "situation": "Вы ищете занятие на вечер в районном центре досуга",
+      "explanation": "Это расписание: читайте выборочно. Для каждого вопроса найдите нужный кружок и проверьте день, время и цену.",
+      "text": "GREENHILL COMMUNITY CENTRE — classes for adults\n\nBEGINNERS' GUITAR — Mondays, 7–8 p.m. You don't need a guitar: we have ten for students. £8 a class.\n\nYOGA FOR EVERYONE — Tuesdays and Thursdays, 6.30–7.30 p.m. Bring your own mat. £6 a class or £40 for ten classes.\n\nCHESS CLUB — Wednesdays, 6–9 p.m. Free! Can you play? Come and play with us. Can't play? Our members can teach you.\n\nCOOKING: FOOD FROM AROUND THE WORLD — Fridays, 6–8 p.m. This month we're cooking Italian food. You can eat everything you make! £15 a class.\n\nSATURDAY RUNNING GROUP — 9 a.m., in front of the centre. 5 km in the park. Free. All levels welcome.\n\nTo join a class, call 0161 496 0729 or write to us at classes@greenhill.example.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "You haven't got a guitar. Can you join the guitar class?", "options": ["Yes, they have guitars.", "No, you need your own.", "Only on Fridays."], "answer": "Yes, they have guitars." },
+        { "id": "r2", "type": "choice", "prompt": "What do you need to bring to yoga?", "options": ["A mat", "A guitar", "Food"], "answer": "A mat" },
+        { "id": "r3", "type": "choice", "prompt": "Which classes are free?", "options": ["Chess and running", "Yoga and cooking", "Guitar and chess"], "answer": "Chess and running" },
+        { "id": "r4", "type": "choice", "prompt": "You can't play chess. Can you go to the chess club?", "options": ["Yes, members can teach you.", "No, it's only for good players.", "Only on Saturdays."], "answer": "Yes, members can teach you." },
+        { "id": "r5", "type": "gap", "prompt": "The cooking class is on ___. (день)", "answer": ["Fridays", "Friday"] },
+        { "id": "r6", "type": "choice", "prompt": "What food are they cooking this month?", "options": ["Italian", "Chinese", "Greek"], "answer": "Italian" },
+        { "id": "r7", "type": "choice", "prompt": "Where does the running group meet?", "options": ["In front of the centre", "In the park café", "At the station"], "answer": "In front of the centre" }
+      ]
+    },
+    {
+      "id": "a1-u07-listening-invitation",
+      "level": "A1",
+      "unit": 7,
+      "section": "listening",
+      "title": "What are you doing?",
+      "titleRu": "Звонок с приглашением",
+      "situation": "Друг звонит в субботу днём и зовёт гулять",
+      "explanation": "Слушайте, что каждый делает сейчас и о чём договариваются. Обратите внимание, как вежливо отказывают и предлагают другой вариант.",
+      "dialogue": [
+        { "speaker": "Aziz", "text": "Hi Mila! What are you doing?" },
+        { "speaker": "Mila", "text": "Hi! I'm cleaning my flat. It's very boring. What about you?" },
+        { "speaker": "Aziz", "text": "I'm sitting in the park. The weather is great! Do you want to play tennis this afternoon?" },
+        { "speaker": "Mila", "text": "I'd love to, but I can't play tennis!" },
+        { "speaker": "Aziz", "text": "No problem, I can teach you. It's easy." },
+        { "speaker": "Mila", "text": "Hmm, maybe next time. How about the cinema tonight? There's a new comedy." },
+        { "speaker": "Aziz", "text": "Sounds good! What time?" },
+        { "speaker": "Mila", "text": "It starts at eight. Let's meet at half past seven at the cinema." },
+        { "speaker": "Aziz", "text": "Perfect. See you there!" }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What is Mila doing?", "options": ["She's cleaning her flat.", "She's sitting in the park.", "She's playing tennis."], "answer": "She's cleaning her flat." },
+        { "id": "l2", "type": "choice", "prompt": "Where is Aziz?", "options": ["In the park", "At home", "At the cinema"], "answer": "In the park" },
+        { "id": "l3", "type": "choice", "prompt": "Why doesn't Mila want to play tennis?", "options": ["She can't play.", "She's tired.", "It's raining."], "answer": "She can't play." },
+        { "id": "l4", "type": "choice", "prompt": "What time do they meet?", "options": ["7:30", "8:00", "8:30"], "answer": "7:30" },
+        { "id": "l5", "type": "listen", "audio": "I'd love to, but I can't.", "prompt": "Что означает эта фраза?", "options": ["С удовольствием бы, но не могу.", "Я люблю это, и я могу.", "Я не хочу."], "answer": "С удовольствием бы, но не могу." }
+      ]
+    },
+    {
+      "id": "a1-u07-writing-invitation",
+      "level": "A1",
+      "unit": 7,
+      "section": "writing",
+      "title": "Invite a friend and reply",
+      "titleRu": "Приглашение и ответ на него",
+      "situation": "Вы зовёте друга на концерт и отвечаете на чужое приглашение",
+      "explanation": "### Пригласить\n- **Do you want to…? / Would you like to…?** — Хочешь…?\n- **How about…?** — Как насчёт…? (после how about — существительное или -ing: How about **going** to the cinema?)\n- **Let's…** — Давай…\n\n### Согласиться\n- **Sounds great! / I'd love to!** — С удовольствием!\n\n### Отказать вежливо\nОтказ + причина + другой вариант:\n- **Sorry, I can't. I'm working on Saturday. How about Sunday?**\n- **I'd love to, but…**",
+      "examples": [
+        "Hi Kate! Would you like to go to a jazz concert on Friday? It starts at 8. I've got two tickets!",
+        "Sorry, I can't. I'm visiting my parents this weekend. How about next Friday?"
+      ],
+      "task": {
+        "prompt": "Напишите два сообщения по 30–50 слов: 1) пригласите друга на занятие или событие (что, когда, где); 2) вежливо откажитесь от чужого приглашения, объясните причину и предложите другое время.",
+        "checklist": [
+          "Есть Would you like to…? или Do you want to…?",
+          "В отказе есть причина",
+          "Предложен другой вариант: How about…?",
+          "-ing формы написаны правильно",
+          "Есть день и время с правильными предлогами"
+        ],
+        "model": "Hi Kate! Would you like to go to a jazz concert on Friday? It starts at eight at the Blue Note club. I've got two tickets! Let's meet at half past seven.\n\nHi Tom! Thanks for the invitation. I'd love to come, but I can't. I'm working on Saturday. How about going running on Sunday morning?"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "How about ___ to the cinema?", "options": ["going", "go", "to go"], "answer": "going", "explain": "После how about — форма на -ing." },
+        { "id": "w2", "type": "gap", "prompt": "I'd love ___, but I can't.", "answer": "to" },
+        { "id": "w3", "type": "order", "words": ["you", "Would", "like", "to", "come", "?"], "answer": "Would you like to come ?", "ru": "Хочешь прийти?" },
+        { "id": "w4", "type": "choice", "prompt": "Как вежливо отказать?", "options": ["Sorry, I can't. I'm busy on Friday.", "No. I don't want.", "Not interesting."], "answer": "Sorry, I can't. I'm busy on Friday." }
+      ]
+    },
+    {
+      "id": "a1-u07-speaking-hobbies",
+      "level": "A1",
+      "unit": 7,
+      "section": "speaking",
+      "title": "Talk about your hobbies",
+      "titleRu": "Расскажите о своих увлечениях",
+      "situation": "Small talk: «What do you like doing at the weekend?»",
+      "explanation": "Цель — минуту рассказывать о своём свободном времени: что любите, что умеете, как часто занимаетесь.\n\n### Полезные фразы\n- **In my free time I like…ing**\n- **I'm really into…** — Я очень увлекаюсь…\n- **I can… but I can't…**\n- **I… once / twice a week.**\n- **At the moment I'm learning…** — Сейчас я учусь…\n\n### Вопросы собеседнику\n- **What do you like doing at the weekend?**\n- **Can you…?**\n- **How often do you…?**",
+      "examples": [
+        "I'm really into football. I play twice a week.",
+        "I can cook, but I can't bake.",
+        "At the moment I'm learning to play the guitar."
+      ],
+      "task": {
+        "prompt": "Запишите рассказ об увлечениях (около 60 секунд): что любите делать, что умеете и не умеете, как часто, что изучаете сейчас. Закончите вопросом собеседнику.",
+        "checklist": [
+          "like / love + -ing",
+          "can и can't, хотя бы по разу",
+          "play / go / do — правильно",
+          "Есть фраза в Present Continuous: At the moment I'm…",
+          "Задал(а) вопрос в конце"
+        ],
+        "seconds": 60,
+        "model": "In my free time I like playing football and reading. I play football with my friends twice a week, usually on Tuesday and Saturday. I can cook quite well — my plov is famous! — but I can't swim, and that's a problem in summer. At the moment I'm learning English, of course, and I'm reading a book about history. What about you? What do you like doing at the weekend?"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["like", "What", "doing", "you", "do", "?"], "answer": "What do you like doing ?", "ru": "Что ты любишь делать?" },
+        { "id": "sp2", "type": "choice", "prompt": "Как сказать «Я очень увлекаюсь фотографией»?", "options": ["I'm really into photography.", "I'm very in photography.", "I really photography."], "answer": "I'm really into photography." },
+        { "id": "sp3", "type": "order", "words": ["learning", "the", "I'm", "guitar", "to", "play"], "answer": "I'm learning to play the guitar", "ru": "Я учусь играть на гитаре" },
+        { "id": "sp4", "type": "choice", "prompt": "Собеседник: «I can play the piano». Как поддержать разговор?", "options": ["Really? How often do you play?", "Yes, I can.", "And?"], "answer": "Really? How often do you play?" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "My sister ___ play the piano.", "options": ["can", "cans", "can to"], "answer": "can" },
+    { "id": "t2", "type": "gap", "prompt": "Sorry, I ___ talk now. I'm at work. (не могу)", "answer": ["can't", "cannot"] },
+    { "id": "t3", "type": "choice", "prompt": "Look! It ___.", "options": ["is snowing", "snows", "snow"], "answer": "is snowing" },
+    { "id": "t4", "type": "choice", "prompt": "I ___ to the gym three times a week.", "options": ["go", "am going", "going"], "answer": "go" },
+    { "id": "t5", "type": "choice", "prompt": "We ___ swimming every Sunday.", "options": ["go", "play", "do"], "answer": "go" },
+    { "id": "t6", "type": "gap", "prompt": "I love ___. (dance)", "answer": "dancing" },
+    { "id": "t7", "type": "gap", "prompt": "sit → ___", "answer": "sitting" },
+    { "id": "t8", "type": "listen", "audio": "I can't swim.", "prompt": "Что вы услышали?", "options": ["I can swim.", "I can't swim."], "answer": "I can't swim." },
+    { "id": "t9", "type": "order", "words": ["are", "What", "doing", "you", "?"], "answer": "What are you doing ?" },
+    { "id": "t10", "type": "dictation", "text": "Can you play the guitar?" },
+    { "id": "t11", "type": "choice", "prompt": "How about ___ a film tonight?", "options": ["watching", "watch", "to watch"], "answer": "watching" },
+    { "id": "t12", "type": "choice", "prompt": "Как вежливо отказаться?", "options": ["I'd love to, but I'm busy.", "No, I don't want.", "It's boring."], "answer": "I'd love to, but I'm busy." }
+  ]
+}

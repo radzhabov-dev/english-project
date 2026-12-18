@@ -1,0 +1,253 @@
+{
+  "level": "B1",
+  "unit": 1,
+  "title": "Life experiences",
+  "titleRu": "Жизненный опыт",
+  "goal": "Рассказать о важных событиях жизни, отделяя опыт «вообще» от конкретных историй, и поддержать разговор уточняющими вопросами.",
+  "lessons": [
+    {
+      "id": "b1-u01-grammar-perfect-vs-past",
+      "level": "B1",
+      "unit": 1,
+      "section": "grammar",
+      "title": "Present Perfect vs Past Simple: I've lived abroad. I moved in 2019.",
+      "titleRu": "Present Perfect или Past Simple",
+      "situation": "Новый знакомый спрашивает о вашем опыте, а потом просит подробностей",
+      "explanation": "Эту пару путают даже на B2. Логика простая: **связано ли действие с «сейчас»** и **названо ли время**.\n\n### Present Perfect — опыт и период, который не закончился\n- I've **lived** in three countries. — за всю жизнь, жизнь продолжается\n- She's **worked** here **for** five years. — и работает до сих пор\n- I haven't seen him **this week**. — неделя ещё идёт\n- Слова: ever, never, already, yet, just, so far, for, since, this year\n\n### Past Simple — законченный момент или период в прошлом\n- I **moved** to Moscow **in 2019**.\n- She **worked** there **for** five years. — и больше не работает\n- When **did** you **start**? — вопрос «когда» всегда в Past Simple\n- Слова: yesterday, ago, last…, in 2015, when I was a child\n\n### Типичный разговор: общее → детали\n- **Have** you ever **been** to India? — Yes, I **have**. — When **did** you **go**? — I **went** there two years ago.\n\nПервый вопрос — про опыт (Perfect), уточнения — про конкретный эпизод (Past Simple).",
+      "examples": [
+        "I've changed jobs three times. My first job was in a bank.",
+        "Have you ever met anyone famous? — Yes, I met a famous footballer at an airport.",
+        "We've known each other since school.",
+        "He lived in Germany for two years, but then he came back."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "I ___ to Japan twice.", "options": ["have been", "went", "was going"], "answer": "have been" },
+        { "id": "g2", "type": "choice", "prompt": "I ___ to Japan in 2018.", "options": ["went", "have been", "have gone"], "answer": "went" },
+        { "id": "g3", "type": "choice", "prompt": "When ___ you learn to swim?", "options": ["did", "have", "were"], "answer": "did", "explain": "Вопрос с when — Past Simple." },
+        { "id": "g4", "type": "gap", "prompt": "We've known each other ___ 2012. (с)", "answer": "since" },
+        { "id": "g5", "type": "gap", "prompt": "She's lived here ___ ten years. (в течение)", "answer": "for" },
+        { "id": "g6", "type": "choice", "prompt": "My grandfather ___ in a factory for 40 years. He retired in 2010.", "options": ["worked", "has worked", "has been working"], "answer": "worked", "explain": "Период закончился — Past Simple." },
+        { "id": "g7", "type": "choice", "prompt": "Где ошибка?", "options": ["I've finished university in 2020.", "I finished university in 2020.", "I've just finished university."], "answer": "I've finished university in 2020." },
+        { "id": "g8", "type": "order", "words": ["you", "Have", "met", "ever", "anyone famous", "?"], "answer": "Have you ever met anyone famous ?", "ru": "Ты когда-нибудь встречал знаменитость?" },
+        { "id": "g9", "type": "choice", "prompt": "I ___ three books so far this month.", "options": ["'ve read", "read", "was reading"], "answer": "'ve read" }
+      ]
+    },
+    {
+      "id": "b1-u01-vocabulary-milestones",
+      "level": "B1",
+      "unit": 1,
+      "section": "vocabulary",
+      "title": "Milestones and turning points",
+      "titleRu": "Важные события жизни",
+      "situation": "Вы рассказываете свою биографию",
+      "explanation": "### Этапы жизни — устойчивые сочетания\n- **grow up** in… — вырасти в…\n- **leave school / graduate from university** — окончить школу / университет\n- **get a degree** in… — получить диплом по…\n- **move abroad / emigrate** — переехать за границу\n- **settle down** — остепениться, осесть\n- **retire** — выйти на пенсию\n\n### Опыт\n- **a turning point** — поворотный момент\n- **a once-in-a-lifetime experience** — уникальный опыт\n- **take a risk** — рискнуть, **face a challenge** — столкнуться с трудностью\n- **achieve a goal** — достичь цели\n- **regret** — сожалеть: I don't **regret** it.\n- **look back on** — оглядываться на прошлое\n\n### Коллокации с make / take\n- **make a decision, make a mistake, make friends**\n- **take a chance, take a break, take part in**",
+      "examples": [
+        "I grew up in a small town near Khujand.",
+        "Moving to Moscow was a turning point in my life.",
+        "I took a risk and left a safe job. I don't regret it at all.",
+        "When I look back on my student years, I remember the friends I made."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "I ___ a big decision last year: I left my job.", "options": ["made", "did", "took"], "answer": "made" },
+        { "id": "v2", "type": "gap", "prompt": "I grew ___ in a village in the mountains.", "answer": "up" },
+        { "id": "v3", "type": "choice", "prompt": "Поворотный момент — это…", "options": ["a turning point", "a changing time", "a return moment"], "answer": "a turning point" },
+        { "id": "v4", "type": "gap", "prompt": "I don't ___ anything. It was the right choice. (сожалею)", "answer": "regret" },
+        { "id": "v5", "type": "choice", "prompt": "He ___ part in a marathon last spring.", "options": ["took", "made", "did"], "answer": "took" },
+        { "id": "v6", "type": "choice", "prompt": "Остепениться, создать семью — это…", "options": ["settle down", "sit down", "set up"], "answer": "settle down" }
+      ],
+      "vocab": [
+        { "word": "grow up", "ipa": "/ˌɡrəʊ ˈʌp/", "ru": "вырасти", "level": "B1", "tags": ["life"], "example": "Where did you grow up?" },
+        { "word": "graduate", "ipa": "/ˈɡrædʒueɪt/", "ru": "окончить (вуз)", "level": "B1", "tags": ["life"], "example": "She graduated from Moscow State University." },
+        { "word": "a degree in", "ipa": "/ə dɪˈɡriː ɪn/", "ru": "учёная степень, диплом", "level": "B1", "tags": ["education"], "example": "I've got a degree in economics." },
+        { "word": "settle down", "ipa": "/ˌsetəl ˈdaʊn/", "ru": "остепениться, осесть", "level": "B1", "tags": ["life"], "example": "He settled down in a small town." },
+        { "word": "retire", "ipa": "/rɪˈtaɪə/", "ru": "уйти на пенсию", "level": "B1", "tags": ["life"], "example": "My father retired last year." },
+        { "word": "turning point", "ipa": "/ˈtɜːnɪŋ ˌpɔɪnt/", "ru": "поворотный момент", "level": "B1", "tags": ["life"], "example": "That trip was a turning point." },
+        { "word": "experience", "ipa": "/ɪkˈspɪəriəns/", "ru": "опыт; переживание", "level": "B1", "tags": ["life"], "example": "It was an amazing experience." },
+        { "word": "take a risk", "ipa": "/ˌteɪk ə ˈrɪsk/", "ru": "рискнуть", "level": "B1", "tags": ["life"], "example": "Sometimes you have to take a risk." },
+        { "word": "challenge", "ipa": "/ˈtʃælɪndʒ/", "ru": "вызов, трудная задача", "level": "B1", "tags": ["life"], "example": "Learning a language is a real challenge." },
+        { "word": "achieve", "ipa": "/əˈtʃiːv/", "ru": "достигать", "level": "B1", "tags": ["life"], "example": "She achieved all her goals." },
+        { "word": "regret", "ipa": "/rɪˈɡret/", "ru": "сожалеть", "level": "B1", "tags": ["feelings"], "example": "I regret not learning to play the piano." },
+        { "word": "look back on", "ipa": "/ˌlʊk ˈbæk ɒn/", "ru": "вспоминать, оглядываться на", "level": "B1", "tags": ["life"], "example": "I look back on those years with a smile." },
+        { "word": "make a decision", "ipa": "/ˌmeɪk ə dɪˈsɪʒən/", "ru": "принять решение", "level": "B1", "tags": ["collocations"], "example": "It was hard to make a decision." },
+        { "word": "take part in", "ipa": "/ˌteɪk ˈpɑːt ɪn/", "ru": "принимать участие", "level": "B1", "tags": ["collocations"], "example": "I took part in a hackathon." },
+        { "word": "so far", "ipa": "/ˌsəʊ ˈfɑː/", "ru": "пока что, до сих пор", "level": "B1", "tags": ["grammar"], "example": "So far, so good." },
+        { "word": "since", "ipa": "/sɪns/", "ru": "с (какого-то момента)", "level": "B1", "tags": ["grammar"], "example": "I've lived here since 2020." }
+      ]
+    },
+    {
+      "id": "b1-u01-phonetics-linking",
+      "level": "B1",
+      "unit": 1,
+      "section": "phonetics",
+      "title": "Linking: I've_always_wanted",
+      "titleRu": "Связная речь: слияние слов",
+      "situation": "Вы понимаете носителей в тексте, но не на слух",
+      "explanation": "Носители не делают паузы между словами: слова сливаются в один поток. Если научиться так говорить, вы станете лучше и понимать.\n\n### 1. Согласная + гласная → сливаются\n- **turn_off** → «тёр-ноф»\n- **an_apple**, **I've_always**, **look_at_it** → «лу-кэ-тит»\n- **Have_you_ever** → «хэвюэвэ»\n\n### 2. Одинаковые согласные → одна, но длиннее\n- **big_girl**, **want_to**, **next_time**\n\n### 3. Между гласными появляется /j/ или /w/\n- **I_ever** → «ай-й-эвэ», **the_end** → «зи-й-энд»\n- **go_out** → «гоу-w-аут», **do_it** → «ду-w-ит»\n\n### 4. Связующий r (брит.)\n- **far_away** → «фа-рэ-уэй», **for_a** → «фо-рэ»\n\nТренируйтесь: сначала медленно по словам, потом сливая, потом в обычном темпе.",
+      "examples": [
+        "I've always wanted to live abroad.",
+        "Have you ever eaten an apple from a tree?",
+        "We moved far away from our family."
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Как сливается «turn off»?", "options": ["«тёр-ноф»", "«тёрн-офф» с паузой", "«тюрн-оф»"], "answer": "«тёр-ноф»" },
+        { "id": "p2", "type": "choice", "prompt": "Какой звук появляется между «go» и «out»?", "options": ["/w/", "/j/", "/r/"], "answer": "/w/" },
+        { "id": "p3", "type": "listen", "audio": "I've always wanted to do it.", "prompt": "Что вы услышали?", "options": ["I've always wanted to do it.", "I always want it to do.", "I've all the ways to do it."], "answer": "I've always wanted to do it." },
+        { "id": "p4", "type": "listen", "audio": "Have you ever been abroad?", "prompt": "Что вы услышали?", "options": ["Have you ever been abroad?", "Have you never been abroad?", "Have you even been abroad?"], "answer": "Have you ever been abroad?" },
+        { "id": "p5", "type": "listen", "audio": "Look at it.", "prompt": "Что вы услышали?", "options": ["Look at it.", "Look a tit.", "Lock it."], "answer": "Look at it." },
+        { "id": "p6", "type": "choice", "prompt": "В какой фразе появится связующий r?", "options": ["far away", "big apple", "go out"], "answer": "far away" }
+      ]
+    },
+    {
+      "id": "b1-u01-spelling-its",
+      "level": "B1",
+      "unit": 1,
+      "section": "spelling",
+      "title": "Its or it's? Who's or whose?",
+      "titleRu": "its / it's, whose / who's, your / you're",
+      "situation": "Вы пишете пост о своей жизни и не хотите позорных ошибок",
+      "explanation": "Эти пары звучат одинаково, и их путают даже носители. Правило одно: **апостроф = пропущенные буквы**.\n\n### it's / its\n- **it's** = it is / it has: **It's** been a great year.\n- **its** = его / её (о предмете, животном): The company changed **its** name.\n- Проверка: замените на «it is». Если смысл остался — нужен апостроф.\n\n### who's / whose\n- **who's** = who is / who has: **Who's** coming tonight?\n- **whose** = чей: **Whose** idea was it?\n\n### you're / your\n- **you're** = you are: **You're** right.\n- **your** = твой / ваш: Is this **your** bag?\n\n### Притяжательные никогда не пишутся с апострофом\n**its, yours, hers, ours, theirs** — без апострофа.",
+      "examples": [
+        "It's been ten years since I left school.",
+        "The town has its own small airport.",
+        "Whose phone is ringing? — It's yours, I think.",
+        "You're the person who's helped me most."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "___ been a long day.", "options": ["It's", "Its"], "answer": "It's" },
+        { "id": "s2", "type": "choice", "prompt": "The dog is wagging ___ tail.", "options": ["its", "it's"], "answer": "its" },
+        { "id": "s3", "type": "choice", "prompt": "___ coat is this?", "options": ["Whose", "Who's"], "answer": "Whose" },
+        { "id": "s4", "type": "choice", "prompt": "I think ___ right.", "options": ["you're", "your"], "answer": "you're" },
+        { "id": "s5", "type": "dictation", "text": "It's been a long time.", "hint": "it has → it's" },
+        { "id": "s6", "type": "dictation", "text": "The city is famous for its parks.", "hint": "Притяжательное its — без апострофа" }
+      ]
+    },
+    {
+      "id": "b1-u01-reading-late-start",
+      "level": "B1",
+      "unit": 1,
+      "section": "reading",
+      "title": "It's never too late",
+      "titleRu": "Никогда не поздно",
+      "situation": "Журнальная история о человеке, который изменил жизнь после 50",
+      "explanation": "Текст на уровне B1. Читайте в два прохода: сначала быстро, чтобы понять общую идею, потом медленно, отвечая на вопросы. Вопросы идут по порядку текста.",
+      "text": "When Gulnora Saidova turned 52, she made a decision that shocked her family: she quit her job as an accountant and enrolled in a cooking school.\n\n«I'd worked with numbers for thirty years,» she says. «I was good at it, but I'd never really enjoyed it. Every Sunday I cooked for the whole family, and that was the only time I felt truly happy.»\n\nThe first months were hard. Most of her classmates were in their twenties, and some of them thought she was a teacher. «I made a lot of mistakes,» she laughs. «Once I burned a cake so badly that the fire alarm went off. But I've never learned so much in my life.»\n\nAfter graduating, Gulnora worked in a hotel kitchen for two years. Then, in 2021, she took the biggest risk of all: she borrowed money from the bank and opened a small restaurant serving traditional Central Asian food. Her children thought she was crazy.\n\nToday the restaurant has twelve tables, a waiting list at weekends and excellent online reviews. Gulnora has trained eight young chefs, and she has written a cookbook, which comes out next spring.\n\nDoes she regret anything? «Only one thing,» she says. «I wish I'd started earlier. But I've learned that age is just a number. If you've got a dream, it's never too late.»",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "What was Gulnora's first career?", "options": ["Accountant", "Teacher", "Hotel manager"], "answer": "Accountant" },
+        { "id": "r2", "type": "choice", "prompt": "Why did some classmates think she was a teacher?", "options": ["Because of her age", "Because she cooked so well", "Because she gave lessons"], "answer": "Because of her age" },
+        { "id": "r3", "type": "choice", "prompt": "What happened when she burned a cake?", "options": ["The fire alarm went off.", "She left the school.", "She got a bad mark."], "answer": "The fire alarm went off." },
+        { "id": "r4", "type": "choice", "prompt": "How did she open her restaurant?", "options": ["With money from the bank", "With her children's savings", "With money from a competition"], "answer": "With money from the bank" },
+        { "id": "r5", "type": "gap", "prompt": "Gulnora has trained ___ young chefs.", "answer": ["eight", "8"] },
+        { "id": "r6", "type": "choice", "prompt": "What does Gulnora regret?", "options": ["Not starting earlier", "Opening the restaurant", "Leaving the hotel"], "answer": "Not starting earlier" },
+        { "id": "r7", "type": "choice", "prompt": "Her cookbook is already in shops. True or false?", "options": ["True", "False"], "answer": "False", "explain": "«comes out next spring»." }
+      ]
+    },
+    {
+      "id": "b1-u01-listening-podcast",
+      "level": "B1",
+      "unit": 1,
+      "section": "listening",
+      "title": "The best decision I've ever made",
+      "titleRu": "Лучшее решение в моей жизни",
+      "situation": "Фрагмент подкаста: ведущая расспрашивает гостя",
+      "explanation": "Речь звучит быстрее, чем в A2. Сначала послушайте без текста и постарайтесь понять общий смысл. Обратите внимание, как ведущая переходит от общего вопроса (Present Perfect) к уточнениям (Past Simple).",
+      "dialogue": [
+        { "speaker": "Host", "text": "So, Daniyar, what's the best decision you've ever made?" },
+        { "speaker": "Daniyar", "text": "Probably moving to South Korea. I've lived there for six years now." },
+        { "speaker": "Host", "text": "Wow. When did you go, and why?" },
+        { "speaker": "Daniyar", "text": "I went in my early twenties. I got a scholarship to study engineering in Busan. Honestly, I almost didn't go — I didn't speak a word of Korean." },
+        { "speaker": "Host", "text": "What was the hardest part at the beginning?" },
+        { "speaker": "Daniyar", "text": "Loneliness. For the first few months I didn't have any friends, and I spent most evenings in my room. Then I joined a football club, and everything changed." },
+        { "speaker": "Host", "text": "Have you ever thought about coming back?" },
+        { "speaker": "Daniyar", "text": "Of course, many times — especially when I miss my mum's cooking! But I've built a life there. I've got a good job, and I've just bought a flat." },
+        { "speaker": "Host", "text": "And your Korean?" },
+        { "speaker": "Daniyar", "text": "It's not perfect, but I've passed the highest level of the language exam. So I'm quite proud of that." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "How long has Daniyar lived in South Korea?", "options": ["Six years", "Two years", "Since he was a child"], "answer": "Six years" },
+        { "id": "l2", "type": "choice", "prompt": "Why did he go there?", "options": ["He got a scholarship.", "He got a job offer.", "His family moved there."], "answer": "He got a scholarship." },
+        { "id": "l3", "type": "choice", "prompt": "What helped him with loneliness?", "options": ["Joining a football club", "Calling his mum", "Learning Korean"], "answer": "Joining a football club" },
+        { "id": "l4", "type": "choice", "prompt": "What has he just done?", "options": ["Bought a flat", "Got married", "Changed jobs"], "answer": "Bought a flat" },
+        { "id": "l5", "type": "listen", "audio": "I've built a life there.", "prompt": "Что значит эта фраза?", "options": ["Я там устроил свою жизнь.", "Я там построил дом.", "Я там прожил всю жизнь."], "answer": "Я там устроил свою жизнь." }
+      ]
+    },
+    {
+      "id": "b1-u01-writing-bio",
+      "level": "B1",
+      "unit": 1,
+      "section": "writing",
+      "title": "A short biography",
+      "titleRu": "Краткая биография о себе",
+      "situation": "Раздел «About me» для сайта, блога или профиля на конференции",
+      "explanation": "### Структура (150–180 слов)\n1. **Hook** — интересное начало: *I've always been curious about how things work.*\n2. **Background** — детство и учёба (Past Simple): *I grew up in… and graduated in…*\n3. **Turning point** — что изменило жизнь: *Everything changed when…*\n4. **Now** — текущее (Present Perfect + Present Simple): *For the last three years I've been…*, *I've worked on…*\n5. **Future** — цель: *My next goal is to…*\n\n### Связки B1\n- **At first… Later on… Eventually** — сначала… позже… в конце концов\n- **However** — однако (в начале предложения, с запятой)\n- **As a result** — в результате\n- **Although** — хотя: *Although it was hard, I didn't give up.*",
+      "examples": [
+        "I grew up in Khujand, a city surrounded by mountains, and I've loved hiking ever since.",
+        "Everything changed when I took my first programming course in 2018.",
+        "Although it was hard at first, I eventually found my first job as a developer."
+      ],
+      "task": {
+        "prompt": "Напишите биографию о себе (150–180 слов) для профиля или сайта: детство и учёба, поворотный момент, чем занимаетесь сейчас, цель на будущее.",
+        "checklist": [
+          "Past Simple для событий с датой, Present Perfect — для опыта и «до сих пор»",
+          "Есть поворотный момент: Everything changed when…",
+          "Минимум три связки: however, although, eventually, as a result",
+          "Коллокации make / take без ошибок",
+          "its / it's, your / you're — проверены"
+        ],
+        "model": "I've always been curious about how things work. I grew up in Dushanbe, where my father repaired old radios in our kitchen, and I spent hours watching him. At school I was good at maths, so I studied economics at university. However, I never really enjoyed it.\n\nEverything changed in 2019, when a friend showed me how to build a simple website. I was hooked. At first I learned in the evenings after work; later on, I took an online course and made my first projects for friends. Eventually, I took a risk, quit my job and moved to Moscow.\n\nSince then I've worked as a frontend developer in two companies, and I've built interfaces used by thousands of people. Although it hasn't always been easy, I don't regret anything.\n\nMy next goal is to work in an international team, which is why I'm improving my English every day."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Какая связка значит «в конце концов»?", "options": ["Eventually", "Actually", "Recently"], "answer": "Eventually", "explain": "actually — на самом деле, не «актуально»." },
+        { "id": "w2", "type": "gap", "prompt": "___ it was difficult, I finished the course. (хотя)", "answer": "Although" },
+        { "id": "w3", "type": "order", "words": ["changed", "Everything", "when", "I", "moved", "abroad"], "answer": "Everything changed when I moved abroad", "ru": "Всё изменилось, когда я переехал за границу" },
+        { "id": "w4", "type": "choice", "prompt": "Где правильная пунктуация?", "options": ["However, I didn't give up.", "However I didn't give up.", "However; I didn't give up."], "answer": "However, I didn't give up." }
+      ]
+    },
+    {
+      "id": "b1-u01-speaking-story",
+      "level": "B1",
+      "unit": 1,
+      "section": "speaking",
+      "title": "Tell a life story and keep the conversation going",
+      "titleRu": "История из жизни и встречные вопросы",
+      "situation": "Разговор с новым знакомым: «Tell me something interesting about you»",
+      "explanation": "Итог B1 — **3 минуты рассказывать историю и отвечать на уточняющие вопросы**. Этот урок — первый шаг.\n\n### Как рассказать историю\n1. Анонс: **Something funny happened to me when I was…**\n2. Фон: **I was working in… at the time.**\n3. Событие: **One day… / Suddenly…**\n4. Итог: **In the end… / Since then, I've…**\n5. Вывод: **It taught me that…** — Это научило меня…\n\n### Поддержать собеседника\n- **That's amazing! What happened next?**\n- **How did you feel about it?**\n- **I know what you mean. Something similar happened to me…**\n- **Really? I've never done that.**",
+      "examples": [
+        "Something crazy happened to me when I was a student.",
+        "Since then, I've never travelled without a spare phone charger.",
+        "It taught me that you should always have a plan B."
+      ],
+      "task": {
+        "prompt": "Запишите историю из жизни (2–3 минуты): поворотный момент или необычный опыт. Используйте схему: анонс → фон → событие → итог → вывод. Затем ответьте себе на два уточняющих вопроса: «How did you feel?» и «Would you do it again?».",
+        "checklist": [
+          "Есть все пять частей истории",
+          "Past Simple в эпизоде, Present Perfect в выводе (Since then I've…)",
+          "Связная речь: слова сливаются, без пауз после каждого слова",
+          "Ответил(а) на два уточняющих вопроса",
+          "Говорил(а) не меньше двух минут"
+        ],
+        "seconds": 180,
+        "model": "Something that really changed my life happened when I was twenty-three. At the time, I was working as an economist in a bank, and I was quite bored. One evening a friend asked me to help him with his website — he thought I was good with computers. I wasn't, but I said yes. We stayed up until three in the morning, and I realised that I'd enjoyed every minute. In the end, I signed up for an online course, and a year later I got my first job as a developer. Since then, I've never been bored at work. It taught me that sometimes the best opportunities look like small favours. How did I feel? Scared at first, honestly — I was leaving a safe job. Would I do it again? Definitely, but I'd start earlier."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["happened", "What", "next", "?"], "answer": "What happened next ?", "ru": "Что было дальше?" },
+        { "id": "sp2", "type": "choice", "prompt": "Как сказать «Это научило меня, что…»?", "options": ["It taught me that…", "It learned me that…", "It teached me that…"], "answer": "It taught me that…" },
+        { "id": "sp3", "type": "choice", "prompt": "Как поддержать собеседника своим похожим опытом?", "options": ["I know what you mean. Something similar happened to me.", "Yes. Next question.", "Me too, the same exactly same."], "answer": "I know what you mean. Something similar happened to me." },
+        { "id": "sp4", "type": "order", "words": ["you", "How", "feel", "did", "about it", "?"], "answer": "How did you feel about it ?", "ru": "Как ты к этому отнёсся?" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "I ___ three different jobs so far.", "options": ["'ve had", "had", "was having"], "answer": "'ve had" },
+    { "id": "t2", "type": "choice", "prompt": "She ___ from university in 2016.", "options": ["graduated", "has graduated", "has been graduating"], "answer": "graduated" },
+    { "id": "t3", "type": "choice", "prompt": "How long ___ you known Tom?", "options": ["have", "did", "are"], "answer": "have" },
+    { "id": "t4", "type": "gap", "prompt": "I've lived in this city ___ I was ten.", "answer": "since" },
+    { "id": "t5", "type": "choice", "prompt": "It was hard to ___ a decision.", "options": ["make", "do", "take"], "answer": "make" },
+    { "id": "t6", "type": "gap", "prompt": "Moving abroad was a ___ point in my life.", "answer": "turning" },
+    { "id": "t7", "type": "choice", "prompt": "The company has opened ___ first office in Europe.", "options": ["its", "it's"], "answer": "its" },
+    { "id": "t8", "type": "choice", "prompt": "___ been a fantastic year.", "options": ["It's", "Its"], "answer": "It's" },
+    { "id": "t9", "type": "listen", "audio": "Have you ever been abroad?", "prompt": "Что вы услышали?", "options": ["Have you ever been abroad?", "Have you never been abroad?", "Have you been to a broad?"], "answer": "Have you ever been abroad?" },
+    { "id": "t10", "type": "dictation", "text": "I've always wanted to live abroad." },
+    { "id": "t11", "type": "order", "words": ["did", "When", "start", "you", "?"], "answer": "When did you start ?" },
+    { "id": "t12", "type": "gap", "prompt": "___ it was hard, I never gave up. (хотя)", "answer": "Although" }
+  ]
+}

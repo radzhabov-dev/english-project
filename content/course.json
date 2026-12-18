@@ -1,0 +1,68 @@
+{
+  "levels": [
+    {
+      "level": "A1",
+      "title": "Beginner / Elementary",
+      "duration": "≈ 2 месяца",
+      "outcome": "Минуту рассказать о себе, семье и своём дне; заказать еду в кафе.",
+      "units": [
+        { "unit": 1, "title": "Meeting people", "titleRu": "Знакомство" },
+        { "unit": 2, "title": "Family and friends", "titleRu": "Семья и друзья" },
+        { "unit": 3, "title": "My day", "titleRu": "Мой день" },
+        { "unit": 4, "title": "Food and cafés", "titleRu": "Еда и кафе" },
+        { "unit": 5, "title": "Shopping and prices", "titleRu": "Покупки и цены" },
+        { "unit": 6, "title": "My town", "titleRu": "Мой город" },
+        { "unit": 7, "title": "Free time", "titleRu": "Свободное время" },
+        { "unit": 8, "title": "Weather and clothes", "titleRu": "Погода и одежда" }
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "Pre-intermediate",
+      "duration": "≈ 2–3 месяца",
+      "outcome": "Рассказать историю о поездке и о планах на лето.",
+      "units": [
+        { "unit": 1, "title": "Last weekend", "titleRu": "Прошлые выходные" },
+        { "unit": 2, "title": "Travel and transport", "titleRu": "Путешествия и транспорт" },
+        { "unit": 3, "title": "Hotels and bookings", "titleRu": "Отель и бронирование" },
+        { "unit": 4, "title": "Health", "titleRu": "Здоровье и самочувствие" },
+        { "unit": 5, "title": "Home", "titleRu": "Дом и квартира" },
+        { "unit": 6, "title": "Future plans", "titleRu": "Планы на будущее" },
+        { "unit": 7, "title": "Shopping and comparing", "titleRu": "Покупки и сравнение" },
+        { "unit": 8, "title": "Holidays and traditions", "titleRu": "Праздники и традиции" }
+      ]
+    },
+    {
+      "level": "B1",
+      "title": "Intermediate",
+      "duration": "≈ 3 месяца",
+      "outcome": "3 минуты рассказывать историю из жизни и отвечать на уточняющие вопросы.",
+      "units": [
+        { "unit": 1, "title": "Life experience", "titleRu": "Жизненный опыт" },
+        { "unit": 2, "title": "Work and study", "titleRu": "Работа и учёба" },
+        { "unit": 3, "title": "Relationships and character", "titleRu": "Отношения и характер" },
+        { "unit": 4, "title": "Films, books, music", "titleRu": "Фильмы, книги, музыка" },
+        { "unit": 5, "title": "Sport and health", "titleRu": "Спорт и здоровье" },
+        { "unit": 6, "title": "Technology in life", "titleRu": "Технологии в жизни" },
+        { "unit": 7, "title": "News and events", "titleRu": "Новости и события" },
+        { "unit": 8, "title": "Solving problems", "titleRu": "Решение проблем" }
+      ]
+    },
+    {
+      "level": "B2",
+      "title": "Upper-intermediate",
+      "duration": "≈ 3–4 месяца",
+      "outcome": "20 минут свободного разговора на незнакомую тему: спорить, уточнять, шутить, исправлять себя.",
+      "units": [
+        { "unit": 1, "title": "Success and failure", "titleRu": "Успех и неудачи" },
+        { "unit": 2, "title": "City vs country", "titleRu": "Город vs деревня" },
+        { "unit": 3, "title": "Money and shopping", "titleRu": "Деньги и потребление" },
+        { "unit": 4, "title": "Education", "titleRu": "Образование" },
+        { "unit": 5, "title": "Cultural differences", "titleRu": "Культурные различия" },
+        { "unit": 6, "title": "The environment", "titleRu": "Окружающая среда" },
+        { "unit": 7, "title": "Career and goals", "titleRu": "Карьера и цели" },
+        { "unit": 8, "title": "Debates", "titleRu": "Спорные темы и дебаты" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "level": "B1",
+  "unit": 8,
+  "title": "Solving problems",
+  "titleRu": "Решение проблем",
+  "goal": "Описать проблему, предположить её причину, вежливо пожаловаться и договориться о решении; итоговый трёхминутный рассказ уровня B1.",
+  "lessons": [
+    {
+      "id": "b1-u08-grammar-deduction",
+      "level": "B1",
+      "unit": 8,
+      "section": "grammar",
+      "title": "It must be the cable. It might be the router. It can't be the laptop",
+      "titleRu": "Предположения: must / might / could / can't",
+      "situation": "Интернет не работает, и вы гадаете, в чём причина",
+      "explanation": "Модальные глаголы показывают, **насколько вы уверены** в предположении о настоящем.\n\n### Шкала уверенности\n- **must** — почти уверен, что да (~90%): The lights are off. They **must be** asleep.\n- **might / may / could** — возможно (~30–60%): It **might be** the battery. It **could be** a virus.\n- **can't** — почти уверен, что нет: It **can't be** the cable — it's brand new.\n\n⚠️ Для «почти точно нет» используем **can't**, а не mustn't. ✗ It mustn't be true.\n\n### Про действие сейчас: + be + -ing\n- He's not answering. He **must be driving**.\n- She **might be sleeping**.\n\n### Фразовые глаголы для проблем\n- **break down** — сломаться (о машине, технике)\n- **run out of** — закончиться: We've **run out of** paper.\n- **sort out** — разобраться, уладить\n- **figure out** — понять, сообразить\n- **put up with** — терпеть, мириться\n- **look into** — изучить, разобраться: We'll **look into** it.\n- **come up with** — придумать (решение, идею)\n- **turn off / on**, **plug in** — подключить в розетку",
+      "examples": [
+        "The printer isn't working. It must be out of paper.",
+        "It can't be the Wi-Fi — my phone is connected.",
+        "Nobody's answering. They might be in a meeting.",
+        "We need to come up with a solution before Friday."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "He's been working for 14 hours. He ___ exhausted.", "options": ["must be", "can't be", "mustn't be"], "answer": "must be" },
+        { "id": "g2", "type": "choice", "prompt": "That ___ Anna. She's in Japan this week.", "options": ["can't be", "must be", "mustn't be"], "answer": "can't be" },
+        { "id": "g3", "type": "choice", "prompt": "I'm not sure why it's slow. It ___ be a virus.", "options": ["might", "must", "can't"], "answer": "might" },
+        { "id": "g4", "type": "choice", "prompt": "She isn't answering. She ___ driving.", "options": ["must be", "must", "must to be"], "answer": "must be" },
+        { "id": "g5", "type": "gap", "prompt": "Our car broke ___ on the motorway.", "answer": "down" },
+        { "id": "g6", "type": "gap", "prompt": "We've run ___ of coffee. Can you buy some?", "answer": "out" },
+        { "id": "g7", "type": "choice", "prompt": "We need to ___ a better idea.", "options": ["come up with", "put up with", "run out of"], "answer": "come up with" },
+        { "id": "g8", "type": "order", "words": ["be", "It", "can't", "the cable", ",", "it's new"], "answer": "It can't be the cable , it's new", "ru": "Это не может быть кабель, он новый" },
+        { "id": "g9", "type": "choice", "prompt": "Где ошибка?", "options": ["He mustn't be at home; the lights are off.", "He can't be at home; the lights are off.", "He might not be at home."], "answer": "He mustn't be at home; the lights are off." }
+      ]
+    },
+    {
+      "id": "b1-u08-vocabulary-problems",
+      "level": "B1",
+      "unit": 8,
+      "section": "vocabulary",
+      "title": "Complaints, solutions and compensation",
+      "titleRu": "Жалобы, решения и компенсации",
+      "situation": "Вы решаете проблему с сервисом, доставкой или ремонтом",
+      "explanation": "### Проблема\n- **issue** — вопрос, проблема (нейтральнее, чем problem)\n- **fault** — неисправность; вина: It's not my **fault**.\n- **out of order** — не работает (о публичных автоматах, лифтах)\n- **delay** — задержка, **cancel** — отменить\n- **inconvenience** — неудобство\n\n### Жалоба\n- **make a complaint / complain about**\n- **I'm not satisfied with…** — Я не удовлетворён…\n- **This is unacceptable.** — Это неприемлемо.\n\n### Решение\n- **solve / fix a problem**, **solution**\n- **replace** — заменить, **repair** — отремонтировать\n- **compensation** — компенсация\n- **refund** — возврат денег\n- **apologise for** — извиняться за\n- **deal with** a complaint — разобраться с жалобой\n- **as soon as possible (ASAP)**",
+      "examples": [
+        "The lift has been out of order for a week.",
+        "I'd like to make a complaint about the delay.",
+        "We apologise for the inconvenience.",
+        "They offered to replace the laptop or give me a full refund."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Лифт не работает. The lift is…", "options": ["out of order", "out of work", "off order"], "answer": "out of order" },
+        { "id": "v2", "type": "gap", "prompt": "We apologise ___ the inconvenience.", "answer": "for" },
+        { "id": "v3", "type": "choice", "prompt": "Деньги, которые компания платит за ущерб, —…", "options": ["compensation", "complaint", "commission"], "answer": "compensation" },
+        { "id": "v4", "type": "choice", "prompt": "It isn't my ___ that the train was late!", "options": ["fault", "mistake", "error"], "answer": "fault" },
+        { "id": "v5", "type": "gap", "prompt": "I'd like to make a ___. (жалоба)", "answer": "complaint" },
+        { "id": "v6", "type": "choice", "prompt": "They didn't repair it — they ___ it with a new one.", "options": ["replaced", "returned", "refunded"], "answer": "replaced" }
+      ],
+      "vocab": [
+        { "word": "issue", "ipa": "/ˈɪʃuː/", "ru": "вопрос, проблема", "level": "B1", "tags": ["problems"], "example": "We've had some technical issues." },
+        { "word": "fault", "ipa": "/fɔːlt/", "ru": "неисправность; вина", "level": "B1", "tags": ["problems"], "example": "It's not your fault." },
+        { "word": "out of order", "ipa": "/ˌaʊt əv ˈɔːdə/", "ru": "не работает (неисправен)", "level": "B1", "tags": ["problems"], "example": "The ticket machine is out of order." },
+        { "word": "delay", "ipa": "/dɪˈleɪ/", "ru": "задержка", "level": "B1", "tags": ["problems"], "example": "Sorry for the delay." },
+        { "word": "inconvenience", "ipa": "/ˌɪnkənˈviːniəns/", "ru": "неудобство", "level": "B1", "tags": ["problems"], "example": "We apologise for any inconvenience." },
+        { "word": "complaint", "ipa": "/kəmˈpleɪnt/", "ru": "жалоба", "level": "B1", "tags": ["problems"], "example": "I'd like to make a complaint." },
+        { "word": "unacceptable", "ipa": "/ˌʌnəkˈseptəbəl/", "ru": "неприемлемый", "level": "B1", "tags": ["problems"], "example": "This service is unacceptable." },
+        { "word": "solution", "ipa": "/səˈluːʃən/", "ru": "решение", "level": "B1", "tags": ["problems"], "example": "Is there a solution?" },
+        { "word": "replace", "ipa": "/rɪˈpleɪs/", "ru": "заменить", "level": "B1", "tags": ["problems"], "example": "We'll replace the broken screen." },
+        { "word": "repair", "ipa": "/rɪˈpeə/", "ru": "ремонтировать; ремонт", "level": "B1", "tags": ["problems"], "example": "The repair took two weeks." },
+        { "word": "compensation", "ipa": "/ˌkɒmpənˈseɪʃən/", "ru": "компенсация", "level": "B1", "tags": ["problems"], "example": "I got compensation for the cancelled flight." },
+        { "word": "apologise", "ipa": "/əˈpɒlədʒaɪz/", "ru": "извиняться", "level": "B1", "tags": ["problems"], "example": "I apologise for the mistake." },
+        { "word": "break down", "ipa": "/ˌbreɪk ˈdaʊn/", "ru": "сломаться", "level": "B1", "tags": ["phrasal verbs"], "example": "The bus broke down." },
+        { "word": "run out of", "ipa": "/ˌrʌn ˈaʊt əv/", "ru": "закончиться (о запасе)", "level": "B1", "tags": ["phrasal verbs"], "example": "We've run out of milk." },
+        { "word": "sort out", "ipa": "/ˌsɔːt ˈaʊt/", "ru": "уладить, разобраться", "level": "B1", "tags": ["phrasal verbs"], "example": "Don't worry, I'll sort it out." },
+        { "word": "come up with", "ipa": "/ˌkʌm ˈʌp wɪð/", "ru": "придумать", "level": "B1", "tags": ["phrasal verbs"], "example": "She came up with a brilliant idea." },
+        { "word": "put up with", "ipa": "/ˌpʊt ˈʌp wɪð/", "ru": "терпеть, мириться", "level": "B1", "tags": ["phrasal verbs"], "example": "I can't put up with this noise." },
+        { "word": "look into", "ipa": "/ˌlʊk ˈɪntuː/", "ru": "изучить, разобраться", "level": "B1", "tags": ["phrasal verbs"], "example": "We'll look into the problem." }
+      ]
+    },
+    {
+      "id": "b1-u08-phonetics-polite",
+      "level": "B1",
+      "unit": 8,
+      "section": "phonetics",
+      "title": "Sounding polite, not angry",
+      "titleRu": "Вежливая интонация",
+      "situation": "Вы жалуетесь, но хотите, чтобы вам помогли, а не обиделись",
+      "explanation": "В английском **вежливость больше в интонации, чем в словах**. Одна и та же фраза может звучать как просьба или как претензия.\n\n### Вежливо\n- **Широкий диапазон тона**: голос заметно поднимается и опускается.\n- Начинайте **выше обычного**: «**Could** you help me?» — с высокого старта.\n- Плавный подъём в конце просьбы: Could you **check** it, ↗ **please**?\n\n### Грубо (так звучат многие русскоязычные)\n- **Ровный, низкий тон** — звучит как скука или раздражение.\n- Резкое падение на каждом слове — звучит как приказ.\n\n### Смягчители\n- **I'm sorry to bother you, but…** — Извините за беспокойство…\n- **I wonder if you could…**\n- **Would you mind…ing?**\n- **I'm afraid there's a problem with…**",
+      "examples": [
+        "Sorry to bother you, but could you help me with something? ↗",
+        "I'm afraid there's a problem with my order.",
+        "Would you mind checking it again? ↗"
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Что делает просьбу вежливой на слух?", "options": ["Широкий диапазон тона и высокий старт", "Ровный низкий голос", "Громкость"], "answer": "Широкий диапазон тона и высокий старт" },
+        { "id": "p2", "type": "choice", "prompt": "Как звучит ровный низкий тон для носителя?", "options": ["Скучно или раздражённо", "Вежливо", "Дружелюбно"], "answer": "Скучно или раздражённо" },
+        { "id": "p3", "type": "listen", "audio": "Would you mind checking it again?", "prompt": "Что вы услышали?", "options": ["Would you mind checking it again?", "Would you mind to check it again?", "Do you mind check it again?"], "answer": "Would you mind checking it again?" },
+        { "id": "p4", "type": "listen", "audio": "I'm afraid there's a problem with my order.", "prompt": "Что вы услышали?", "options": ["I'm afraid there's a problem with my order.", "I'm afraid of a problem with my order.", "I'm frayed, there's a problem with my order."], "answer": "I'm afraid there's a problem with my order." },
+        { "id": "p5", "type": "choice", "prompt": "Какая фраза самая вежливая?", "options": ["I wonder if you could help me.", "Help me.", "You need to help me."], "answer": "I wonder if you could help me." },
+        { "id": "p6", "type": "choice", "prompt": "Would you mind ___ the window?", "options": ["opening", "to open", "open"], "answer": "opening" }
+      ]
+    },
+    {
+      "id": "b1-u08-spelling-silent-letters",
+      "level": "B1",
+      "unit": 8,
+      "section": "spelling",
+      "title": "Could, knee, wrong: silent letters",
+      "titleRu": "Немые буквы",
+      "situation": "Слова, в которых пишется больше, чем слышится",
+      "explanation": "Многие английские слова сохранили буквы, которые больше не произносятся. На слух их не угадать — только запомнить группами.\n\n- **l**: cou**l**d, shou**l**d, wou**l**d, ta**l**k, wa**l**k, ha**l**f, ca**l**m\n- **k** перед n: **k**now, **k**nee, **k**nife, **k**nock\n- **w** перед r: **w**rong, **w**rite, **w**rap; а также ans**w**er, **w**ho\n- **b** после m: clim**b**, com**b**, thum**b**; и dou**b**t, de**b**t\n- **g**: forei**g**n, desi**g**n, si**g**n\n- **h**: **h**our, **h**onest, w**h**at (в брит.), ex**h**austed\n- **t**: lis**t**en, cas**t**le, of**t**en (часто)\n- **gh**: dau**gh**ter, ni**gh**t, thou**gh**t, wei**gh**t",
+      "examples": [
+        "I knew something was wrong with the design.",
+        "You should listen to the answer.",
+        "I've been honest with you for half an hour."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно?", "options": ["wrong", "rong", "wrongh"], "answer": "wrong" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["foreign", "foreing", "foren"], "answer": "foreign" },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["listen", "lisen", "lissen"], "answer": "listen" },
+        { "id": "s4", "type": "choice", "prompt": "Какая буква немая в «doubt»?", "options": ["b", "d", "t"], "answer": "b" },
+        { "id": "s5", "type": "dictation", "text": "I knew the answer was wrong.", "hint": "Три слова с немыми буквами" },
+        { "id": "s6", "type": "dictation", "text": "You should be honest with them.", "hint": "Немые l и h" }
+      ]
+    },
+    {
+      "id": "b1-u08-reading-problem-solving",
+      "level": "B1",
+      "unit": 8,
+      "section": "reading",
+      "title": "Five whys: finding the real problem",
+      "titleRu": "Метод «пяти почему»",
+      "situation": "Статья о методе решения проблем, который используют в компаниях",
+      "explanation": "Текст объясняет метод на примере. Проследите цепочку «почему» и найдите, какой оказалась настоящая причина. Это то, что спрашивают на собеседованиях: «Расскажите, как вы решили проблему».",
+      "text": "When something goes wrong, most of us fix the first problem we see. The printer isn't working? Restart it. A customer is angry? Give them a discount. But very often, the same problem comes back a week later, because we haven't found its real cause.\n\nIn the 1930s, engineers at a Japanese car company came up with a simple technique to deal with this: ask «Why?» five times. Each answer becomes the starting point for the next question.\n\nHere's an example from a small online shop. Problem: customers have been complaining that their orders arrive late.\n\nWhy are orders late? Because they leave the warehouse a day later than planned.\nWhy do they leave late? Because packing takes too long.\nWhy does packing take so long? Because staff often can't find the right items.\nWhy can't they find them? Because the shelves aren't labelled correctly.\nWhy aren't they labelled? Because nobody is responsible for updating the labels when new products arrive.\n\nSo the real problem wasn't the delivery company, which the shop had wanted to change. It was a missing responsibility. The solution cost almost nothing: one employee now spends thirty minutes every Monday checking the labels. Since then, late orders have dropped by 80 per cent.\n\nThe method isn't perfect. Sometimes a problem has several causes, and five is not a magic number — you might need three questions or seven. But the main idea is useful everywhere: don't stop at the first answer. The first answer is usually a symptom, not a cause.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Why do problems often come back?", "options": ["We don't find the real cause.", "We fix them too slowly.", "We ask too many questions."], "answer": "We don't find the real cause." },
+        { "id": "r2", "type": "choice", "prompt": "Who invented the technique?", "options": ["Engineers at a car company", "A delivery company", "An online shop"], "answer": "Engineers at a car company" },
+        { "id": "r3", "type": "choice", "prompt": "What did the shop want to do before using the method?", "options": ["Change the delivery company", "Hire more staff", "Close the warehouse"], "answer": "Change the delivery company" },
+        { "id": "r4", "type": "choice", "prompt": "What was the real cause?", "options": ["Nobody was responsible for updating labels.", "The delivery company was slow.", "Staff were lazy."], "answer": "Nobody was responsible for updating labels." },
+        { "id": "r5", "type": "gap", "prompt": "Late orders have dropped by ___ per cent.", "answer": ["80", "eighty"] },
+        { "id": "r6", "type": "choice", "prompt": "You must always ask exactly five questions. True or false?", "options": ["True", "False"], "answer": "False" }
+      ]
+    },
+    {
+      "id": "b1-u08-listening-support",
+      "level": "B1",
+      "unit": 8,
+      "section": "listening",
+      "title": "Calling customer support",
+      "titleRu": "Звонок в службу поддержки",
+      "situation": "Клиент звонит интернет-провайдеру",
+      "explanation": "Слушайте, как оператор выясняет причину (must / might / can't), какие решения предлагает и о чём договорились. Обратите внимание на вежливые формулы с обеих сторон.",
+      "dialogue": [
+        { "speaker": "Agent", "text": "Good morning, you're through to customer support. How can I help?" },
+        { "speaker": "Customer", "text": "Hi. I'm afraid my internet hasn't worked properly for three days. It keeps disconnecting every few minutes, and I work from home, so it's a real problem." },
+        { "speaker": "Agent", "text": "I'm sorry to hear that. Have you tried restarting the router?" },
+        { "speaker": "Customer", "text": "Yes, several times. And it can't be my laptop, because my phone has the same problem." },
+        { "speaker": "Agent", "text": "OK, let me check… I can see a lot of errors on your line. It might be the cable outside your building, or it could be the router itself. It's quite old — it must be about six years old." },
+        { "speaker": "Customer", "text": "Can you sort it out today? I've got an important video call tomorrow." },
+        { "speaker": "Agent", "text": "I'll send you a new router by courier today, free of charge. If that doesn't fix it, an engineer will come on Thursday to look into the cable." },
+        { "speaker": "Customer", "text": "Thanks. And will I get any compensation for the three days?" },
+        { "speaker": "Agent", "text": "Yes, I've added a discount of ten per cent to your next bill. Again, we apologise for the inconvenience." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What is the problem?", "options": ["The internet keeps disconnecting.", "The internet is too expensive.", "The router is missing."], "answer": "The internet keeps disconnecting." },
+        { "id": "l2", "type": "choice", "prompt": "Why can't it be the laptop?", "options": ["The phone has the same problem.", "The laptop is new.", "The laptop was checked by an engineer."], "answer": "The phone has the same problem." },
+        { "id": "l3", "type": "choice", "prompt": "How old is the router, according to the agent?", "options": ["About six years", "About two years", "Brand new"], "answer": "About six years" },
+        { "id": "l4", "type": "choice", "prompt": "What will happen today?", "options": ["A new router will be sent.", "An engineer will come.", "The cable will be replaced."], "answer": "A new router will be sent." },
+        { "id": "l5", "type": "gap", "prompt": "The customer will get a ___ per cent discount.", "answer": ["ten", "10"] }
+      ]
+    },
+    {
+      "id": "b1-u08-writing-complaint",
+      "level": "B1",
+      "unit": 8,
+      "section": "writing",
+      "title": "A formal complaint email",
+      "titleRu": "Официальная жалоба",
+      "situation": "Компания не решила вашу проблему, и вы пишете официальную жалобу",
+      "explanation": "Хорошая жалоба — **спокойная, конкретная и с понятным требованием**. Эмоции и капслок снижают шансы на результат.\n\n### Структура (150–180 слов)\n1. **Subject**: *Complaint — order #48213, damaged laptop*\n2. **Dear Sir or Madam,** (если имя неизвестно)\n3. **Цель**: *I am writing to complain about…*\n4. **Факты по порядку**, с датами (Past Simple, Past Perfect): *On 3 May I ordered… When it arrived, I noticed that…*\n5. **Что уже сделали**: *I have already contacted your support team twice, but…*\n6. **Чего хотите**: *I would like a full refund / a replacement.*\n7. **Срок**: *I would be grateful if you could deal with this within seven days.*\n8. **Yours faithfully** (если начали с Sir or Madam) / **Yours sincerely** (если по имени)\n\n### Формальный стиль\nБез сокращений; **however, unfortunately, as a result**; вежливые конструкции **I would appreciate it if…**",
+      "examples": [
+        "I am writing to complain about the service I received at your Moscow office.",
+        "Unfortunately, the problem has not been solved.",
+        "I would be grateful if you could replace the item as soon as possible."
+      ],
+      "task": {
+        "prompt": "Напишите официальную жалобу (150–180 слов) в компанию: товар пришёл повреждённым, служба поддержки дважды обещала перезвонить и не перезвонила. Укажите факты, что уже сделали, чего хотите и в какой срок.",
+        "checklist": [
+          "Тема письма и цель в первом предложении",
+          "Факты по порядку с датами; хотя бы один Past Perfect",
+          "Конкретное требование и срок",
+          "Формальный стиль: без сокращений, Yours faithfully / sincerely",
+          "Немые буквы без ошибок: could, should, wrong"
+        ],
+        "model": "Subject: Complaint — order #48213, damaged laptop\n\nDear Sir or Madam,\n\nI am writing to complain about a laptop which I ordered from your website on 3 May (order number 48213).\n\nWhen the parcel arrived on 6 May, I noticed that the box had been badly damaged. When I opened it, I found that the screen was cracked and the laptop would not turn on.\n\nI contacted your customer support team on the same day. The agent apologised and promised that somebody would call me within 24 hours. Unfortunately, nobody called. I contacted the team again on 9 May and was given the same promise, but I have still not received any reply.\n\nAs a result, I have been without a working computer for over a week, which has caused serious problems with my work.\n\nI would like a full refund or a replacement laptop. I would be grateful if you could deal with this matter within seven days.\n\nI look forward to hearing from you.\n\nYours faithfully,\nTimur Karimov"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как закончить письмо, начатое «Dear Sir or Madam»?", "options": ["Yours faithfully,", "Yours sincerely,", "Love,"], "answer": "Yours faithfully," },
+        { "id": "w2", "type": "choice", "prompt": "Лучшее первое предложение жалобы:", "options": ["I am writing to complain about…", "I am VERY ANGRY!!!", "Hi guys, so…"], "answer": "I am writing to complain about…" },
+        { "id": "w3", "type": "order", "words": ["be", "I would", "grateful", "if you could", "reply", "soon"], "answer": "I would be grateful if you could reply soon", "ru": "Буду признателен за скорый ответ" },
+        { "id": "w4", "type": "gap", "prompt": "I look forward to ___ from you. (hear)", "answer": "hearing" }
+      ]
+    },
+    {
+      "id": "b1-u08-speaking-final",
+      "level": "B1",
+      "unit": 8,
+      "section": "speaking",
+      "title": "A problem I solved: the B1 final talk",
+      "titleRu": "Проблема, которую я решил — итог B1",
+      "situation": "Классический вопрос собеседования: «Tell me about a problem you solved»",
+      "explanation": "Итог уровня B1 — **три минуты связного рассказа** и ответы на уточняющие вопросы. Используйте схему **STAR**, которую ждут на собеседованиях:\n\n- **S — Situation**: где и когда (Past Simple, Past Continuous): *Last year I was working on…*\n- **T — Task**: какая была проблема и ваша роль: *The problem was that… My job was to…*\n- **A — Action**: что вы сделали шаг за шагом: *First, I… Then I realised that… so I…*\n- **R — Result**: результат с цифрой и вывод: *As a result, … Since then, I've always…*\n\n### Соберите всё из B1\n- Past Perfect: *I found out that someone had changed…*\n- Предположения: *At first I thought it might be…, but it couldn't be…*\n- Косвенная речь: *My manager said that…*\n- Second conditional в выводе: *If I hadn't…* (B2) — или проще: *If it happened again, I'd…*",
+      "examples": [
+        "Last spring I was working as a coordinator at a delivery company.",
+        "At first I thought it might be the software, but it couldn't be — other teams used the same version.",
+        "As a result, complaints dropped by half."
+      ],
+      "task": {
+        "prompt": "Итоговая запись уровня B1 (около 3 минут): расскажите по схеме STAR о проблеме, которую вы решили на работе, в учёбе или в жизни. В конце ответьте на два вопроса: «What did you learn?» и «What would you do differently?».",
+        "checklist": [
+          "Все четыре части STAR",
+          "Предположения: might / must / can't",
+          "Past Perfect и косвенная речь",
+          "Хотя бы два фразовых глагола: sort out, figure out, come up with, look into",
+          "Вежливая, живая интонация, говорили около трёх минут"
+        ],
+        "seconds": 180,
+        "model": "I'd like to talk about a problem I solved last year. At the time, I was working as a frontend developer for an online shop. One Monday, our manager told us that sales had fallen by thirty per cent over the weekend, and nobody knew why.\n\nMy task was to find out whether the problem was on the website. At first we thought it might be the payment system, but it couldn't be — payments from the mobile app were working fine. So I started looking into the website more carefully. I tried to buy something on different browsers and phones, and I finally figured out what was wrong: on some older iPhones, the «Pay» button was hidden under a cookie banner. Somebody had changed the banner's design on Friday, and nobody had tested it on small screens.\n\nI fixed it in about twenty minutes, and then I came up with a simple checklist for testing every design change on five different devices. As a result, sales were back to normal by Tuesday, and we haven't had a similar problem since then.\n\nWhat did I learn? That the problem is often much smaller than it looks — you just have to look in the right place. What would I do differently? I'd ask the customer support team first. It turned out that two customers had complained about the button on Saturday, but nobody had passed the message on."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["out", "I", "finally", "figured", "what was wrong"], "answer": "I finally figured out what was wrong", "ru": "Я наконец понял, в чём дело" },
+        { "id": "sp2", "type": "choice", "prompt": "Что значит R в схеме STAR?", "options": ["Result", "Reason", "Repeat"], "answer": "Result" },
+        { "id": "sp3", "type": "choice", "prompt": "At first I thought it ___ the server, but it wasn't.", "options": ["might be", "must to be", "can be"], "answer": "might be" },
+        { "id": "sp4", "type": "order", "words": ["a result", "As", ",", "complaints", "dropped", "by half"], "answer": "As a result , complaints dropped by half", "ru": "В результате жалоб стало вдвое меньше" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "She's been running for an hour. She ___ tired.", "options": ["must be", "can't be", "mustn't be"], "answer": "must be" },
+    { "id": "t2", "type": "choice", "prompt": "It ___ be Tom at the door — he's on holiday.", "options": ["can't", "must", "might"], "answer": "can't" },
+    { "id": "t3", "type": "choice", "prompt": "I'm not sure. It ___ be the battery.", "options": ["might", "must", "can't"], "answer": "might" },
+    { "id": "t4", "type": "gap", "prompt": "We've run ___ of printer paper.", "answer": "out" },
+    { "id": "t5", "type": "choice", "prompt": "I can't put ___ with this noise any more.", "options": ["up", "out", "down"], "answer": "up" },
+    { "id": "t6", "type": "choice", "prompt": "The ticket machine is ___.", "options": ["out of order", "out of work", "not in order"], "answer": "out of order" },
+    { "id": "t7", "type": "gap", "prompt": "We apologise for the ___. (неудобство)", "answer": "inconvenience" },
+    { "id": "t8", "type": "choice", "prompt": "Would you mind ___ again?", "options": ["checking", "to check", "check"], "answer": "checking" },
+    { "id": "t9", "type": "choice", "prompt": "Как правильно?", "options": ["foreign", "foreing", "forein"], "answer": "foreign" },
+    { "id": "t10", "type": "dictation", "text": "I'm afraid there's a problem with my order." },
+    { "id": "t11", "type": "order", "words": ["to", "I am writing", "complain about", "the delay"], "answer": "I am writing to complain about the delay" },
+    { "id": "t12", "type": "choice", "prompt": "Начали письмо «Dear Sir or Madam». Чем закончить?", "options": ["Yours faithfully", "Yours sincerely", "Cheers"], "answer": "Yours faithfully" }
+  ]
+}

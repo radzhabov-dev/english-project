@@ -1,0 +1,252 @@
+{
+  "level": "B2",
+  "unit": 8,
+  "title": "Debates and persuasion",
+  "titleRu": "Дебаты и убеждение",
+  "goal": "Вести аргументированную дискуссию: структурировать позицию, возражать вежливо и уверенно, писать убедительное эссе; итоговое выступление уровня B2.",
+  "lessons": [
+    {
+      "id": "b2-u08-grammar-inversion",
+      "level": "B2",
+      "unit": 8,
+      "section": "grammar",
+      "title": "Not only… but also. Never have I… Rarely does…",
+      "titleRu": "Инверсия для акцента и связки дискурса",
+      "situation": "Вы хотите звучать убедительно и весомо в выступлении или эссе",
+      "explanation": "### Инверсия после отрицательных и ограничительных слов\nКогда предложение начинается с такого слова, порядок меняется **как в вопросе**: вспомогательный глагол + подлежащее. Это звучит формально и выразительно.\n- **Never have I** seen such a convincing argument. = I have never seen…\n- **Rarely do** politicians admit their mistakes.\n- **Not only does** remote work save time, **but** it **also** reduces emissions.\n- **Only then did** we realise the scale of the problem.\n- **Under no circumstances should** you share your password.\n- **No sooner had** the meeting started **than** the power went off.\n- **Little did** they know… — Они и не подозревали…\n\nЕсли вспомогательного нет — добавляем **do / does / did**, как в вопросе.\n\n### Discourse markers — сигналы структуры\n- Добавить: **moreover, furthermore, what is more, on top of that**\n- Противопоставить: **however, nevertheless, on the contrary, whereas, even so**\n- Уступить: **admittedly, granted, while it is true that…**\n- Следствие: **consequently, as a result, hence, thus**\n- Подчеркнуть: **indeed, in fact, above all, crucially**\n- Подытожить: **all in all, in conclusion, to sum up, ultimately**",
+      "examples": [
+        "Not only is the four-day week popular, but it also increases productivity.",
+        "Rarely has a technology changed our lives so quickly.",
+        "Only by working together can we solve this problem.",
+        "Granted, the plan is expensive. Even so, the long-term benefits are enormous."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "Never ___ such a brilliant speech.", "options": ["have I heard", "I have heard", "I heard"], "answer": "have I heard" },
+        { "id": "g2", "type": "choice", "prompt": "Rarely ___ admit they are wrong.", "options": ["do people", "people do", "people"], "answer": "do people" },
+        { "id": "g3", "type": "choice", "prompt": "Not only ___ cheaper, but it is also faster.", "options": ["is it", "it is", "does it"], "answer": "is it" },
+        { "id": "g4", "type": "choice", "prompt": "Only then ___ the truth.", "options": ["did we understand", "we understood", "we did understand"], "answer": "did we understand" },
+        { "id": "g5", "type": "gap", "prompt": "No sooner had I sat down ___ the phone rang.", "answer": "than" },
+        { "id": "g6", "type": "choice", "prompt": "Какая связка вводит уступку?", "options": ["Granted,", "Consequently,", "Moreover,"], "answer": "Granted," },
+        { "id": "g7", "type": "order", "words": ["did", "Little", "they", "know", "what would happen"], "answer": "Little did they know what would happen", "ru": "Они и не подозревали, что произойдёт" },
+        { "id": "g8", "type": "choice", "prompt": "Где ошибка?", "options": ["Never I have seen this before.", "Never have I seen this before.", "I have never seen this before."], "answer": "Never I have seen this before." }
+      ]
+    },
+    {
+      "id": "b2-u08-vocabulary-debate",
+      "level": "B2",
+      "unit": 8,
+      "section": "vocabulary",
+      "title": "Counter-argument, valid point and a slippery slope",
+      "titleRu": "Язык дискуссии и аргументации",
+      "situation": "Вы участвуете в дебатах, совещании или обсуждении решения",
+      "explanation": "### Аргументы\n- **argument for / against**, **counter-argument** — контраргумент\n- **evidence** — доказательства (неисчисл.)\n- **a valid point** — справедливое замечание\n- **a convincing / weak argument**\n- **back up** (a claim) — подкрепить\n- **outweigh** — перевешивать\n- **pros and cons** — за и против\n\n### Ошибки в рассуждении\n- **oversimplify** — чрезмерно упрощать\n- **a sweeping generalisation** — огульное обобщение\n- **a slippery slope** — «скользкая дорожка»\n- **miss the point** — не понять сути\n- **beside the point** — к делу не относится\n- **jump to conclusions** — делать поспешные выводы\n\n### Действия в споре\n- **make a case for** — обосновать\n- **concede** — уступить, признать\n- **challenge** (an idea) — оспорить\n- **reach a consensus / compromise**\n- **play devil's advocate** — играть роль адвоката дьявола\n- **sit on the fence** — занимать нейтральную позицию, уклоняться",
+      "examples": [
+        "That's a valid point, but there's no evidence to back it up.",
+        "I'll play devil's advocate for a moment: what if the costs outweigh the benefits?",
+        "Saying that all social media is harmful is a sweeping generalisation.",
+        "I concede that the plan is risky, but doing nothing is riskier."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Справедливое замечание —…", "options": ["a valid point", "a valuable point", "a validity"], "answer": "a valid point" },
+        { "id": "v2", "type": "gap", "prompt": "Can you back ___ that claim with evidence?", "answer": "up" },
+        { "id": "v3", "type": "choice", "prompt": "The benefits ___ the risks.", "options": ["outweigh", "overweigh", "outcome"], "answer": "outweigh" },
+        { "id": "v4", "type": "choice", "prompt": "Уклоняться от выбора стороны —…", "options": ["sit on the fence", "sit on the wall", "stand on the fence"], "answer": "sit on the fence" },
+        { "id": "v5", "type": "choice", "prompt": "I'll play devil's ___ — what if we're wrong?", "options": ["advocate", "lawyer", "partner"], "answer": "advocate" },
+        { "id": "v6", "type": "choice", "prompt": "There ___ no evidence for that.", "options": ["is", "are"], "answer": "is", "explain": "evidence — неисчисляемое." }
+      ],
+      "vocab": [
+        { "word": "counter-argument", "ipa": "/ˈkaʊntər ˌɑːɡjumənt/", "ru": "контраргумент", "level": "B2", "tags": ["debate"], "example": "Consider the counter-arguments too." },
+        { "word": "evidence", "ipa": "/ˈevɪdəns/", "ru": "доказательства", "level": "B2", "tags": ["debate"], "example": "There's strong evidence for it." },
+        { "word": "valid point", "ipa": "/ˌvælɪd ˈpɔɪnt/", "ru": "справедливое замечание", "level": "B2", "tags": ["debate"], "example": "That's a valid point." },
+        { "word": "convincing", "ipa": "/kənˈvɪnsɪŋ/", "ru": "убедительный", "level": "B2", "tags": ["debate"], "example": "a convincing argument" },
+        { "word": "back up a claim", "ipa": "/ˌbæk ʌp ə ˈkleɪm/", "ru": "подкрепить (довод)", "level": "B2", "tags": ["debate"], "example": "Back up your claims with data." },
+        { "word": "outweigh", "ipa": "/ˌaʊtˈweɪ/", "ru": "перевешивать", "level": "B2", "tags": ["debate"], "example": "The pros outweigh the cons." },
+        { "word": "oversimplify", "ipa": "/ˌəʊvəˈsɪmplɪfaɪ/", "ru": "чрезмерно упрощать", "level": "B2", "tags": ["debate"], "example": "You're oversimplifying the problem." },
+        { "word": "sweeping generalisation", "ipa": "/ˌswiːpɪŋ ˌdʒenərəlaɪˈzeɪʃən/", "ru": "огульное обобщение", "level": "B2", "tags": ["debate"], "example": "That's a sweeping generalisation." },
+        { "word": "slippery slope", "ipa": "/ˌslɪpəri ˈsləʊp/", "ru": "скользкая дорожка", "level": "B2", "tags": ["debate"], "example": "It's a slippery slope towards censorship." },
+        { "word": "miss the point", "ipa": "/ˌmɪs ðə ˈpɔɪnt/", "ru": "не понять сути", "level": "B2", "tags": ["debate"], "example": "I think you've missed the point." },
+        { "word": "jump to conclusions", "ipa": "/ˌdʒʌmp tə kənˈkluːʒənz/", "ru": "делать поспешные выводы", "level": "B2", "tags": ["debate"], "example": "Let's not jump to conclusions." },
+        { "word": "concede", "ipa": "/kənˈsiːd/", "ru": "признать, уступить", "level": "B2", "tags": ["debate"], "example": "I concede that you're partly right." },
+        { "word": "consensus", "ipa": "/kənˈsensəs/", "ru": "консенсус", "level": "B2", "tags": ["debate"], "example": "We finally reached a consensus." },
+        { "word": "devil's advocate", "ipa": "/ˌdevəlz ˈædvəkət/", "ru": "адвокат дьявола", "level": "B2", "tags": ["idioms"], "example": "Let me play devil's advocate." },
+        { "word": "sit on the fence", "ipa": "/ˌsɪt ɒn ðə ˈfens/", "ru": "уклоняться от выбора стороны", "level": "B2", "tags": ["idioms"], "example": "Stop sitting on the fence!" },
+        { "word": "nevertheless", "ipa": "/ˌnevəðəˈles/", "ru": "тем не менее", "level": "B2", "tags": ["discourse"], "example": "It was risky. Nevertheless, we did it." }
+      ]
+    },
+    {
+      "id": "b2-u08-phonetics-fall-rise",
+      "level": "B2",
+      "unit": 8,
+      "section": "phonetics",
+      "title": "Well ↘↗… that's true ↘↗, but…: the fall-rise",
+      "titleRu": "Нисходяще-восходящий тон: «да, но…»",
+      "situation": "Вы соглашаетесь частично, вежливо возражаете или намекаете",
+      "explanation": "**Fall-rise** (↘↗) — тон опускается и снова поднимается **на одном слове или слоге**. Это один из самых «английских» звуков, и его почти нет в русском.\n\n### Что он значит\nСказанное — **не вся правда**, есть «но», оговорка или скрытый смысл.\n- That's **TRUE** ↘↗… (but…) — частичное согласие\n- The food was **GOOD** ↘↗. — но что-то другое не очень (обслуживание?)\n- **I** ↘↗ liked it. — мне понравилось (а другим, видимо, нет)\n- **Some**times ↘↗. — иногда (но не всегда)\n\n### Вежливое несогласие\n- **Well** ↘↗… I'm not **SURE** ↘↗ about that.\n- In **PRIN**ciple ↘↗, yes…\n\n### Сравните\n- It's **GOOD** ↘. — Хорошо. (точка)\n- It's **GOOD** ↘↗… — Хорошо, но… (ждите возражения)\n\nВ дебатах fall-rise помогает **смягчить** несогласие без лишних слов.",
+      "examples": [
+        "That's true ↘↗, but it ignores the cost.",
+        "In theory ↘↗, it's a great idea.",
+        "The salary is good ↘↗… (but the hours are terrible)."
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Что выражает fall-rise в «That's true ↘↗…»?", "options": ["Частичное согласие, будет «но»", "Полное согласие", "Вопрос"], "answer": "Частичное согласие, будет «но»" },
+        { "id": "p2", "type": "choice", "prompt": "«The food was GOOD ↘↗.» Что подразумевается?", "options": ["Что-то другое было не так.", "Всё было идеально.", "Еда была плохой."], "answer": "Что-то другое было не так." },
+        { "id": "p3", "type": "choice", "prompt": "«I ↘↗ liked it.» Что подразумевается?", "options": ["Другим, возможно, не понравилось.", "Мне очень понравилось.", "Я не уверен."], "answer": "Другим, возможно, не понравилось." },
+        { "id": "p4", "type": "listen", "audio": "In theory, it's a great idea.", "prompt": "Что вы услышали?", "options": ["In theory, it's a great idea.", "In three, it's a great idea.", "In theory it's agreed."], "answer": "In theory, it's a great idea." },
+        { "id": "p5", "type": "listen", "audio": "Well, I'm not sure about that.", "prompt": "Что выражает говорящий?", "options": ["Вежливое несогласие", "Полное согласие", "Злость"], "answer": "Вежливое несогласие" },
+        { "id": "p6", "type": "choice", "prompt": "Как звучит законченное утверждение без оговорок?", "options": ["Падение ↘", "Fall-rise ↘↗"], "answer": "Падение ↘" }
+      ]
+    },
+    {
+      "id": "b2-u08-spelling-essay-punctuation",
+      "level": "B2",
+      "unit": 8,
+      "section": "spelling",
+      "title": "Essay punctuation: the checklist",
+      "titleRu": "Пунктуация в эссе: финальный чек-лист",
+      "situation": "Вы проверяете эссе перед сдачей экзамена",
+      "explanation": "Сводка правил, которые чаще всего снижают оценку за письмо на B2.\n\n### 1. Comma splice — главная ошибка\nДва полных предложения **нельзя** соединять только запятой.\n- ✗ Remote work is popular, many companies offer it.\n- ✓ Remote work is popular**;** many companies offer it.\n- ✓ Remote work is popular**, so** many companies offer it.\n- ✓ Remote work is popular**.** Many companies offer it.\n\n### 2. However — не союз\n- ✗ It is cheap, however it is slow.\n- ✓ It is cheap. **However,** it is slow. / It is cheap**; however,** it is slow.\n\n### 3. Запятые после вводных частей\n**In my opinion,** / **On the other hand,** / **If we act now,**\n\n### 4. Нет запятой перед that\n✗ It is clear, that… → ✓ It is clear that…\n\n### 5. Без сокращений и без «etc.» в конце списков\n✗ don't, it's → ✓ do not, it is. Вместо etc. — **such as** + примеры.\n\n### 6. Без восклицательных знаков и риторических «!!!»",
+      "examples": [
+        "The policy is popular. However, it is expensive.",
+        "The policy is popular; however, it is expensive.",
+        "Some cities, such as Paris and Oslo, have already banned diesel cars."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Какое предложение без comma splice?", "options": ["Prices rose; people bought less.", "Prices rose, people bought less.", "Prices rose people bought less."], "answer": "Prices rose; people bought less." },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["It is fast. However, it is expensive.", "It is fast, however it is expensive.", "It is fast however, it is expensive."], "answer": "It is fast. However, it is expensive." },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно в эссе?", "options": ["It is clear that the plan works.", "It's clear, that the plan works.", "It is clear, that the plan works."], "answer": "It is clear that the plan works." },
+        { "id": "s4", "type": "choice", "prompt": "Что лучше в формальном эссе?", "options": ["countries such as Norway and Chile", "Norway, Chile etc.", "Norway, Chile and so on!!"], "answer": "countries such as Norway and Chile" },
+        { "id": "s5", "type": "dictation", "text": "The idea is popular; however, it is expensive.", "hint": "Точка с запятой перед however, запятая после" },
+        { "id": "s6", "type": "dictation", "text": "In my opinion, the benefits outweigh the costs.", "hint": "Запятая после вводной фразы" }
+      ]
+    },
+    {
+      "id": "b2-u08-reading-persuasion",
+      "level": "B2",
+      "unit": 8,
+      "section": "reading",
+      "title": "Why facts don't change our minds — and what does",
+      "titleRu": "Почему факты не меняют мнений — а что меняет",
+      "situation": "Научно-популярная статья о психологии убеждения",
+      "explanation": "Это итоговый текст уровня B2: длинный, с аргументацией и ссылками на исследования. Читайте в два прохода: сначала структура (проблема → причины → решения), потом детали. Обратите внимание на инверсию и связки.",
+      "text": "Most of us believe that if we simply present the facts clearly enough, reasonable people will agree with us. Experience suggests otherwise. Rarely does a heated online argument end with someone writing, «You're right, I've changed my mind.» Why are facts so surprisingly weak?\n\nPart of the answer lies in what psychologists call motivated reasoning. We don't evaluate information like neutral judges; we evaluate it like lawyers defending a client we've already chosen. Evidence that supports our view is accepted quickly, whereas evidence against it is examined for every possible flaw. Not only do we resist inconvenient facts, but in some studies, being confronted with them actually made people hold their original beliefs more firmly.\n\nIdentity plays a crucial role as well. Many of our opinions — on diet, politics, even programming languages — are not isolated beliefs but part of who we are and which group we belong to. Consequently, an attack on the opinion feels like an attack on the person. Under such circumstances, admitting you were wrong carries a social cost that a single statistic cannot outweigh.\n\nSo is persuasion hopeless? Not at all. Research points to several strategies that work considerably better than a barrage of facts. First, listen before you argue: people who feel genuinely heard become noticeably less defensive. Second, ask questions instead of making statements. Asking someone to explain in detail how a policy would work often reveals gaps in their understanding that no counter-argument could have exposed. Third, find common ground. Only when people sense that you share some of their values are they willing to consider your conclusions. Finally, tell a story. A single well-chosen example tends to stay in the memory far longer than a chart.\n\nNone of this means that facts are unimportant. On the contrary, a persuasive case without evidence is manipulation. The point is that facts need a path into the mind, and that path is built from respect, curiosity and patience. Ultimately, the goal of a good debate is not to win but to move — even slightly — closer to the truth. Seldom do we get there alone.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "What is «motivated reasoning»?", "options": ["Judging evidence to defend a view we already hold", "Being motivated by money", "Changing your mind easily"], "answer": "Judging evidence to defend a view we already hold" },
+        { "id": "r2", "type": "choice", "prompt": "What happened to some people confronted with inconvenient facts?", "options": ["They held their beliefs more firmly.", "They changed their minds.", "They became neutral."], "answer": "They held their beliefs more firmly." },
+        { "id": "r3", "type": "choice", "prompt": "Why does an attack on an opinion feel personal?", "options": ["Opinions are part of our identity.", "People are too sensitive.", "Facts are usually wrong."], "answer": "Opinions are part of our identity." },
+        { "id": "r4", "type": "choice", "prompt": "Why is asking questions effective?", "options": ["It reveals gaps in the other person's understanding.", "It makes you look smart.", "It ends the conversation quickly."], "answer": "It reveals gaps in the other person's understanding." },
+        { "id": "r5", "type": "choice", "prompt": "When are people willing to consider your conclusions?", "options": ["When they sense you share some of their values", "When you show many charts", "When you speak loudly"], "answer": "When they sense you share some of their values" },
+        { "id": "r6", "type": "choice", "prompt": "What is the author's view of facts?", "options": ["They matter but need respect and patience to be heard.", "They are useless in debates.", "They are the only thing that matters."], "answer": "They matter but need respect and patience to be heard." },
+        { "id": "r7", "type": "choice", "prompt": "According to the author, the goal of a good debate is to…", "options": ["move closer to the truth", "win the argument", "avoid conflict"], "answer": "move closer to the truth" }
+      ]
+    },
+    {
+      "id": "b2-u08-listening-team-debate",
+      "level": "B2",
+      "unit": 8,
+      "section": "listening",
+      "title": "Rewrite it or fix it? A team decision",
+      "titleRu": "Переписать или чинить? Решение команды",
+      "situation": "Совещание разработчиков: переписать старую систему с нуля или улучшать постепенно",
+      "explanation": "Это реальный тип спора в IT-командах. Слушайте позиции, аргументы, уступки и как команда приходит к решению. Обратите внимание на fall-rise в частичном согласии.",
+      "dialogue": [
+        { "speaker": "Lead", "text": "OK, the question on the table: do we rewrite the payment service from scratch, or keep improving the old one? Mark, you first." },
+        { "speaker": "Mark", "text": "Rewrite. The code is eight years old, nobody understands it, and every small change breaks something. Not only are we slow, but we're also losing good developers who don't want to work on it." },
+        { "speaker": "Sofia", "text": "That's true… but rewrites almost always take twice as long as planned. And while we're rewriting, the old system still has to run. We'd be maintaining two systems for a year." },
+        { "speaker": "Mark", "text": "Granted. But if we keep patching, we'll be having this same conversation in two years, only it'll be worse." },
+        { "speaker": "Sofia", "text": "Let me play devil's advocate. Do we actually know which parts are causing the problems? I'd bet eighty per cent of the bugs come from two or three modules." },
+        { "speaker": "Lead", "text": "That's a valid point. Do we have data on that?" },
+        { "speaker": "Mark", "text": "Not exactly, no. I'm going on gut feeling." },
+        { "speaker": "Lead", "text": "Then here's a proposal. We spend two weeks measuring where the bugs and the delays come from. If the problems are concentrated, we replace those modules one by one. If they're everywhere, we plan a full rewrite. Can we agree on that?" },
+        { "speaker": "Sofia", "text": "Works for me." },
+        { "speaker": "Mark", "text": "Fine. I still think we'll end up rewriting it, but I'd rather decide based on evidence." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What is Mark's position?", "options": ["Rewrite the service from scratch", "Keep improving the old service", "Buy a new system"], "answer": "Rewrite the service from scratch" },
+        { "id": "l2", "type": "choice", "prompt": "What is Sofia's main concern about rewriting?", "options": ["It usually takes much longer, and two systems must run.", "The new code will be worse.", "Developers will quit."], "answer": "It usually takes much longer, and two systems must run." },
+        { "id": "l3", "type": "choice", "prompt": "What does Sofia suspect?", "options": ["Most bugs come from a few modules.", "The bugs are everywhere.", "There are no real bugs."], "answer": "Most bugs come from a few modules." },
+        { "id": "l4", "type": "choice", "prompt": "What is Mark's argument based on?", "options": ["Gut feeling", "Detailed data", "A client survey"], "answer": "Gut feeling" },
+        { "id": "l5", "type": "choice", "prompt": "What do they decide?", "options": ["Measure for two weeks, then decide based on evidence", "Start the rewrite immediately", "Do nothing"], "answer": "Measure for two weeks, then decide based on evidence" }
+      ]
+    },
+    {
+      "id": "b2-u08-writing-argumentative",
+      "level": "B2",
+      "unit": 8,
+      "section": "writing",
+      "title": "An argumentative essay: take a side",
+      "titleRu": "Аргументативное эссе: займите позицию",
+      "situation": "Итоговое эссе уровня B2",
+      "explanation": "В отличие от эссе «за и против», здесь вы **с первого абзаца** занимаете позицию и последовательно её защищаете, но **честно разбираете** главный контраргумент.\n\n### Структура (260–300 слов)\n1. **Введение**: контекст + **тезис** — чёткая позиция в одном предложении.\n2. **Аргумент 1** — самый сильный: утверждение → объяснение → пример / данные.\n3. **Аргумент 2**.\n4. **Контраргумент и опровержение**: *Opponents argue that… Admittedly, … However, …*\n5. **Вывод**: тезис другими словами + более широкий смысл.\n\n### Что даёт высокий балл\n- Минимум одна **инверсия**: *Not only…, but also… / Rarely…*\n- Разнообразные **связки**, а не только «Firstly… Secondly…»\n- **Hedging** там, где нужно, и уверенность там, где есть доказательства\n- Без comma splice, без сокращений, без восклицаний",
+      "examples": [
+        "This essay will argue that a four-day working week would benefit both employees and companies.",
+        "Not only would it improve well-being, but it would also reduce costs.",
+        "Opponents argue that productivity would fall. Admittedly, not every industry could adapt easily. However, …",
+        "Ultimately, the question is not whether we can afford this change, but whether we can afford to ignore it."
+      ],
+      "task": {
+        "prompt": "Напишите аргументативное эссе (260–300 слов) на одну из тем: 1) «Companies should allow employees to work fully remotely.» 2) «Artificial intelligence will create more jobs than it destroys.» 3) «University education should be free for everyone.» Займите чёткую позицию.",
+        "checklist": [
+          "Чёткий тезис в первом абзаце",
+          "Два аргумента с примерами или данными",
+          "Контраргумент с уступкой и опровержением",
+          "Минимум одна инверсия и шесть разных связок",
+          "Нет comma splice, сокращений и восклицаний"
+        ],
+        "model": "Since 2020, millions of office workers have discovered that they can do their jobs from home. Many companies, however, are now insisting on a return to the office. This essay will argue that, for most knowledge workers, companies should allow fully remote work.\n\nThe strongest argument concerns productivity. Contrary to managers' fears, several large studies have found that remote employees work as much as, or more than, their office-based colleagues. Not only do they avoid long commutes, but they also face fewer interruptions. For tasks that require deep concentration, such as writing code or analysing data, this is a decisive advantage.\n\nFurthermore, remote work allows companies to hire the best people regardless of where they live. A firm in Moscow can employ a talented designer in Kazan or Tashkent without asking her to relocate. Consequently, both the company's talent pool and the employee's opportunities grow considerably.\n\nOpponents argue that remote work damages teamwork and makes it harder for junior staff to learn. Admittedly, this is a valid concern; spontaneous conversations in the corridor are difficult to replace online. However, the solution is not to force everyone back to their desks five days a week. Instead, companies can organise regular in-person meetings, invest in mentoring programmes and build a culture of written communication. Rarely is the problem the location itself; far more often, it is poor management.\n\nIn conclusion, fully remote work, when it is organised well, benefits both employers and employees. Ultimately, the question is not whether people can work from home, but whether companies are willing to manage them by results rather than by presence."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Какой тезис сильнее?", "options": ["This essay will argue that companies should allow remote work.", "Remote work has some good and some bad sides.", "Many people talk about remote work nowadays."], "answer": "This essay will argue that companies should allow remote work." },
+        { "id": "w2", "type": "choice", "prompt": "Как ввести контраргумент?", "options": ["Opponents argue that…", "Everybody knows that…", "It's obvious that…"], "answer": "Opponents argue that…" },
+        { "id": "w3", "type": "order", "words": ["is", "Rarely", "the problem", "the location itself"], "answer": "Rarely is the problem the location itself", "ru": "Проблема редко в самом месте" },
+        { "id": "w4", "type": "choice", "prompt": "Где нет ошибки?", "options": ["It is popular; however, it is risky.", "It is popular, however it is risky.", "It's popular, it's risky!"], "answer": "It is popular; however, it is risky." }
+      ]
+    },
+    {
+      "id": "b2-u08-speaking-final",
+      "level": "B2",
+      "unit": 8,
+      "section": "speaking",
+      "title": "Make your case: the B2 final talk",
+      "titleRu": "Обоснуйте позицию — итог уровня B2",
+      "situation": "Выступление на дебатах, защита решения на совещании или финальное собеседование",
+      "explanation": "Итог уровня B2 — **3–4 минуты убедительной речи** на спорную тему, с контраргументом и выводом. После него вы готовы к модулю «Собеседование».\n\n### Структура выступления\n1. **Открытие** — вопрос или факт, который цепляет: *Did you know that…? / Imagine…*\n2. **Позиция**: *I'm going to argue that…*\n3. **Два аргумента** с примерами: *My first point is… / What's more, …*\n4. **Контраргумент**: *Now, some of you might be thinking… And that's a fair point ↘↗. But…*\n5. **Вывод + призыв**: *So, what I'm asking is… / Ultimately, …*\n\n### Соберите всё из B2\n- Условные 3-го / смешанного типа: *If we hadn't…, we wouldn't be…*\n- Cleft: *What really matters is…*\n- Инверсия: *Not only…, but…*\n- Hedging: *tend to, it could be argued*\n- Fall-rise в уступке, паузы между смысловыми группами, контрастное ударение.",
+      "examples": [
+        "Imagine spending two hours every day in traffic — that's a month of your life every year.",
+        "Now, some of you might be thinking that this is too expensive. And that's a fair point.",
+        "Ultimately, what I'm asking is simple: judge people by their results, not by their presence."
+      ],
+      "task": {
+        "prompt": "Итоговая запись уровня B2 (3–4 минуты): выберите спорную тему из своей сферы или из эссе (удалёнка, ИИ, бесплатное образование, город или деревня) и выступите как на дебатах — открытие, позиция, два аргумента, контраргумент с опровержением, вывод с призывом.",
+        "checklist": [
+          "Цепляющее открытие и чёткая позиция",
+          "Два аргумента с примерами и один разобранный контраргумент",
+          "Минимум одна инверсия, один cleft и одно условное 3-го/смешанного типа",
+          "Fall-rise в уступке, паузы между смысловыми группами",
+          "Говорили 3–4 минуты, без чтения с листа"
+        ],
+        "seconds": 240,
+        "model": "Imagine spending two hours a day in traffic. That's ten hours a week — or roughly a month of your life every single year. Now imagine that this time could be spent with your family, on sport, or simply sleeping. That's why I'm going to argue that companies should let people work remotely by default.\n\nMy first point is productivity. Not only do remote workers avoid the commute, but they also have far fewer interruptions. I can say this from personal experience: when my company went remote, my team actually delivered more features, not fewer. If we had stayed in the office, I'm convinced we wouldn't have finished our biggest project on time.\n\nWhat's more, remote work opens up opportunities. A talented developer in a small town no longer has to move to the capital to get a good job. And for companies, it means hiring the best people, wherever they are.\n\nNow, some of you might be thinking: what about teamwork? What about junior developers who need to learn from more experienced colleagues? And that's a fair point. Remote work can be lonely, and it tends to be harder for people at the start of their careers. But what really matters here isn't the office — it's how we organise mentoring. Regular video pair programming, a team trip twice a year, and clear written documentation solve most of these problems. Rarely is the location the real issue; far more often, it's management.\n\nSo, ultimately, what I'm asking is simple. Let's judge people by what they achieve, not by where they sit. Give them the trust, and most of them will give you their best work in return. Thank you."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["to argue", "I'm", "going", "that", "remote work is better"], "answer": "I'm going to argue that remote work is better", "ru": "Я буду доказывать, что удалённая работа лучше" },
+        { "id": "sp2", "type": "choice", "prompt": "Как признать контраргумент перед возражением?", "options": ["And that's a fair point. But…", "No, you're wrong.", "That's stupid, because…"], "answer": "And that's a fair point. But…" },
+        { "id": "sp3", "type": "choice", "prompt": "Not only ___ time, but it also reduces stress.", "options": ["does it save", "it saves", "saves it"], "answer": "does it save" },
+        { "id": "sp4", "type": "choice", "prompt": "Как сильно закончить выступление?", "options": ["Ultimately, what I'm asking is simple: …", "So… yeah, that's all, I guess.", "OK, finish."], "answer": "Ultimately, what I'm asking is simple: …" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "Never ___ so many people at a conference.", "options": ["have I seen", "I have seen", "I saw"], "answer": "have I seen" },
+    { "id": "t2", "type": "choice", "prompt": "Not only ___ cheaper, but it's also greener.", "options": ["is it", "it is", "does it"], "answer": "is it" },
+    { "id": "t3", "type": "choice", "prompt": "Rarely ___ politicians admit mistakes.", "options": ["do", "are", "have"], "answer": "do" },
+    { "id": "t4", "type": "gap", "prompt": "No sooner had we started ___ it began to rain.", "answer": "than" },
+    { "id": "t5", "type": "choice", "prompt": "Справедливое замечание —…", "options": ["a valid point", "a valuable point", "a right point"], "answer": "a valid point" },
+    { "id": "t6", "type": "choice", "prompt": "The advantages ___ the disadvantages.", "options": ["outweigh", "overweigh", "outrun"], "answer": "outweigh" },
+    { "id": "t7", "type": "choice", "prompt": "There ___ strong evidence for this.", "options": ["is", "are"], "answer": "is" },
+    { "id": "t8", "type": "choice", "prompt": "«That's true ↘↗…» значит…", "options": ["частичное согласие с «но»", "полное согласие", "вопрос"], "answer": "частичное согласие с «но»" },
+    { "id": "t9", "type": "choice", "prompt": "Какое предложение без ошибок?", "options": ["It is fast. However, it is costly.", "It is fast, however it is costly.", "It's fast, it's costly!"], "answer": "It is fast. However, it is costly." },
+    { "id": "t10", "type": "dictation", "text": "Not only is it cheaper, but it is also faster." },
+    { "id": "t11", "type": "order", "words": ["devil's advocate", "Let me", "play"], "answer": "Let me play devil's advocate" },
+    { "id": "t12", "type": "choice", "prompt": "Какая связка вводит уступку?", "options": ["Admittedly,", "Consequently,", "Furthermore,"], "answer": "Admittedly," }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "level": "B1",
+  "unit": 2,
+  "title": "Work and study",
+  "titleRu": "Работа и учёба",
+  "goal": "Рассказать о своей работе и учёбе: чем занимаетесь, как долго, что нравится и что нет; написать вежливое рабочее письмо.",
+  "lessons": [
+    {
+      "id": "b1-u02-grammar-perfect-continuous",
+      "level": "B1",
+      "unit": 2,
+      "section": "grammar",
+      "title": "Present Perfect Continuous: I've been working here for two years",
+      "titleRu": "Present Perfect Continuous: как долго",
+      "situation": "Новый коллега расспрашивает о вашем опыте",
+      "explanation": "**Present Perfect Continuous** — действие началось в прошлом, **длится до сих пор** (или только что закончилось), и нам важен **процесс и длительность**.\n\n### Форма: have / has been + -ing\n- I**'ve been working** here **for** two years.\n- She**'s been learning** Spanish **since** January.\n- **How long have** you **been studying** English?\n\nВ русском это обычно настоящее время: «Я работаю здесь два года». В английском Present Simple здесь — ошибка: ✗ I work here for two years.\n\n### Только что закончилось, видны следы\n- You look tired. — I**'ve been running**.\n- Why are your hands dirty? — I**'ve been fixing** my bike.\n\n### Continuous или Simple?\n- **Сколько времени** → Continuous: I've been **writing** emails all morning.\n- **Сколько штук / результат** → Simple: I've **written** twenty emails.\n- Глаголы состояния — только Simple: I've **known** him for years. Не «I've been knowing».",
+      "examples": [
+        "I've been working as a developer for three years.",
+        "How long have you been living in Moscow?",
+        "She's been studying for her exams all week, so she's exhausted.",
+        "I've been reading this book for a month, but I've only read half of it."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "I ___ here since 2021.", "options": ["'ve been working", "work", "am working"], "answer": "'ve been working", "explain": "Началось в прошлом и длится — Perfect Continuous." },
+        { "id": "g2", "type": "choice", "prompt": "How long ___ learning English?", "options": ["have you been", "are you", "do you"], "answer": "have you been" },
+        { "id": "g3", "type": "choice", "prompt": "I've ___ three reports today.", "options": ["written", "been writing", "write"], "answer": "written", "explain": "Количество / результат — Present Perfect Simple." },
+        { "id": "g4", "type": "choice", "prompt": "I've ___ my manager for ten years.", "options": ["known", "been knowing", "know"], "answer": "known" },
+        { "id": "g5", "type": "gap", "prompt": "Your eyes are red. Have you been ___? (cry)", "answer": "crying" },
+        { "id": "g6", "type": "gap", "prompt": "She's been studying medicine ___ six years. (в течение)", "answer": "for" },
+        { "id": "g7", "type": "order", "words": ["been", "I've", "waiting", "for", "an hour"], "answer": "I've been waiting for an hour", "ru": "Я жду уже час" },
+        { "id": "g8", "type": "choice", "prompt": "Где ошибка?", "options": ["I work here for five years.", "I've worked here for five years.", "I've been working here for five years."], "answer": "I work here for five years." }
+      ]
+    },
+    {
+      "id": "b1-u02-vocabulary-work",
+      "level": "B1",
+      "unit": 2,
+      "section": "vocabulary",
+      "title": "Responsibilities, deadlines and workload",
+      "titleRu": "Обязанности, сроки и нагрузка",
+      "situation": "Вы рассказываете о своей работе или учёбе",
+      "explanation": "### Обязанности\n- **I'm responsible for…** — Я отвечаю за…\n- **I'm in charge of…** — Я руковожу…\n- **My job involves…ing** — Моя работа включает…\n- **I deal with…** — Я занимаюсь (клиентами, жалобами)\n\n### Условия\n- **full-time / part-time**, **work from home / remotely**\n- **salary** — оклад, **a pay rise** — повышение зарплаты\n- **workload** — нагрузка, **deadline** — срок\n- **colleague** — коллега, **manager**, **team lead**\n- **apply for a job** — подать заявку, **get a job / be hired** — устроиться\n- **quit / resign** — уволиться самому, **be fired** — быть уволенным\n\n### Учёба\n- **take / pass / fail an exam** — сдавать / сдать / провалить\n- **revise** (амер. review) — повторять к экзамену\n- **do a course** in…, **attend lectures**\n- **meet a deadline / miss a deadline** — успеть / не успеть к сроку",
+      "examples": [
+        "I'm responsible for the mobile version of our website.",
+        "My job involves a lot of meetings with clients.",
+        "I've got a heavy workload this month — three deadlines next week.",
+        "She failed her driving test twice, but passed the third time."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "gap", "prompt": "I'm ___ for training new employees. (отвечаю за)", "answer": "responsible" },
+        { "id": "v2", "type": "choice", "prompt": "My job involves ___ a lot.", "options": ["travelling", "to travel", "travel"], "answer": "travelling" },
+        { "id": "v3", "type": "choice", "prompt": "Сдать экзамен успешно — это…", "options": ["pass an exam", "take an exam", "make an exam"], "answer": "pass an exam" },
+        { "id": "v4", "type": "choice", "prompt": "We have to ___ the deadline. The client is waiting.", "options": ["meet", "make", "catch"], "answer": "meet" },
+        { "id": "v5", "type": "gap", "prompt": "I applied ___ a job at a big IT company.", "answer": "for" },
+        { "id": "v6", "type": "choice", "prompt": "Он ушёл сам, по собственному желанию. He…", "options": ["quit", "was fired", "retired"], "answer": "quit" }
+      ],
+      "vocab": [
+        { "word": "responsible for", "ipa": "/rɪˈspɒnsəbəl fɔː/", "ru": "ответственный за", "level": "B1", "tags": ["work"], "example": "I'm responsible for the design." },
+        { "word": "in charge of", "ipa": "/ɪn ˈtʃɑːdʒ əv/", "ru": "руководящий чем-то", "level": "B1", "tags": ["work"], "example": "Who's in charge of the project?" },
+        { "word": "involve", "ipa": "/ɪnˈvɒlv/", "ru": "включать в себя, подразумевать", "level": "B1", "tags": ["work"], "example": "The job involves a lot of travel." },
+        { "word": "deal with", "ipa": "/ˈdiːl wɪð/", "ru": "заниматься, иметь дело с", "level": "B1", "tags": ["work"], "example": "I deal with customer complaints." },
+        { "word": "salary", "ipa": "/ˈsæləri/", "ru": "оклад, зарплата", "level": "B1", "tags": ["work"], "example": "The salary is good." },
+        { "word": "pay rise", "ipa": "/ˈpeɪ raɪz/", "ru": "повышение зарплаты", "level": "B1", "tags": ["work"], "example": "I asked for a pay rise." },
+        { "word": "workload", "ipa": "/ˈwɜːkləʊd/", "ru": "рабочая нагрузка", "level": "B1", "tags": ["work"], "example": "My workload is heavy this week." },
+        { "word": "deadline", "ipa": "/ˈdedlaɪn/", "ru": "крайний срок", "level": "B1", "tags": ["work"], "example": "The deadline is on Friday." },
+        { "word": "colleague", "ipa": "/ˈkɒliːɡ/", "ru": "коллега", "level": "B1", "tags": ["work"], "example": "My colleagues are really friendly." },
+        { "word": "remotely", "ipa": "/rɪˈməʊtli/", "ru": "удалённо", "level": "B1", "tags": ["work"], "example": "I work remotely three days a week." },
+        { "word": "apply for", "ipa": "/əˈplaɪ fɔː/", "ru": "подавать заявку на", "level": "B1", "tags": ["work"], "example": "I'm applying for a new job." },
+        { "word": "quit", "ipa": "/kwɪt/", "ru": "уйти (с работы), бросить", "level": "B1", "tags": ["work"], "example": "He quit his job last month." },
+        { "word": "fail", "ipa": "/feɪl/", "ru": "провалить", "level": "B1", "tags": ["study"], "example": "I failed the exam the first time." },
+        { "word": "revise", "ipa": "/rɪˈvaɪz/", "ru": "повторять (к экзамену)", "level": "B1", "tags": ["study"], "example": "I'm revising for my finals." },
+        { "word": "lecture", "ipa": "/ˈlektʃə/", "ru": "лекция", "level": "B1", "tags": ["study"], "example": "The lecture starts at nine." },
+        { "word": "employee", "ipa": "/ɪmˈplɔɪiː/", "ru": "сотрудник", "level": "B1", "tags": ["work"], "example": "The company has 200 employees." }
+      ]
+    },
+    {
+      "id": "b1-u02-phonetics-word-families",
+      "level": "B1",
+      "unit": 2,
+      "section": "phonetics",
+      "title": "PHOtograph, phoTOgrapher, photoGRAPHic",
+      "titleRu": "Ударение в однокоренных словах",
+      "situation": "Вы называете профессии и предметы учёбы",
+      "explanation": "В английском ударение **переезжает**, когда к слову добавляется суффикс. Из-за этого знакомые слова не узнаются на слух.\n\n### Семьи слов\n- **PHO**tograph → pho**TO**grapher → photo**GRA**phic\n- e**CON**omy → eco**NOM**ic → e**CON**omist\n- **AN**alyse → a**NAL**ysis → **AN**alyst\n- **E**ducate → edu**CA**tion\n- de**VEL**op → de**VEL**oper → de**VEL**opment — тут ударение стабильно\n\n### Правило суффиксов\n- **-tion, -sion, -ic, -ical** — ударение на слог **перед** суффиксом: infor**MA**tion, sci**EN**tific, **TECH**nical, eco**NOM**ics\n- **-ity**: a**BIL**ity, re**AL**ity\n\n### Безударные слоги ослабляются\nВ e**CON**omy первый и последние слоги звучат как /ɪ/ и /ə/: /ɪˈkɒnəmi/.",
+      "examples": [
+        "She's a photographer, and her photographs are amazing.",
+        "I studied economics, but I'm not an economist.",
+        "He's a data analyst. He does data analysis."
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Где ударение в «photographer»?", "options": ["pho-TO-gra-pher", "PHO-to-gra-pher", "pho-to-GRA-pher"], "answer": "pho-TO-gra-pher" },
+        { "id": "p2", "type": "choice", "prompt": "Где ударение в «economic»?", "options": ["e-co-NO-mic", "e-CO-no-mic", "E-co-no-mic"], "answer": "e-co-NO-mic" },
+        { "id": "p3", "type": "choice", "prompt": "Где ударение в «education»?", "options": ["e-du-CA-tion", "E-du-ca-tion", "e-DU-ca-tion"], "answer": "e-du-CA-tion" },
+        { "id": "p4", "type": "listen", "audio": "analysis", "prompt": "Какое слово вы услышали?", "options": ["analysis", "analyse", "analyst"], "answer": "analysis" },
+        { "id": "p5", "type": "listen", "audio": "She's an economist.", "prompt": "Кто она?", "options": ["Экономист", "Эколог", "Экономика"], "answer": "Экономист" },
+        { "id": "p6", "type": "choice", "prompt": "Перед каким суффиксом стоит ударение в «information»?", "options": ["Перед -tion", "На -tion", "На первом слоге"], "answer": "Перед -tion" }
+      ]
+    },
+    {
+      "id": "b1-u02-spelling-their-there",
+      "level": "B1",
+      "unit": 2,
+      "section": "spelling",
+      "title": "Their, there or they're?",
+      "titleRu": "their / there / they're и другие пары",
+      "situation": "Вы пишете рабочий чат или отчёт",
+      "explanation": "### Три одинаково звучащих слова\n- **their** — их: **Their** office is on the 5th floor.\n- **there** — там; конструкция there is / are: Put it over **there**. **There** are three problems.\n- **they're** = they are: **They're** late again.\n\n### Подсказки\n- **there** содержит **here** — это про место.\n- **their** содержит **heir** (наследник) — это про принадлежность.\n- **they're** — замените на they are.\n\n### Ещё пары из рабочей переписки\n- **to / too / two**: I need **two** days **too**. / It's **too** late **to** call.\n- **lose / loose**: Don't **lose** the file. / The cable is **loose** (болтается).\n- **affect / effect**: The changes **affect** everyone (глагол). / The **effect** was positive (существительное).",
+      "examples": [
+        "They're moving their office to a new building over there.",
+        "It's too late to send the two reports today.",
+        "The new rules will affect all employees."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "The students forgot ___ books.", "options": ["their", "there", "they're"], "answer": "their" },
+        { "id": "s2", "type": "choice", "prompt": "___ going to be late.", "options": ["They're", "Their", "There"], "answer": "They're" },
+        { "id": "s3", "type": "choice", "prompt": "Is ___ a meeting room free?", "options": ["there", "their", "they're"], "answer": "there" },
+        { "id": "s4", "type": "choice", "prompt": "This coffee is ___ hot.", "options": ["too", "to", "two"], "answer": "too" },
+        { "id": "s5", "type": "choice", "prompt": "Don't ___ your keys again!", "options": ["lose", "loose"], "answer": "lose" },
+        { "id": "s6", "type": "dictation", "text": "They're working on their project over there.", "hint": "Все три слова в одном предложении" }
+      ]
+    },
+    {
+      "id": "b1-u02-reading-four-day-week",
+      "level": "B1",
+      "unit": 2,
+      "section": "reading",
+      "title": "The four-day week: one company's experiment",
+      "titleRu": "Четырёхдневная неделя: эксперимент компании",
+      "situation": "Статья о работе в деловом журнале",
+      "explanation": "В статье есть факты и мнения разных людей. Обращайте внимание, **кто** что говорит: вопросы проверяют, понимаете ли вы позицию каждого.",
+      "text": "For the last eight months, the 45 employees of Bright Pixel, a design agency in Manchester, have been working only four days a week — for the same salary. So far, the results have surprised everyone, including the company's founder, Helen Moss.\n\n«I was worried that we wouldn't meet our deadlines,» she admits. «In fact, the opposite happened. We've finished more projects this year than last year, and our clients are happier.» According to the company's data, sick days have dropped by 40%, and nobody has quit since the experiment began.\n\nThe secret, Moss explains, is not working faster but wasting less time. The team has cut the number of meetings in half, and most meetings now last 25 minutes instead of an hour. Employees also have two hours of «quiet time» every morning, when nobody can send messages or make calls.\n\nNot everyone is enthusiastic, however. Mark Davies, a senior designer, says the four working days have become more intense. «I've been working faster, and sometimes I feel more stressed on Thursdays,» he says. «But having Friday off makes it worth it. I've been spending it with my kids, and I wouldn't go back.»\n\nThe experiment was supposed to end in December, but the company has already decided to make the four-day week permanent.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "How long has the experiment been running?", "options": ["Eight months", "One year", "Four months"], "answer": "Eight months" },
+        { "id": "r2", "type": "choice", "prompt": "What was Helen Moss worried about at first?", "options": ["Missing deadlines", "Losing clients' money", "Employees quitting"], "answer": "Missing deadlines" },
+        { "id": "r3", "type": "gap", "prompt": "Sick days have dropped by ___ per cent.", "answer": ["40", "forty"] },
+        { "id": "r4", "type": "choice", "prompt": "According to Moss, what is the secret of success?", "options": ["Wasting less time", "Working faster", "Hiring more people"], "answer": "Wasting less time" },
+        { "id": "r5", "type": "choice", "prompt": "What happens during «quiet time»?", "options": ["Nobody can send messages or make calls.", "Employees can sleep.", "There are short meetings."], "answer": "Nobody can send messages or make calls." },
+        { "id": "r6", "type": "choice", "prompt": "What is Mark Davies's opinion?", "options": ["It's more stressful, but worth it.", "It's a terrible idea.", "It changes nothing."], "answer": "It's more stressful, but worth it." },
+        { "id": "r7", "type": "choice", "prompt": "What will happen after December?", "options": ["The four-day week will continue.", "They'll go back to five days.", "They'll try a three-day week."], "answer": "The four-day week will continue." }
+      ]
+    },
+    {
+      "id": "b1-u02-listening-interview",
+      "level": "B1",
+      "unit": 2,
+      "section": "listening",
+      "title": "So, tell me about your current job",
+      "titleRu": "Расскажите о текущей работе",
+      "situation": "Первый разговор с рекрутером по телефону",
+      "explanation": "Это короткий скрининг-звонок — первый этап собеседования. Слушайте, как кандидат описывает обязанности и опыт. Многие фразы пригодятся вам самим.",
+      "dialogue": [
+        { "speaker": "Recruiter", "text": "Thanks for taking the time, Leyla. Could you tell me a bit about your current role?" },
+        { "speaker": "Leyla", "text": "Sure. I'm a project coordinator at a logistics company. I've been working there for almost three years." },
+        { "speaker": "Recruiter", "text": "And what does your job involve day to day?" },
+        { "speaker": "Leyla", "text": "I'm responsible for planning deliveries for about twenty clients. I deal with suppliers, track deadlines and prepare weekly reports for my manager." },
+        { "speaker": "Recruiter", "text": "Why are you looking for a new position?" },
+        { "speaker": "Leyla", "text": "I've learned a lot, but I feel I've stopped growing. I'd like to work in a bigger, international team, and I've been taking evening courses in project management to prepare." },
+        { "speaker": "Recruiter", "text": "That's great. Have you ever managed a team yourself?" },
+        { "speaker": "Leyla", "text": "Not officially, but last year I was in charge of training two new colleagues, and I led a project when my manager was on leave." },
+        { "speaker": "Recruiter", "text": "Perfect. The next step is a video interview with the team lead. Are you available next Tuesday?" },
+        { "speaker": "Leyla", "text": "Yes, Tuesday works for me." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "How long has Leyla been working at her company?", "options": ["Almost three years", "Three months", "Over five years"], "answer": "Almost three years" },
+        { "id": "l2", "type": "choice", "prompt": "What does she prepare for her manager?", "options": ["Weekly reports", "Monthly budgets", "Daily presentations"], "answer": "Weekly reports" },
+        { "id": "l3", "type": "choice", "prompt": "Why is she looking for a new job?", "options": ["She feels she has stopped growing.", "Her salary is too low.", "She doesn't like her manager."], "answer": "She feels she has stopped growing." },
+        { "id": "l4", "type": "choice", "prompt": "What experience of leadership does she have?", "options": ["She trained new colleagues and led a project.", "She has managed a team for years.", "None at all."], "answer": "She trained new colleagues and led a project." },
+        { "id": "l5", "type": "listen", "audio": "Tuesday works for me.", "prompt": "Что значит эта фраза?", "options": ["Вторник мне подходит.", "Я работаю по вторникам.", "Во вторник я занят."], "answer": "Вторник мне подходит." }
+      ]
+    },
+    {
+      "id": "b1-u02-writing-email",
+      "level": "B1",
+      "unit": 2,
+      "section": "writing",
+      "title": "A polite work email",
+      "titleRu": "Вежливое рабочее письмо",
+      "situation": "Вы просите коллегу или менеджера о переносе срока",
+      "explanation": "Рабочие письма на английском короче и мягче, чем на русском. Прямые просьбы («Пришлите отчёт») звучат грубо.\n\n### Структура\n1. **Subject** — тема, конкретная: *Request: new deadline for the Q3 report*\n2. **Hi Anna, / Dear Mr Lee,**\n3. Контекст: **I'm writing about… / Regarding…**\n4. Проблема: **Unfortunately, …**\n5. Просьба мягко: **Would it be possible to… ? / Could you possibly…?**\n6. Предложение: **I could send… by Friday instead.**\n7. **Thanks in advance. / Let me know if that works for you.**\n8. **Best regards,** + имя\n\n### Смягчители\n- **I was wondering if…** — Я хотел спросить, не…\n- **I'm afraid…** — Боюсь, что…\n- **just** — I just wanted to check…",
+      "examples": [
+        "Subject: Request — new deadline for the client presentation",
+        "I'm afraid I need a bit more time to finish the analysis.",
+        "Would it be possible to move the deadline to Thursday?",
+        "Let me know if that works for you."
+      ],
+      "task": {
+        "prompt": "Напишите письмо менеджеру (100–130 слов): вы не успеваете к сроку. Объясните причину, предложите новый срок и что можете сделать уже сейчас.",
+        "checklist": [
+          "Конкретная тема письма",
+          "Смягчённая просьба: Would it be possible / I was wondering if",
+          "Предложение решения, а не только проблема",
+          "Present Perfect Continuous для того, что делаете сейчас",
+          "Нет ошибок their / there / they're и to / too"
+        ],
+        "model": "Subject: Request — new deadline for the mobile app report\n\nHi Anna,\n\nI'm writing about the mobile app report, which is due tomorrow. I've been working on it all week, but I'm afraid I'm still waiting for the final user data from the analytics team. They've had some technical problems with their system.\n\nWould it be possible to move the deadline to Thursday? In the meantime, I could send you the first two sections today, so you can start reviewing them.\n\nSorry for the inconvenience, and thanks in advance. Let me know if that works for you.\n\nBest regards,\nTimur"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Самая вежливая просьба:", "options": ["I was wondering if you could help me.", "Help me.", "You must help me."], "answer": "I was wondering if you could help me." },
+        { "id": "w2", "type": "gap", "prompt": "Thanks in ___. (заранее)", "answer": "advance" },
+        { "id": "w3", "type": "order", "words": ["know", "Let", "if", "me", "that works for you"], "answer": "Let me know if that works for you", "ru": "Дайте знать, подходит ли вам это" },
+        { "id": "w4", "type": "choice", "prompt": "Какая тема письма лучше?", "options": ["Request: new deadline for the Q3 report", "Hello", "Problem!!!"], "answer": "Request: new deadline for the Q3 report" }
+      ]
+    },
+    {
+      "id": "b1-u02-speaking-job",
+      "level": "B1",
+      "unit": 2,
+      "section": "speaking",
+      "title": "Talk about your job or studies",
+      "titleRu": "Расскажите о работе или учёбе",
+      "situation": "Small talk на конференции или первое собеседование",
+      "explanation": "### План ответа на «What do you do?»\n1. Роль и место: **I work as a… at… / I'm studying… at…**\n2. Как долго: **I've been doing it for…**\n3. Обязанности: **I'm responsible for… / My job involves…**\n4. Что нравится: **What I enjoy most is…**\n5. Что сложно: **The most challenging part is…**\n6. Планы: **In the future, I'd like to…**\n\n### Чтобы не звучать как робот\n- Добавьте пример: **For example, last week I…**\n- Используйте **actually, to be honest, I'd say**\n- Задайте вопрос в ответ: **And what about you? What do you do?**",
+      "examples": [
+        "I work as a frontend developer at a fintech company. I've been doing it for about three years.",
+        "What I enjoy most is solving tricky problems.",
+        "To be honest, the most challenging part is meetings in English."
+      ],
+      "task": {
+        "prompt": "Запишите рассказ о работе или учёбе (2 минуты) по плану из шести пунктов. Добавьте один конкретный пример из последней недели.",
+        "checklist": [
+          "Present Perfect Continuous: I've been working / studying for…",
+          "Есть responsible for / involves",
+          "Есть What I enjoy most is… и The most challenging part is…",
+          "Ударение в profession-словах: deVELoper, ANalyst, eCONomist",
+          "Есть пример и вопрос в конце"
+        ],
+        "seconds": 120,
+        "model": "I work as a frontend developer at a fintech company in Moscow. I've been doing it for about three years. I'm responsible for the web version of our mobile bank, and my job involves building new screens, fixing bugs and working closely with designers. What I enjoy most is solving tricky problems — for example, last week I made one of our pages load twice as fast, and that felt great. To be honest, the most challenging part is meetings with our partners abroad, because they're in English and people speak very fast. That's actually why I've been studying English so much. In the future, I'd like to join an international team. What about you? What do you do?"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["most", "What", "I", "enjoy", "is", "teamwork"], "answer": "What I enjoy most is teamwork", "ru": "Больше всего мне нравится командная работа" },
+        { "id": "sp2", "type": "choice", "prompt": "Как сказать «Самое сложное — это…»?", "options": ["The most challenging part is…", "The most hard thing is…", "The difficultest is…"], "answer": "The most challenging part is…" },
+        { "id": "sp3", "type": "order", "words": ["do", "What", "you", "do", "?"], "answer": "What do you do ?", "ru": "Чем вы занимаетесь?" },
+        { "id": "sp4", "type": "choice", "prompt": "I work ___ a designer.", "options": ["as", "like", "how"], "answer": "as", "explain": "work as — работать кем-то; like — «похоже на»." }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "I ___ for this company since 2020.", "options": ["'ve been working", "work", "am working"], "answer": "'ve been working" },
+    { "id": "t2", "type": "choice", "prompt": "How long ___ you been waiting?", "options": ["have", "are", "did"], "answer": "have" },
+    { "id": "t3", "type": "choice", "prompt": "I've ___ ten emails this morning.", "options": ["sent", "been sending", "send"], "answer": "sent" },
+    { "id": "t4", "type": "choice", "prompt": "I've ___ her since we were children.", "options": ["known", "been knowing", "knew"], "answer": "known" },
+    { "id": "t5", "type": "gap", "prompt": "My job ___ a lot of travelling. (включает)", "answer": "involves" },
+    { "id": "t6", "type": "choice", "prompt": "We must ___ the deadline.", "options": ["meet", "do", "catch"], "answer": "meet" },
+    { "id": "t7", "type": "choice", "prompt": "Где ударение в «photographer»?", "options": ["pho-TO-gra-pher", "PHO-to-gra-pher"], "answer": "pho-TO-gra-pher" },
+    { "id": "t8", "type": "choice", "prompt": "___ forgotten their passwords again.", "options": ["They've", "Their", "There"], "answer": "They've" },
+    { "id": "t9", "type": "choice", "prompt": "I left ___ laptop over ___.", "options": ["my … there", "my … their", "my … they're"], "answer": "my … there" },
+    { "id": "t10", "type": "dictation", "text": "I've been working here for three years." },
+    { "id": "t11", "type": "order", "words": ["possible", "Would", "it", "be", "to", "move", "the meeting", "?"], "answer": "Would it be possible to move the meeting ?" },
+    { "id": "t12", "type": "choice", "prompt": "She works ___ a nurse.", "options": ["as", "like", "how"], "answer": "as" }
+  ]
+}

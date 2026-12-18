@@ -1,0 +1,254 @@
+{
+  "level": "B1",
+  "unit": 5,
+  "title": "Sport and a healthy lifestyle",
+  "titleRu": "Спорт и здоровый образ жизни",
+  "goal": "Рассказать о своих привычках, спорте и здоровье; объяснить, что получается, а что нет, и почему; дать и обсудить совет.",
+  "lessons": [
+    {
+      "id": "b1-u05-grammar-gerund-infinitive",
+      "level": "B1",
+      "unit": 5,
+      "section": "grammar",
+      "title": "I enjoy running. I decided to stop. Too tired, not fit enough",
+      "titleRu": "Герундий или инфинитив; too и enough",
+      "situation": "Вы рассказываете, как начали заниматься спортом",
+      "explanation": "### После этих глаголов — -ing\n**enjoy, avoid, finish, mind, keep, give up, suggest, can't stand, practise, consider**\n- I **enjoy swimming**. I **gave up eating** sugar. **Keep going!**\n- После предлогов — всегда -ing: I'm good **at running**. Thanks **for helping**. I'm thinking **about joining** a gym.\n\n### После этих глаголов — to + глагол\n**want, decide, hope, plan, agree, manage, refuse, promise, learn, need, would like**\n- I **decided to join** a gym. I **managed to run** 10 km.\n\n### Меняют смысл: stop, try, remember\n- I **stopped eating** meat. — перестал есть\n- I **stopped to eat**. — остановился, чтобы поесть\n- **Try doing** yoga. — попробуй (как вариант)\n- I **tried to lift** it, but I couldn't. — пытался\n\n### too и enough\n- **too + прилагательное** — слишком: I'm **too tired** to train.\n- **прилагательное + enough** — достаточно: I'm not **fit enough**. — enough ПОСЛЕ прилагательного!\n- **enough + существительное**: I don't have **enough time**.",
+      "examples": [
+        "I gave up smoking two years ago, and I've started running.",
+        "I managed to finish my first half-marathon.",
+        "I'm not strong enough to lift 100 kg yet.",
+        "It's too cold to swim outside."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "I really enjoy ___ in the morning.", "options": ["swimming", "to swim", "swim"], "answer": "swimming" },
+        { "id": "g2", "type": "choice", "prompt": "She decided ___ a personal trainer.", "options": ["to hire", "hiring", "hire"], "answer": "to hire" },
+        { "id": "g3", "type": "choice", "prompt": "I'm thinking about ___ a gym.", "options": ["joining", "to join", "join"], "answer": "joining", "explain": "После предлога — -ing." },
+        { "id": "g4", "type": "choice", "prompt": "He stopped ___ fast food. Now he cooks at home.", "options": ["eating", "to eat"], "answer": "eating" },
+        { "id": "g5", "type": "choice", "prompt": "I'm not ___ to run a marathon.", "options": ["fit enough", "enough fit", "too fit"], "answer": "fit enough" },
+        { "id": "g6", "type": "gap", "prompt": "I'm ___ tired to go to training today. (слишком)", "answer": "too" },
+        { "id": "g7", "type": "gap", "prompt": "Finally, I managed ___ run 5 km without stopping.", "answer": "to" },
+        { "id": "g8", "type": "order", "words": ["enough", "I", "have", "don't", "time"], "answer": "I don't have enough time", "ru": "У меня недостаточно времени" },
+        { "id": "g9", "type": "choice", "prompt": "Где ошибка?", "options": ["I want stopping eating sugar.", "I want to stop eating sugar.", "I've stopped eating sugar."], "answer": "I want stopping eating sugar." }
+      ]
+    },
+    {
+      "id": "b1-u05-vocabulary-fitness",
+      "level": "B1",
+      "unit": 5,
+      "section": "vocabulary",
+      "title": "Work out, warm up, get in shape",
+      "titleRu": "Спорт, тренировки и привычки",
+      "situation": "Вы обсуждаете тренировки и питание",
+      "explanation": "### play / go / do\n- **play** + игры с мячом и соревнования: play football, tennis, chess\n- **go** + занятия на -ing: go running, swimming, cycling\n- **do** + остальное: do yoga, karate, exercise, sport\n\n### Тренировки — фразовые глаголы\n- **work out** — тренироваться (в зале)\n- **warm up / cool down** — размяться / заминка\n- **get in shape / keep fit** — прийти в форму / поддерживать форму\n- **take up** — начать заниматься: I **took up** boxing last year.\n- **give up** — бросить\n- **cut down on** — сократить: cut down on sugar\n\n### Здоровье\n- **injury** — травма, **injure** — травмировать\n- **muscle** — мышца, **stretch** — растягиваться\n- **balanced diet** — сбалансированное питание\n- **stamina** — выносливость\n- **burn calories**, **lose / put on weight** — худеть / набирать вес",
+      "examples": [
+        "I go swimming twice a week and do yoga at the weekends.",
+        "Always warm up before you work out, or you'll get injured.",
+        "I took up cycling to get in shape.",
+        "I'm trying to cut down on coffee."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "I ___ yoga every morning.", "options": ["do", "play", "go"], "answer": "do" },
+        { "id": "v2", "type": "choice", "prompt": "We ___ cycling on Sundays.", "options": ["go", "do", "play"], "answer": "go" },
+        { "id": "v3", "type": "gap", "prompt": "Always warm ___ before running.", "answer": "up" },
+        { "id": "v4", "type": "choice", "prompt": "Начать заниматься (новым хобби) — это…", "options": ["take up", "take off", "take on"], "answer": "take up" },
+        { "id": "v5", "type": "gap", "prompt": "I'm trying to cut down ___ sugar.", "answer": "on" },
+        { "id": "v6", "type": "choice", "prompt": "He hurt his knee. It's a bad ___.", "options": ["injury", "damage", "wound"], "answer": "injury" }
+      ],
+      "vocab": [
+        { "word": "work out", "ipa": "/ˌwɜːk ˈaʊt/", "ru": "тренироваться", "level": "B1", "tags": ["sport"], "example": "I work out three times a week." },
+        { "word": "warm up", "ipa": "/ˌwɔːm ˈʌp/", "ru": "разминаться", "level": "B1", "tags": ["sport"], "example": "Warm up for ten minutes first." },
+        { "word": "get in shape", "ipa": "/ˌɡet ɪn ˈʃeɪp/", "ru": "прийти в форму", "level": "B1", "tags": ["sport"], "example": "I want to get in shape for summer." },
+        { "word": "keep fit", "ipa": "/ˌkiːp ˈfɪt/", "ru": "поддерживать форму", "level": "B1", "tags": ["sport"], "example": "How do you keep fit?" },
+        { "word": "take up", "ipa": "/ˌteɪk ˈʌp/", "ru": "начать заниматься чем-то", "level": "B1", "tags": ["sport"], "example": "She took up tennis at forty." },
+        { "word": "give up", "ipa": "/ˌɡɪv ˈʌp/", "ru": "бросить; сдаться", "level": "B1", "tags": ["habits"], "example": "Don't give up!" },
+        { "word": "cut down on", "ipa": "/ˌkʌt ˈdaʊn ɒn/", "ru": "сократить потребление", "level": "B1", "tags": ["habits"], "example": "I've cut down on coffee." },
+        { "word": "injury", "ipa": "/ˈɪndʒəri/", "ru": "травма", "level": "B1", "tags": ["health"], "example": "He's recovering from a knee injury." },
+        { "word": "muscle", "ipa": "/ˈmʌsəl/", "ru": "мышца", "level": "B1", "tags": ["health"], "example": "My muscles hurt after the gym." },
+        { "word": "stretch", "ipa": "/stretʃ/", "ru": "растягиваться", "level": "B1", "tags": ["sport"], "example": "Stretch after every run." },
+        { "word": "stamina", "ipa": "/ˈstæmɪnə/", "ru": "выносливость", "level": "B1", "tags": ["sport"], "example": "Swimming builds stamina." },
+        { "word": "balanced diet", "ipa": "/ˌbælənst ˈdaɪət/", "ru": "сбалансированное питание", "level": "B1", "tags": ["health"], "example": "Eat a balanced diet." },
+        { "word": "burn calories", "ipa": "/ˌbɜːn ˈkæləriz/", "ru": "сжигать калории", "level": "B1", "tags": ["health"], "example": "Running burns a lot of calories." },
+        { "word": "put on weight", "ipa": "/ˌpʊt ɒn ˈweɪt/", "ru": "набрать вес", "level": "B1", "tags": ["health"], "example": "I put on weight over the holidays." },
+        { "word": "manage", "ipa": "/ˈmænɪdʒ/", "ru": "суметь, справиться", "level": "B1", "tags": ["grammar"], "example": "I managed to finish the race." },
+        { "word": "enough", "ipa": "/ɪˈnʌf/", "ru": "достаточно", "level": "B1", "tags": ["grammar"], "example": "I don't get enough sleep." }
+      ]
+    },
+    {
+      "id": "b1-u05-phonetics-weak-forms",
+      "level": "B1",
+      "unit": 5,
+      "section": "phonetics",
+      "title": "I want to /ˈwɒnə/, going to, have to: weak forms",
+      "titleRu": "Слабые формы в беглой речи",
+      "situation": "Вы не понимаете носителей, потому что «маленькие» слова почти исчезают",
+      "explanation": "Служебные слова (to, of, for, and, can, have, was) в беглой речи **ослабляются** до /ə/ или исчезают. Если ждать полную форму — не узнаешь слово на слух.\n\n### Самые частые\n- **to** → /tə/: I want **to** /tə/ go.\n- **for** → /fə/: It's good **for** /fə/ you.\n- **of** → /əv/ или /ə/: a cup **of** /ə/ tea\n- **and** → /ən/ или /n/: fish **and** /n/ chips\n- **can** → /kən/: I **can** /kən/ swim. Но отрицание сильное: I **can't** /kɑːnt/.\n- **was** → /wəz/: He **was** /wəz/ tired.\n\n### В разговорной речи (понимать, но не писать)\n- want to → **wanna** /ˈwɒnə/\n- going to → **gonna** /ˈɡʌnə/\n- have to → **hafta** /ˈhæftə/\n- got to → **gotta** /ˈɡɒtə/\n\n### Важно\n**can** vs **can't** различается в основном гласным: /kən/ (слабо) vs /kɑːnt/ (сильно, долго).",
+      "examples": [
+        "I want to get fit. → I wanna get fit.",
+        "I have to go to the gym. → I hafta go…",
+        "It's good for you and it's fun."
+      ],
+      "minimalPairs": [
+        { "a": "can", "b": "can't", "ipaA": "/kən/", "ipaB": "/kɑːnt/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "listen", "audio": "I can swim.", "prompt": "Он умеет плавать?", "options": ["Да", "Нет"], "answer": "Да" },
+        { "id": "p2", "type": "listen", "audio": "I can't swim.", "prompt": "Он умеет плавать?", "options": ["Нет", "Да"], "answer": "Нет" },
+        { "id": "p3", "type": "choice", "prompt": "Как звучит «to» в «I want to go»?", "options": ["/tə/", "/tuː/", "/tʊ/"], "answer": "/tə/" },
+        { "id": "p4", "type": "listen", "audio": "It's good for you.", "prompt": "Что вы услышали?", "options": ["It's good for you.", "It's good to you.", "It's good four you."], "answer": "It's good for you." },
+        { "id": "p5", "type": "choice", "prompt": "«gonna» — это разговорная форма…", "options": ["going to", "got to", "go and"], "answer": "going to" },
+        { "id": "p6", "type": "listen", "audio": "I have to train every day.", "prompt": "Что вы услышали?", "options": ["I have to train every day.", "I have two trains every day.", "I half to train every day."], "answer": "I have to train every day." }
+      ]
+    },
+    {
+      "id": "b1-u05-spelling-misspellings",
+      "level": "B1",
+      "unit": 5,
+      "section": "spelling",
+      "title": "Definitely, separate, recommend: the most misspelled words",
+      "titleRu": "Самые частые орфографические ошибки",
+      "situation": "Слова, в которых ошибаются даже носители",
+      "explanation": "Эти слова часто встречаются в переписке, а ошибки в них сразу бросаются в глаза. Запоминайте с подсказками.\n\n- **definitely** — внутри слово **finite**: de-**finite**-ly. ✗ definately\n- **separate** — в середине **a rat**: sep-**a-rat**-e. ✗ seperate\n- **recommend** — одна c, две m. ✗ reccomend\n- **necessary** — одна c, две s («один Collar, два Sleeves»). ✗ neccessary\n- **until** — одна l. ✗ untill\n- **beginning** — две n посередине. ✗ begining\n- **exercise** — ex-er-**c**-ise. ✗ excercise\n- **weird** — исключение из «i before e». ✗ wierd\n- **business** — busi-ness. ✗ buisness\n- **tomorrow** — одна m, две r. ✗ tommorow",
+      "examples": [
+        "I'd definitely recommend this exercise.",
+        "It isn't necessary to train until midnight.",
+        "Keep your work and your exercise separate."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно?", "options": ["definitely", "definately", "defenitely"], "answer": "definitely" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["separate", "seperate", "separete"], "answer": "separate" },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["recommend", "reccomend", "recomend"], "answer": "recommend" },
+        { "id": "s4", "type": "choice", "prompt": "Как правильно?", "options": ["exercise", "excercise", "exersice"], "answer": "exercise" },
+        { "id": "s5", "type": "dictation", "text": "I definitely recommend it.", "hint": "de-finite-ly; одна c, две m" },
+        { "id": "s6", "type": "dictation", "text": "It's not necessary to start tomorrow.", "hint": "одна c, две s; одна m, две r" }
+      ]
+    },
+    {
+      "id": "b1-u05-reading-habits",
+      "level": "B1",
+      "unit": 5,
+      "section": "reading",
+      "title": "Why your new habits fail — and how to fix them",
+      "titleRu": "Почему новые привычки не приживаются",
+      "situation": "Статья о психологии привычек",
+      "explanation": "Это статья-совет: проблема → причины → решения. Ищите сигналы структуры: first, another reason, the solution is, instead.",
+      "text": "Every January, millions of people decide to get in shape. They buy trainers, join a gym and promise themselves to work out five times a week. By February, most of them have given up. Why does this happen so often?\n\nThe first reason is that we start too big. Going from no exercise to an hour a day is a huge change, and our brain sees it as a threat. Psychologists suggest starting with something almost too easy: two minutes of stretching, or a ten-minute walk after lunch. It sounds silly, but the aim isn't to get fit in the first week — it's to become the kind of person who exercises.\n\nAnother reason is that we rely on motivation. Motivation is like the weather: it changes every day. Instead of waiting to feel like training, connect the new habit to something you already do. For example: «After I make my morning coffee, I'll do twenty squats.» This is called «habit stacking», and research shows it works much better than willpower.\n\nFinally, many people quit after one bad day. They miss a workout, feel guilty and decide they're not disciplined enough. The rule that helps here is simple: never miss twice. Missing one day is normal; missing two days is the start of a new habit — the wrong one.\n\nSo, if you want to take up running this year, don't plan a marathon. Plan your first two minutes.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Why do people fail, according to the first reason?", "options": ["They start too big.", "They buy the wrong trainers.", "They exercise at the wrong time."], "answer": "They start too big." },
+        { "id": "r2", "type": "choice", "prompt": "What is the aim of starting very small?", "options": ["To become the kind of person who exercises", "To burn calories quickly", "To save money"], "answer": "To become the kind of person who exercises" },
+        { "id": "r3", "type": "choice", "prompt": "Why is motivation compared to the weather?", "options": ["It changes every day.", "It is better in summer.", "It is hard to predict in January."], "answer": "It changes every day." },
+        { "id": "r4", "type": "choice", "prompt": "What is «habit stacking»?", "options": ["Connecting a new habit to an existing one", "Doing many habits at once", "Changing habits every week"], "answer": "Connecting a new habit to an existing one" },
+        { "id": "r5", "type": "gap", "prompt": "The rule for bad days is: never miss ___.", "answer": "twice" },
+        { "id": "r6", "type": "choice", "prompt": "The author recommends planning a marathon in January. True or false?", "options": ["True", "False"], "answer": "False" }
+      ]
+    },
+    {
+      "id": "b1-u05-listening-trainer",
+      "level": "B1",
+      "unit": 5,
+      "section": "listening",
+      "title": "First session with a personal trainer",
+      "titleRu": "Первая встреча с тренером",
+      "situation": "Тренер расспрашивает нового клиента",
+      "explanation": "Слушайте, чего хочет клиент, что ему мешает и какой план предлагает тренер. Обратите внимание на слабые формы: wanna, have to, can.",
+      "dialogue": [
+        { "speaker": "Trainer", "text": "So, Rustam, what would you like to achieve?" },
+        { "speaker": "Rustam", "text": "I'd like to get in shape. I sit at a computer for ten hours a day, and my back hurts all the time." },
+        { "speaker": "Trainer", "text": "OK. Have you done any sport before?" },
+        { "speaker": "Rustam", "text": "I used to play football at university, but I gave up when I started working. That was six years ago." },
+        { "speaker": "Trainer", "text": "Any injuries I should know about?" },
+        { "speaker": "Rustam", "text": "I hurt my knee once, but it's fine now. I just can't run very far — I'm not fit enough." },
+        { "speaker": "Trainer", "text": "No problem. We're going to start with exercises for your back and core, three times a week, forty minutes each. No running for the first month." },
+        { "speaker": "Rustam", "text": "Only forty minutes? Is that enough?" },
+        { "speaker": "Trainer", "text": "For now, yes. The most important thing is to keep going. Most people quit because they try to do too much too soon. And one more thing: stand up and stretch every hour at work." },
+        { "speaker": "Rustam", "text": "OK. I'll set an alarm on my phone." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What is Rustam's main problem?", "options": ["His back hurts.", "He's overweight.", "He can't sleep."], "answer": "His back hurts." },
+        { "id": "l2", "type": "choice", "prompt": "When did he stop playing football?", "options": ["When he started working", "When he hurt his knee", "Last year"], "answer": "When he started working" },
+        { "id": "l3", "type": "choice", "prompt": "How often will he train?", "options": ["Three times a week", "Every day", "Once a week"], "answer": "Three times a week" },
+        { "id": "l4", "type": "choice", "prompt": "Why do most people quit, according to the trainer?", "options": ["They try to do too much too soon.", "Training is too expensive.", "They get injured."], "answer": "They try to do too much too soon." },
+        { "id": "l5", "type": "listen", "audio": "Stand up and stretch every hour at work.", "prompt": "Какой совет дал тренер?", "options": ["Каждый час вставать и тянуться", "Каждый час пить воду", "Работать стоя"], "answer": "Каждый час вставать и тянуться" }
+      ]
+    },
+    {
+      "id": "b1-u05-writing-advice",
+      "level": "B1",
+      "unit": 5,
+      "section": "writing",
+      "title": "Reply to a forum post asking for advice",
+      "titleRu": "Совет на форуме",
+      "situation": "На форуме человек просит совета, как начать заниматься спортом",
+      "explanation": "### Структура ответа (120–150 слов)\n1. Сочувствие: **I know exactly how you feel. / I was in the same situation.**\n2. Ваш опыт: **When I started, I…**\n3. 2–3 совета с объяснением: **Why don't you try…ing? / It's a good idea to… because…**\n4. Предупреждение: **Whatever you do, don't…**\n5. Поддержка: **Good luck! You can do it.**\n\n### Способы дать совет\n- **You should / shouldn't…**\n- **Why don't you…?** — Почему бы тебе не…?\n- **Have you thought about…ing?**\n- **If I were you, I'd…**\n- **It's worth…ing** — Стоит…",
+      "examples": [
+        "I know exactly how you feel — I was in the same situation last year.",
+        "Why don't you try swimming? It's easy on your knees.",
+        "Whatever you do, don't start with a two-hour workout."
+      ],
+      "task": {
+        "prompt": "Ответьте на пост (120–150 слов): «I'm 35, I work in an office, and I haven't done any sport for 10 years. I want to start but I always give up after a week. Any advice?»",
+        "checklist": [
+          "Есть сочувствие и ваш опыт",
+          "Минимум три разных способа дать совет",
+          "Герундий / инфинитив без ошибок: try doing, decide to",
+          "too / enough на месте",
+          "Слова definitely, recommend, exercise написаны верно"
+        ],
+        "model": "I know exactly how you feel — I was in the same situation two years ago. I tried to go to the gym five times a week and gave up after ten days.\n\nWhat finally worked for me was starting small. Why don't you try walking for fifteen minutes after lunch? It sounds too easy, but that's the point. It's also worth finding something you actually enjoy. I hated running, so I took up swimming, and now I go three times a week.\n\nIf I were you, I'd also connect exercise to something you already do — for example, ten squats after brushing your teeth.\n\nWhatever you do, don't stop after one bad day. Missing one workout is normal. I'd definitely recommend finding a friend to train with, too.\n\nGood luck! You can do it."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Why don't you ___ yoga?", "options": ["try", "to try", "trying"], "answer": "try" },
+        { "id": "w2", "type": "choice", "prompt": "Have you thought about ___ a club?", "options": ["joining", "to join", "join"], "answer": "joining" },
+        { "id": "w3", "type": "order", "words": ["were", "If", "I", "you", ",", "I'd", "start", "slowly"], "answer": "If I were you , I'd start slowly", "ru": "На твоём месте я бы начал постепенно" },
+        { "id": "w4", "type": "gap", "prompt": "It's ___ finding a sport you enjoy. (стоит)", "answer": "worth" }
+      ]
+    },
+    {
+      "id": "b1-u05-speaking-habits",
+      "level": "B1",
+      "unit": 5,
+      "section": "speaking",
+      "title": "Talk about your habits and lifestyle",
+      "titleRu": "Расскажите о своих привычках",
+      "situation": "Разговор с врачом, тренером или другом о здоровье",
+      "explanation": "### Что рассказать\n1. Что вы делаете сейчас: **I try to… / I usually… / I've started…**\n2. Что бросили или изменили: **I gave up… / I've cut down on…**\n3. С чем сложно: **I find it hard to… / I'm not … enough to…**\n4. Цель: **I'd like to… / I'm planning to…**\n\n### Выразить трудность\n- **I find it hard to wake up early.**\n- **I can't get used to…** — Не могу привыкнуть к…\n- **I keep…ing** — Я постоянно…: I keep forgetting to drink water.\n\n### Честно и с юмором\n- **To be honest, I'm not very good at…**\n- **I'm working on it.** — Работаю над этим.",
+      "examples": [
+        "I've started walking to work instead of taking the bus.",
+        "I find it hard to go to bed before midnight.",
+        "I keep promising myself to cut down on sweets, but I'm working on it."
+      ],
+      "task": {
+        "prompt": "Запишите рассказ о своём образе жизни (около 2 минут): что делаете для здоровья, что бросили или изменили, с чем сложно, какая цель на ближайшие месяцы.",
+        "checklist": [
+          "Минимум четыре глагола с -ing или to: enjoy, give up, decide, manage, try",
+          "Есть I find it hard to…",
+          "Есть too или enough",
+          "Слабые формы: want to /tə/, can /kən/, for /fə/",
+          "Есть конкретная цель"
+        ],
+        "seconds": 120,
+        "model": "To be honest, I'm not the healthiest person in the world, but I'm working on it. Last year I decided to change a few things. First, I gave up sugar in my tea — it was hard for about two weeks, and now I don't miss it. I've also started walking to work instead of taking the metro. It's about thirty minutes, and I really enjoy listening to podcasts on the way. What I find hard is sleep. I keep telling myself to go to bed before midnight, but I usually end up watching videos until one. I'm not disciplined enough yet! I also don't do enough sport — I'm too tired after work. So my goal for the next three months is to go swimming twice a week and to put my phone in another room at eleven."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["find", "I", "it", "hard", "to", "wake up early"], "answer": "I find it hard to wake up early", "ru": "Мне трудно рано вставать" },
+        { "id": "sp2", "type": "choice", "prompt": "Как сказать «Я постоянно забываю пить воду»?", "options": ["I keep forgetting to drink water.", "I keep to forget drinking water.", "I always am forgetting drink water."], "answer": "I keep forgetting to drink water." },
+        { "id": "sp3", "type": "choice", "prompt": "«Работаю над этим» — это…", "options": ["I'm working on it.", "I'm working at it hard.", "I make work on it."], "answer": "I'm working on it." },
+        { "id": "sp4", "type": "choice", "prompt": "I've started ___ to work.", "options": ["walking", "walk", "walked"], "answer": "walking" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "I enjoy ___ in the park.", "options": ["running", "to run", "run"], "answer": "running" },
+    { "id": "t2", "type": "choice", "prompt": "She managed ___ the race.", "options": ["to finish", "finishing", "finish"], "answer": "to finish" },
+    { "id": "t3", "type": "choice", "prompt": "Thanks for ___ me.", "options": ["helping", "to help", "help"], "answer": "helping" },
+    { "id": "t4", "type": "choice", "prompt": "I'm not ___ to play in the team.", "options": ["good enough", "enough good", "too good"], "answer": "good enough" },
+    { "id": "t5", "type": "choice", "prompt": "We ___ karate on Tuesdays.", "options": ["do", "play", "go"], "answer": "do" },
+    { "id": "t6", "type": "gap", "prompt": "I took ___ boxing last year. (начал заниматься)", "answer": "up" },
+    { "id": "t7", "type": "gap", "prompt": "I'm trying to cut down ___ coffee.", "answer": "on" },
+    { "id": "t8", "type": "listen", "audio": "I can't run very far.", "prompt": "Он может бегать далеко?", "options": ["Нет", "Да"], "answer": "Нет" },
+    { "id": "t9", "type": "choice", "prompt": "Как правильно?", "options": ["definitely", "definately", "definitly"], "answer": "definitely" },
+    { "id": "t10", "type": "dictation", "text": "I gave up eating sugar." },
+    { "id": "t11", "type": "order", "words": ["tired", "I'm", "too", "to", "train"], "answer": "I'm too tired to train" },
+    { "id": "t12", "type": "choice", "prompt": "He stopped ___ when he was 40. Now he doesn't smoke.", "options": ["smoking", "to smoke"], "answer": "smoking" }
+  ]
+}

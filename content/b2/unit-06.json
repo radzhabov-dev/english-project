@@ -1,0 +1,248 @@
+{
+  "level": "B2",
+  "unit": 6,
+  "title": "The environment and the future",
+  "titleRu": "Экология и будущее",
+  "goal": "Обсуждать экологические проблемы и прогнозы, точно говорить о будущем (что будет происходить и что уже будет сделано к определённому моменту), аргументировать решения.",
+  "lessons": [
+    {
+      "id": "b2-u06-grammar-future-continuous-perfect",
+      "level": "B2",
+      "unit": 6,
+      "section": "grammar",
+      "title": "By 2050 we will have… This time next year I'll be living…",
+      "titleRu": "Future Continuous и Future Perfect",
+      "situation": "Вы делаете прогнозы о климате и своей жизни через 10–30 лет",
+      "explanation": "### Future Continuous: will be + -ing\nДействие **в процессе** в определённый момент будущего.\n- **This time next year**, I**'ll be living** in a smaller, greener flat.\n- In 2040, most people **will be driving** electric cars.\n- Вежливый вопрос о планах: **Will** you **be using** the car tonight? — не просьба, а нейтральное уточнение.\n\n### Future Perfect: will have + V3\nДействие **завершится к** определённому моменту будущего.\n- **By 2030**, the city **will have planted** a million trees.\n- **By the time** you read this, the ice **will have melted**.\n- Отрицание: We **won't have reached** the target **by** then.\n\n### Future Perfect Continuous: will have been + -ing\nДлительность **к** моменту в будущем.\n- **By** June, I**'ll have been working** here **for** five years.\n\n### Сигнальные слова\n- **by** + время — к (не позднее)\n- **by the time** + Present Simple: By the time we **act** (✗ will act), it will be too late.\n- **this time next week / in ten years' time**",
+      "examples": [
+        "By 2050, sea levels will have risen by at least 20 centimetres.",
+        "This time next year, we'll be generating our own electricity from solar panels.",
+        "By the time politicians agree, many species will have disappeared.",
+        "By December, I'll have been cycling to work for a whole year."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "By 2035, the company ___ all its petrol cars.", "options": ["will have replaced", "will be replacing", "replaces"], "answer": "will have replaced" },
+        { "id": "g2", "type": "choice", "prompt": "Don't call at 8 — I ___ dinner.", "options": ["'ll be having", "'ll have had", "have"], "answer": "'ll be having" },
+        { "id": "g3", "type": "choice", "prompt": "By the time we ___, the meeting will have ended.", "options": ["arrive", "will arrive", "will have arrived"], "answer": "arrive" },
+        { "id": "g4", "type": "choice", "prompt": "In ten years' time, we ___ on Mars. What do you think?", "options": ["will be living", "will have lived", "are living"], "answer": "will be living" },
+        { "id": "g5", "type": "gap", "prompt": "By next June, I'll have been ___ here for ten years. (work)", "answer": "working" },
+        { "id": "g6", "type": "choice", "prompt": "We won't have finished the project ___ Friday.", "options": ["by", "until", "till"], "answer": "by" },
+        { "id": "g7", "type": "order", "words": ["will", "By 2030", ",", "the city", "have banned", "diesel cars"], "answer": "By 2030 , the city will have banned diesel cars", "ru": "К 2030 году город запретит дизельные машины" },
+        { "id": "g8", "type": "choice", "prompt": "Какое значение у «Will you be using the printer?»", "options": ["Нейтральное уточнение планов", "Приказ", "Прошедшее действие"], "answer": "Нейтральное уточнение планов" }
+      ]
+    },
+    {
+      "id": "b2-u06-vocabulary-environment",
+      "level": "B2",
+      "unit": 6,
+      "section": "vocabulary",
+      "title": "Carbon footprint, renewable energy and greenwashing",
+      "titleRu": "Экология: проблемы и решения",
+      "situation": "Вы читаете новости о климате и обсуждаете решения",
+      "explanation": "### Проблемы\n- **climate change / global warming**\n- **greenhouse gases**, **carbon emissions** — выбросы\n- **deforestation** — вырубка лесов\n- **extinction** — вымирание; **endangered species** — вымирающие виды\n- **drought** /draʊt/ — засуха; **flood**; **heatwave** — жара\n- **landfill** — свалка; **single-use plastic**\n\n### Решения\n- **renewable energy** — возобновляемая энергия: solar, wind\n- **fossil fuels** — ископаемое топливо\n- **reduce your carbon footprint** — сократить углеродный след\n- **sustainable** — устойчивый, экологичный\n- **recycle / reuse / repair**\n- **phase out** — постепенно отказаться\n- **carbon neutral** — углеродно-нейтральный\n\n### Критика\n- **greenwashing** — «зелёный» маркетинг без реальных дел\n- **a drop in the ocean** — капля в море\n- **tipping point** — точка невозврата",
+      "examples": [
+        "The government plans to phase out coal power stations by 2035.",
+        "Flying less is one of the easiest ways to reduce your carbon footprint.",
+        "Calling a plastic bottle «eco-friendly» because the label is green is classic greenwashing.",
+        "Individual recycling is a drop in the ocean compared to industrial emissions."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Засуха —…", "options": ["drought", "draught", "flood"], "answer": "drought" },
+        { "id": "v2", "type": "choice", "prompt": "Ложная «зелёная» реклама —…", "options": ["greenwashing", "green marketing", "eco-cleaning"], "answer": "greenwashing" },
+        { "id": "v3", "type": "gap", "prompt": "We need to phase ___ fossil fuels.", "answer": "out" },
+        { "id": "v4", "type": "choice", "prompt": "Solar and wind power are ___ energy sources.", "options": ["renewable", "renewed", "recyclable"], "answer": "renewable" },
+        { "id": "v5", "type": "gap", "prompt": "How can I reduce my carbon ___? (след)", "answer": "footprint" },
+        { "id": "v6", "type": "choice", "prompt": "Капля в море —…", "options": ["a drop in the ocean", "a drop in the sea water", "a rain in the ocean"], "answer": "a drop in the ocean" }
+      ],
+      "vocab": [
+        { "word": "carbon emissions", "ipa": "/ˌkɑːbən iˈmɪʃənz/", "ru": "выбросы углерода", "level": "B2", "tags": ["environment"], "example": "Carbon emissions fell last year." },
+        { "word": "greenhouse gas", "ipa": "/ˈɡriːnhaʊs ɡæs/", "ru": "парниковый газ", "level": "B2", "tags": ["environment"], "example": "Methane is a powerful greenhouse gas." },
+        { "word": "deforestation", "ipa": "/diːˌfɒrɪˈsteɪʃən/", "ru": "вырубка лесов", "level": "B2", "tags": ["environment"], "example": "Deforestation threatens many species." },
+        { "word": "extinction", "ipa": "/ɪkˈstɪŋkʃən/", "ru": "вымирание", "level": "B2", "tags": ["environment"], "example": "Tigers are close to extinction in the wild." },
+        { "word": "endangered", "ipa": "/ɪnˈdeɪndʒəd/", "ru": "вымирающий", "level": "B2", "tags": ["environment"], "example": "an endangered species" },
+        { "word": "drought", "ipa": "/draʊt/", "ru": "засуха", "level": "B2", "tags": ["environment"], "example": "The drought destroyed the harvest." },
+        { "word": "heatwave", "ipa": "/ˈhiːtweɪv/", "ru": "сильная жара", "level": "B2", "tags": ["environment"], "example": "Europe had a record heatwave." },
+        { "word": "landfill", "ipa": "/ˈlændfɪl/", "ru": "свалка", "level": "B2", "tags": ["environment"], "example": "Most plastic ends up in landfill." },
+        { "word": "renewable", "ipa": "/rɪˈnjuːəbəl/", "ru": "возобновляемый", "level": "B2", "tags": ["environment"], "example": "renewable energy sources" },
+        { "word": "fossil fuels", "ipa": "/ˈfɒsəl ˌfjuːəlz/", "ru": "ископаемое топливо", "level": "B2", "tags": ["environment"], "example": "We still depend on fossil fuels." },
+        { "word": "carbon footprint", "ipa": "/ˌkɑːbən ˈfʊtprɪnt/", "ru": "углеродный след", "level": "B2", "tags": ["environment"], "example": "Reduce your carbon footprint." },
+        { "word": "sustainable", "ipa": "/səˈsteɪnəbəl/", "ru": "устойчивый, экологичный", "level": "B2", "tags": ["environment"], "example": "sustainable fashion" },
+        { "word": "phase out", "ipa": "/ˌfeɪz ˈaʊt/", "ru": "постепенно отказаться", "level": "B2", "tags": ["environment"], "example": "Plastic bags are being phased out." },
+        { "word": "greenwashing", "ipa": "/ˈɡriːnwɒʃɪŋ/", "ru": "«гринвошинг»", "level": "B2", "tags": ["environment"], "example": "That ad is pure greenwashing." },
+        { "word": "tipping point", "ipa": "/ˈtɪpɪŋ pɔɪnt/", "ru": "точка невозврата, переломный момент", "level": "B2", "tags": ["environment"], "example": "We may be close to a tipping point." },
+        { "word": "a drop in the ocean", "ipa": "/ə ˌdrɒp ɪn ði ˈəʊʃən/", "ru": "капля в море", "level": "B2", "tags": ["idioms"], "example": "My donation is a drop in the ocean." }
+      ]
+    },
+    {
+      "id": "b2-u06-phonetics-chunking",
+      "level": "B2",
+      "unit": 6,
+      "section": "phonetics",
+      "title": "Chunking: speaking in thought groups",
+      "titleRu": "Смысловые группы и паузы",
+      "situation": "Вы делаете презентацию или выступаете, и вас должно быть легко слушать",
+      "explanation": "Носители говорят **смысловыми группами** (chunks) по 3–7 слов, с короткими паузами между ними. В каждой группе есть **одно главное ударение** — обычно на последнем смысловом слове.\n\n### Пример\n*By 2050 | the world's population | will have reached | nearly ten BILlion.*\n\n### Где делать паузы\n- После вводных слов: **However** | …\n- Перед и после вставок: The plan, | **which costs millions**, | was approved.\n- Между подлежащим (если длинное) и сказуемым\n- Перед **that / which / because** в длинных предложениях\n\n### Где НЕ делать паузы\n- Внутри устойчивых сочетаний: carbon | footprint ✗\n- Между артиклем и существительным: the | planet ✗\n\n### Почему это важно\nБез пауз речь звучит как поток; с паузами в неправильных местах — как чтение по слогам. Правильные паузы делают даже простой английский звучащим **уверенно**.",
+      "examples": [
+        "Renewable energy | is now cheaper | than coal | in most countries.",
+        "If we don't act now, | our children | will pay the price.",
+        "The report, | which was published yesterday, | is alarming."
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Где пауза лучше?", "options": ["The report, | which was published yesterday, | is alarming.", "The | report which | was published | yesterday is alarming.", "The report which was | published yesterday is | alarming."], "answer": "The report, | which was published yesterday, | is alarming." },
+        { "id": "p2", "type": "choice", "prompt": "Где обычно главное ударение в смысловой группе?", "options": ["На последнем смысловом слове", "На первом слове", "На артикле"], "answer": "На последнем смысловом слове" },
+        { "id": "p3", "type": "choice", "prompt": "Где НЕЛЬЗЯ делать паузу?", "options": ["Между carbon и footprint", "После However", "Перед which в длинной вставке"], "answer": "Между carbon и footprint" },
+        { "id": "p4", "type": "listen", "audio": "If we don't act now, our children will pay the price.", "prompt": "Что вы услышали?", "options": ["If we don't act now, our children will pay the price.", "If we don't act, now our children pay the price.", "We don't act now, our children paid the price."], "answer": "If we don't act now, our children will pay the price." },
+        { "id": "p5", "type": "listen", "audio": "By 2050, the world's population will have reached nearly ten billion.", "prompt": "Какое число?", "options": ["Почти 10 миллиардов", "Почти 10 миллионов", "Ровно 2050 миллионов"], "answer": "Почти 10 миллиардов" },
+        { "id": "p6", "type": "choice", "prompt": "Сколько слов обычно в смысловой группе?", "options": ["3–7", "1–2", "10–15"], "answer": "3–7" }
+      ]
+    },
+    {
+      "id": "b2-u06-spelling-colons-semicolons",
+      "level": "B2",
+      "unit": 6,
+      "section": "spelling",
+      "title": "Colons and semicolons",
+      "titleRu": "Двоеточие и точка с запятой",
+      "situation": "Вы пишете эссе или отчёт и хотите связывать мысли точнее",
+      "explanation": "### Двоеточие (:) — «а именно»\nПосле **полного предложения**, перед пояснением или списком:\n- There is only one solution**:** we must cut emissions.\n- Three countries signed the agreement**:** Norway, Chile and Kenya.\n- ✗ The countries are**:** Norway, Chile… — после неполного предложения (глагол без дополнения) двоеточие не ставится.\n- После двоеточия в британском — обычно **маленькая буква**.\n\n### Точка с запятой (;) — между двумя связанными предложениями\nКаждая часть могла бы стоять отдельно, но мысли тесно связаны:\n- Coal is cheap**;** its real cost, however, is enormous.\n- Часто перед **however, therefore, as a result**: Prices fell**;** therefore, demand grew.\n- В сложных списках, где внутри пунктов уже есть запятые: Oslo, Norway**;** Lima, Peru**;** and Nairobi, Kenya.\n\n### Отличие от русского\nВ русском двоеточие ставится и после неполной части («Выделяют: …»). В английском — только после грамматически законченного предложения.",
+      "examples": [
+        "The report makes one thing clear: the next ten years are crucial.",
+        "Solar power is cheap; wind power is even cheaper.",
+        "Emissions rose; as a result, temperatures continued to climb."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно?", "options": ["There is one problem: money.", "There is one problem; money.", "There is: one problem money."], "answer": "There is one problem: money." },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["Prices rose; however, demand stayed high.", "Prices rose, however demand stayed high.", "Prices rose: however; demand stayed high."], "answer": "Prices rose; however, demand stayed high." },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["The main sources are coal, oil and gas.", "The main sources are: coal, oil and gas.", "The main sources are; coal, oil and gas."], "answer": "The main sources are coal, oil and gas." },
+        { "id": "s4", "type": "choice", "prompt": "Что соединяет точка с запятой?", "options": ["Два связанных полных предложения", "Подлежащее и сказуемое", "Список из простых слов"], "answer": "Два связанных полных предложения" },
+        { "id": "s5", "type": "dictation", "text": "There is only one solution: we must act now.", "hint": "Двоеточие после полного предложения" },
+        { "id": "s6", "type": "dictation", "text": "Coal is cheap; its real cost is enormous.", "hint": "Точка с запятой между связанными предложениями" }
+      ]
+    },
+    {
+      "id": "b2-u06-reading-future-cities",
+      "level": "B2",
+      "unit": 6,
+      "section": "reading",
+      "title": "A day in the life, 2045",
+      "titleRu": "Один день из жизни в 2045 году",
+      "situation": "Футурологическая статья, основанная на реальных прогнозах",
+      "explanation": "Текст написан как сценарий будущего. Отличайте то, что автор подаёт как вероятное, от того, в чём он сомневается. Обратите внимание на Future Continuous и Future Perfect.",
+      "text": "It is a weekday morning in 2045, and Lina, a 34-year-old architect, is not driving to work. Neither is anyone else on her street: the city centre will have been closed to private cars for almost a decade by then. Instead, she will be cycling along a covered bike lane, or, on rainy days, riding a driverless electric shuttle that arrives within three minutes of being called on her phone.\n\nHer flat, built in the 2030s, will be generating more energy than it uses. Solar panels cover the roof and walls; a heat pump replaced the gas boiler years ago. Any surplus electricity is sold automatically to the neighbours, and her monthly energy bill is close to zero.\n\nLunch, too, will look different. Experts predict that by 2045 a significant share of the meat we eat will have been grown in laboratories rather than on farms, and that it will cost less than the «real» thing. Lina, who stopped eating beef in her twenties, will probably not notice the difference.\n\nThis optimistic picture is not science fiction: almost every technology in it already exists. The question is whether it will be available to everyone. Critics point out that a green city for the wealthy could easily sit next to poor neighbourhoods still choking on traffic fumes; indeed, some argue that the costs of the transition will fall hardest on those least able to pay.\n\nThere is also a less comfortable possibility. If emissions are not cut quickly enough, Lina's city may by then be dealing with summer heatwaves that make cycling dangerous for weeks at a time, and with floods that its 2020s infrastructure was never designed for.\n\nWhich version of 2045 we get will not be decided by technology. It will depend on the choices that governments, companies and ordinary people make in the next ten years — choices that, by the time Lina is cycling to work, we will already have made.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "How will Lina get to work on rainy days?", "options": ["By driverless electric shuttle", "By private car", "By metro"], "answer": "By driverless electric shuttle" },
+        { "id": "r2", "type": "choice", "prompt": "What is special about her flat?", "options": ["It generates more energy than it uses.", "It is very large.", "It is in the countryside."], "answer": "It generates more energy than it uses." },
+        { "id": "r3", "type": "choice", "prompt": "What do experts predict about meat?", "options": ["Much of it will be grown in laboratories.", "Meat will be banned.", "Meat will become very expensive."], "answer": "Much of it will be grown in laboratories." },
+        { "id": "r4", "type": "choice", "prompt": "What is the critics' main concern?", "options": ["Green cities may be only for the wealthy.", "The technology doesn't exist.", "People don't want to cycle."], "answer": "Green cities may be only for the wealthy." },
+        { "id": "r5", "type": "choice", "prompt": "What could happen if emissions aren't cut quickly?", "options": ["Heatwaves and floods", "Cheaper energy", "More cars in the centre"], "answer": "Heatwaves and floods" },
+        { "id": "r6", "type": "choice", "prompt": "According to the author, what will decide which future we get?", "options": ["Choices made in the next ten years", "New technology", "Lina's generation"], "answer": "Choices made in the next ten years" }
+      ]
+    },
+    {
+      "id": "b2-u06-listening-council",
+      "level": "B2",
+      "unit": 6,
+      "section": "listening",
+      "title": "A town meeting: the car-free centre",
+      "titleRu": "Собрание жителей: центр без машин",
+      "situation": "Представитель мэрии отвечает на вопросы жителей о закрытии центра для машин",
+      "explanation": "Слушайте сроки (by…, from…), аргументы за и против и опасения жителей. Обратите внимание на паузы между смысловыми группами в официальной речи.",
+      "dialogue": [
+        { "speaker": "Official", "text": "Thank you all for coming. As you know, from next March, private cars will no longer be allowed in the historic centre. By the end of the year, we will have built two new park-and-ride car parks and added fifteen electric bus routes." },
+        { "speaker": "Shop owner", "text": "I run a bakery on the main square. If customers can't drive in, I'll be losing half my business. Who's going to pay for that?" },
+        { "speaker": "Official", "text": "That's a fair concern. In cities that have done this, footfall in shops actually increased by around ten per cent after the first year, because people walk past more shops. But we will be offering reduced rents for six months to businesses that are affected." },
+        { "speaker": "Resident", "text": "And what about people with disabilities? My mother can't walk far." },
+        { "speaker": "Official", "text": "Residents, taxis, delivery vehicles and people with disability permits will all be exempt. Nobody who genuinely needs a car will be excluded." },
+        { "speaker": "Student", "text": "Honestly, I think you're not going far enough. Air pollution in the centre is twice the safe limit. Why not start this year?" },
+        { "speaker": "Official", "text": "Believe me, many of us would like to. But by the time we're ready in March, the buses and car parks will have been tested properly. If we rushed it, we'd lose public support." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "When will private cars be banned from the centre?", "options": ["From next March", "From this summer", "By the end of the year"], "answer": "From next March" },
+        { "id": "l2", "type": "gap", "prompt": "The city will add ___ electric bus routes.", "answer": ["fifteen", "15"] },
+        { "id": "l3", "type": "choice", "prompt": "What will affected businesses get?", "options": ["Reduced rents for six months", "Free parking", "A tax refund"], "answer": "Reduced rents for six months" },
+        { "id": "l4", "type": "choice", "prompt": "Who will be exempt from the ban?", "options": ["Residents, taxis, deliveries and disability permit holders", "Only taxis", "Nobody"], "answer": "Residents, taxis, deliveries and disability permit holders" },
+        { "id": "l5", "type": "choice", "prompt": "What does the student think?", "options": ["The plan doesn't go far enough.", "The plan is too strict.", "Buses are too expensive."], "answer": "The plan doesn't go far enough." }
+      ]
+    },
+    {
+      "id": "b2-u06-writing-proposal",
+      "level": "B2",
+      "unit": 6,
+      "section": "writing",
+      "title": "A proposal: making our office greener",
+      "titleRu": "Предложение: как сделать офис экологичнее",
+      "situation": "Вы пишете предложение руководству или учебное задание B2",
+      "explanation": "**Proposal** похож на отчёт, но смотрит **в будущее**: что предлагаете, сколько стоит, какой будет результат.\n\n### Структура (220–260 слов)\n- **Title**\n- **Introduction / Purpose**: *The purpose of this proposal is to suggest…*\n- **Current situation**: коротко, с цифрами\n- **Proposals** (2–3, с подзаголовками или списком): что сделать и почему\n- **Expected results**: Future Perfect / Continuous: *By the end of the year, we will have reduced…*\n- **Conclusion**: *I strongly recommend that…*\n\n### Язык\n- *I would suggest / propose that… / One option would be to…*\n- *This would result in / lead to…*\n- *It is estimated that…*\n- Двоеточие перед списком предложений, точка с запятой для связанных мыслей.",
+      "examples": [
+        "The purpose of this proposal is to suggest ways of reducing the office's energy consumption.",
+        "I would propose that all lights be switched to motion sensors.",
+        "By the end of next year, we will have cut our energy bills by an estimated 25%."
+      ],
+      "task": {
+        "prompt": "Напишите предложение (220–260 слов) руководству своей компании, университета или жилого дома о том, как сделать его экологичнее. Укажите текущую ситуацию, 2–3 меры и ожидаемый результат к определённой дате.",
+        "checklist": [
+          "Структура: Purpose, Current situation, Proposals, Expected results",
+          "Минимум два Future Perfect / Future Continuous",
+          "Минимум пять слов из урока",
+          "Хотя бы одно двоеточие и одна точка с запятой — правильно",
+          "Цифры и сроки"
+        ],
+        "model": "PROPOSAL: A GREENER OFFICE\n\nPurpose\nThe purpose of this proposal is to suggest practical ways of reducing our office's carbon footprint without affecting productivity.\n\nCurrent situation\nAt present, the office uses approximately 120,000 kWh of electricity a year, almost all of it from fossil fuels. Lights and air conditioning are often left on overnight; in addition, around 40 kg of single-use plastic ends up in landfill every month.\n\nProposals\nI would propose three measures:\n1. Switching to a renewable energy supplier. Several suppliers offer 100% wind and solar power at a price only 5% higher than our current contract.\n2. Installing motion sensors and timers. Lights and air conditioning would switch off automatically when rooms are empty.\n3. Phasing out single-use plastic. Every employee would receive a reusable bottle and cup, and the kitchen would stop buying plastic cutlery.\n\nExpected results\nIt is estimated that the sensors alone would cut electricity use by 20%, which means the investment would pay for itself within two years. By the end of next year, we will have made the office almost carbon neutral, and we will be sending virtually no plastic to landfill.\n\nConclusion\nThese measures are relatively cheap and easy to introduce; moreover, they would show clients and employees that our commitment to sustainability is real rather than greenwashing. I strongly recommend that the first two measures be introduced from January."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как начать proposal?", "options": ["The purpose of this proposal is to…", "Hello, I have some ideas…", "Once upon a time…"], "answer": "The purpose of this proposal is to…" },
+        { "id": "w2", "type": "gap", "prompt": "This would ___ in lower energy bills. (привело бы)", "answer": "result" },
+        { "id": "w3", "type": "order", "words": ["will have", "By 2027", ",", "we", "cut emissions", "by half"], "answer": "By 2027 , we will have cut emissions by half", "ru": "К 2027 году мы вдвое сократим выбросы" },
+        { "id": "w4", "type": "choice", "prompt": "Как правильно?", "options": ["I propose three measures: sensors, timers and solar panels.", "I propose: three measures sensors, timers and solar panels.", "I propose three measures; sensors, timers and solar panels."], "answer": "I propose three measures: sensors, timers and solar panels." }
+      ]
+    },
+    {
+      "id": "b2-u06-speaking-predictions",
+      "level": "B2",
+      "unit": 6,
+      "section": "speaking",
+      "title": "Make predictions and discuss solutions",
+      "titleRu": "Прогнозы и решения",
+      "situation": "Дискуссия: «What will the world look like in 2050?»",
+      "explanation": "### Уверенность прогноза\n- **I'm convinced that… / There's no doubt that…** — уверен\n- **It's likely / unlikely that… / Chances are that…** — вероятно\n- **I doubt that… / I can't see… happening** — сомневаюсь\n- **There's a real risk that…**\n\n### Предложить решение\n- **What we really need is…**\n- **The most effective thing would be to…**\n- **Rather than…, we should…**\n- **It's not enough to…; we also have to…**\n\n### Реалистичный тон\n- **I'm cautiously optimistic.** — Я сдержанно оптимистичен.\n- **It's easier said than done.** — Легче сказать, чем сделать.\n- **On a personal level, I've started…**",
+      "examples": [
+        "Chances are that by 2050 most cars will be electric.",
+        "I can't see air travel disappearing completely, though.",
+        "Rather than blaming individuals, we should focus on the biggest polluters.",
+        "Cutting meat completely is easier said than done."
+      ],
+      "task": {
+        "prompt": "Запишите ответ (около 2 минут): «What will your city or country look like in 2050? What needs to change to get there?» Сделайте 2–3 прогноза разной степени уверенности, предложите решение и расскажите, что делаете лично вы.",
+        "checklist": [
+          "Минимум два Future Perfect или Future Continuous",
+          "Разные степени уверенности: likely / I doubt / I'm convinced",
+          "Предложение решения: Rather than…, we should…",
+          "Паузы между смысловыми группами, не в середине устойчивых сочетаний",
+          "Личный уровень: On a personal level, I've…"
+        ],
+        "seconds": 120,
+        "model": "I'm cautiously optimistic about 2050. Chances are that by then, my city will have replaced most of its old buses with electric ones — that's already happening. I'm also convinced that people will be working from home much more, so there'll be less traffic in the mornings.\n\nWhat I doubt is that we'll have phased out fossil fuels completely. Heating in our winters is a huge challenge, and switching every building to heat pumps is easier said than done.\n\nThere's also a real risk that summers will be much hotter. So rather than just talking about cars, we should be planting far more trees and creating green spaces — they make a city cooler and healthier.\n\nOn a personal level, I've stopped flying for short trips; I take the train instead. I know it's a drop in the ocean, but if millions of people make small changes, it adds up."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["are", "Chances", "that", "cars", "will be electric"], "answer": "Chances are that cars will be electric", "ru": "Скорее всего, машины будут электрическими" },
+        { "id": "sp2", "type": "choice", "prompt": "«Легче сказать, чем сделать» —…", "options": ["It's easier said than done.", "It's easy to say, hard to do it.", "Saying is easier doing."], "answer": "It's easier said than done." },
+        { "id": "sp3", "type": "choice", "prompt": "Как выразить сомнение?", "options": ["I can't see that happening.", "I'm convinced that it'll happen.", "There's no doubt it'll happen."], "answer": "I can't see that happening." },
+        { "id": "sp4", "type": "choice", "prompt": "___ blaming people, we should change the system.", "options": ["Rather than", "Instead", "Better than"], "answer": "Rather than" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "By 2040, the government ___ all coal plants.", "options": ["will have closed", "will be closing", "closes"], "answer": "will have closed" },
+    { "id": "t2", "type": "choice", "prompt": "This time tomorrow, I ___ over the Atlantic.", "options": ["'ll be flying", "'ll have flown", "fly"], "answer": "'ll be flying" },
+    { "id": "t3", "type": "choice", "prompt": "By the time you ___ this, I'll have left.", "options": ["read", "will read", "will have read"], "answer": "read" },
+    { "id": "t4", "type": "gap", "prompt": "By May, I'll have been ___ English for two years. (study)", "answer": "studying" },
+    { "id": "t5", "type": "choice", "prompt": "Засуха —…", "options": ["drought", "draught", "flood"], "answer": "drought" },
+    { "id": "t6", "type": "gap", "prompt": "Plastic bags are being phased ___.", "answer": "out" },
+    { "id": "t7", "type": "choice", "prompt": "Solar energy is ___.", "options": ["renewable", "fossil", "recyclable"], "answer": "renewable" },
+    { "id": "t8", "type": "choice", "prompt": "Как правильно?", "options": ["There is one answer: renewables.", "There is one answer; renewables.", "There is: one answer renewables."], "answer": "There is one answer: renewables." },
+    { "id": "t9", "type": "choice", "prompt": "Где НЕЛЬЗЯ делать паузу?", "options": ["Между fossil и fuels", "После However", "Перед which-вставкой"], "answer": "Между fossil и fuels" },
+    { "id": "t10", "type": "dictation", "text": "By 2050, sea levels will have risen." },
+    { "id": "t11", "type": "order", "words": ["easier said", "It's", "than done"], "answer": "It's easier said than done" },
+    { "id": "t12", "type": "choice", "prompt": "Prices fell; ___, demand grew.", "options": ["therefore", "because", "although"], "answer": "therefore" }
+  ]
+}

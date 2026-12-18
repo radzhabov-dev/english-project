@@ -1,0 +1,255 @@
+{
+  "level": "A2",
+  "unit": 5,
+  "title": "Home and flat",
+  "titleRu": "Дом и квартира",
+  "goal": "Описать своё жильё, найти и снять квартиру, договориться с хозяином о ремонте и рассказать, что уже сделано по дому.",
+  "lessons": [
+    {
+      "id": "a2-u05-grammar-just-already-yet",
+      "level": "A2",
+      "unit": 5,
+      "section": "grammar",
+      "title": "Present Perfect: just, already, yet",
+      "titleRu": "Present Perfect: just / already / yet",
+      "situation": "Вы переезжаете, и сосед спрашивает, как продвигается дело",
+      "explanation": "Present Perfect связывает прошлое с **настоящим**: важен результат сейчас.\n\n### just — только что\n- I've **just** painted the kitchen. — Я только что покрасил кухню (краска ещё сохнет).\n- Стоит между have и глаголом.\n\n### already — уже (раньше, чем ожидали)\n- We've **already** bought a new sofa.\n- Тоже между have и глаголом.\n\n### yet — уже? / ещё не\n- В вопросах: Have you unpacked **yet**? — Ты уже распаковался?\n- В отрицаниях: I haven't found a flat **yet**. — Я ещё не нашёл квартиру.\n- Стоит **в конце** предложения.\n\n### Сравните с Past Simple\n- I've **lost** my keys. — Ключей нет сейчас (результат важен).\n- I **lost** my keys yesterday, but I found them. — История в прошлом.\n\nНе используйте Present Perfect со словами **yesterday, last week, in 2020, ago**.",
+      "examples": [
+        "I've just moved into a new flat.",
+        "We've already painted the bedroom, but we haven't finished the kitchen yet.",
+        "Has the landlord fixed the shower yet? — No, not yet.",
+        "Oh no, I've broken a glass!"
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "Have you found a flat ___?", "options": ["yet", "already", "just"], "answer": "yet" },
+        { "id": "g2", "type": "choice", "prompt": "I haven't cleaned the bathroom ___.", "options": ["yet", "already", "just"], "answer": "yet" },
+        { "id": "g3", "type": "choice", "prompt": "Don't cook! I've ___ ordered a pizza.", "options": ["already", "yet", "ever"], "answer": "already" },
+        { "id": "g4", "type": "gap", "prompt": "She has ___ left — she was here a minute ago. (только что)", "answer": "just" },
+        { "id": "g5", "type": "choice", "prompt": "We ___ the house two years ago.", "options": ["bought", "have bought", "have just bought"], "answer": "bought", "explain": "ago — только Past Simple." },
+        { "id": "g6", "type": "gap", "prompt": "Has he ___ the rent yet? (pay)", "answer": "paid" },
+        { "id": "g7", "type": "order", "words": ["just", "I've", "moved", "a new flat", "into"], "answer": "I've just moved into a new flat", "ru": "Я только что переехал в новую квартиру" },
+        { "id": "g8", "type": "choice", "prompt": "Где ошибка?", "options": ["I've painted the room yesterday.", "I painted the room yesterday.", "I've just painted the room."], "answer": "I've painted the room yesterday." }
+      ]
+    },
+    {
+      "id": "a2-u05-vocabulary-home",
+      "level": "A2",
+      "unit": 5,
+      "section": "vocabulary",
+      "title": "Rooms, furniture and renting",
+      "titleRu": "Комнаты, мебель, аренда",
+      "situation": "Вы ищете квартиру и обставляете её",
+      "explanation": "### Комнаты\n**living room** — гостиная, **bedroom, kitchen, bathroom, hall** — прихожая, **balcony**, **storage room** — кладовка\n\n### Мебель и техника\n- **sofa, armchair** — кресло, **wardrobe** — шкаф для одежды, **shelf / shelves** — полка\n- **fridge, washing machine, dishwasher** — посудомойка, **cooker** (амер. stove) — плита\n- **furnished / unfurnished** — с мебелью / без мебели\n\n### Аренда\n- **rent** — арендная плата; снимать: We **rent** a flat.\n- **landlord / landlady** — хозяин / хозяйка, **tenant** — жилец\n- **bills** — коммунальные платежи: Are bills **included**?\n- **move in / move out** — въехать / съехать\n- **neighbour** — сосед, **neighbourhood** — район\n\n### Проблемы\nThe tap **is dripping** — течёт кран, the heating **doesn't work** — не работает отопление, **is broken** — сломан.",
+      "examples": [
+        "It's a furnished two-bedroom flat with a big balcony.",
+        "The rent is 600 euros a month, bills included.",
+        "We're moving in on Saturday.",
+        "The washing machine is broken again."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Квартира, где уже есть мебель, — это…", "options": ["furnished", "furniture", "unfurnished"], "answer": "furnished" },
+        { "id": "v2", "type": "gap", "prompt": "We pay ___ to the landlord every month. (арендная плата)", "answer": "rent" },
+        { "id": "v3", "type": "choice", "prompt": "Где хранят одежду?", "options": ["in the wardrobe", "in the fridge", "in the dishwasher"], "answer": "in the wardrobe" },
+        { "id": "v4", "type": "gap", "prompt": "We're moving ___ next week. (въезжаем)", "answer": "in" },
+        { "id": "v5", "type": "choice", "prompt": "Человек, который снимает жильё, — это…", "options": ["a tenant", "a landlord", "a neighbour"], "answer": "a tenant" },
+        { "id": "v6", "type": "choice", "prompt": "Are ___ included? (коммунальные)", "options": ["bills", "checks", "taxes of house"], "answer": "bills" }
+      ],
+      "vocab": [
+        { "word": "flat", "ipa": "/flæt/", "ru": "квартира (брит.)", "level": "A2", "tags": ["home"], "example": "We live in a small flat." },
+        { "word": "rent", "ipa": "/rent/", "ru": "арендная плата; снимать", "level": "A2", "tags": ["home"], "example": "The rent is too high." },
+        { "word": "landlord", "ipa": "/ˈlændlɔːd/", "ru": "хозяин жилья", "level": "A2", "tags": ["home"], "example": "Call the landlord about the heating." },
+        { "word": "tenant", "ipa": "/ˈtenənt/", "ru": "жилец, арендатор", "level": "A2", "tags": ["home"], "example": "The previous tenant left a sofa." },
+        { "word": "bills", "ipa": "/bɪlz/", "ru": "счета, коммунальные платежи", "level": "A2", "tags": ["home"], "example": "Are bills included in the rent?" },
+        { "word": "furnished", "ipa": "/ˈfɜːnɪʃt/", "ru": "меблированный", "level": "A2", "tags": ["home"], "example": "Is the flat furnished?" },
+        { "word": "move in", "ipa": "/ˌmuːv ˈɪn/", "ru": "въезжать", "level": "A2", "tags": ["home"], "example": "When can we move in?" },
+        { "word": "neighbour", "ipa": "/ˈneɪbə/", "ru": "сосед", "level": "A2", "tags": ["home"], "example": "Our neighbours are very quiet." },
+        { "word": "living room", "ipa": "/ˈlɪvɪŋ ˌruːm/", "ru": "гостиная", "level": "A2", "tags": ["home"], "example": "The living room is sunny." },
+        { "word": "wardrobe", "ipa": "/ˈwɔːdrəʊb/", "ru": "платяной шкаф", "level": "A2", "tags": ["furniture"], "example": "There's a big wardrobe in the bedroom." },
+        { "word": "shelf", "ipa": "/ʃelf/", "ru": "полка (мн. shelves)", "level": "A2", "tags": ["furniture"], "example": "Put the books on the shelf." },
+        { "word": "armchair", "ipa": "/ˈɑːmtʃeə/", "ru": "кресло", "level": "A2", "tags": ["furniture"], "example": "My cat sleeps in the armchair." },
+        { "word": "fridge", "ipa": "/frɪdʒ/", "ru": "холодильник", "level": "A2", "tags": ["appliances"], "example": "There's milk in the fridge." },
+        { "word": "washing machine", "ipa": "/ˈwɒʃɪŋ məˌʃiːn/", "ru": "стиральная машина", "level": "A2", "tags": ["appliances"], "example": "The washing machine is broken." },
+        { "word": "heating", "ipa": "/ˈhiːtɪŋ/", "ru": "отопление", "level": "A2", "tags": ["home"], "example": "The heating doesn't work." },
+        { "word": "yet", "ipa": "/jet/", "ru": "уже (в вопросе); ещё (в отрицании)", "level": "A2", "tags": ["grammar"], "example": "Have you unpacked yet?" }
+      ]
+    },
+    {
+      "id": "a2-u05-phonetics-ae-e",
+      "level": "A2",
+      "unit": 5,
+      "section": "phonetics",
+      "title": "Flat, bed, cup: /æ/, /e/ and /ʌ/",
+      "titleRu": "Звуки /æ/, /e/ и /ʌ/",
+      "situation": "Вы говорите flat, bed и cupboard — и не хотите, чтобы bad звучало как bed",
+      "explanation": "Для русского уха все три звука похожи на «э» или «а», но для англичан это разные слова.\n\n### /æ/ — широкий рот\n- Откройте рот широко, как для «а», но скажите «э»: **flat, bag, bad, man, cat, lamp**.\n\n### /e/ — как русское «э»\n- **bed, pen, desk, shelf, rent**\n\n### /ʌ/ — короткое «а» без напряжения\n- **cup, rug, cupboard** /ˈkʌbəd/, **mum, sun, brother**\n- p в cupboard не читается!\n\n### Пары\n- **bad** /bæd/ — **bed** /bed/ — **bud** /bʌd/\n- **man** — **men**\n- **cat** — **cut**",
+      "examples": [
+        "My flat has a bed, a desk and a lamp.",
+        "The cups are in the cupboard.",
+        "That man has a bad back."
+      ],
+      "minimalPairs": [
+        { "a": "bad", "b": "bed", "ipaA": "/bæd/", "ipaB": "/bed/" },
+        { "a": "man", "b": "men", "ipaA": "/mæn/", "ipaB": "/men/" },
+        { "a": "cat", "b": "cut", "ipaA": "/kæt/", "ipaB": "/kʌt/" },
+        { "a": "bag", "b": "bug", "ipaA": "/bæɡ/", "ipaB": "/bʌɡ/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "listen", "audio": "bed", "prompt": "Какое слово вы услышали?", "options": ["bad", "bed"], "answer": "bed" },
+        { "id": "p2", "type": "listen", "audio": "men", "prompt": "Какое слово вы услышали?", "options": ["man", "men"], "answer": "men" },
+        { "id": "p3", "type": "listen", "audio": "cut", "prompt": "Какое слово вы услышали?", "options": ["cat", "cut"], "answer": "cut" },
+        { "id": "p4", "type": "choice", "prompt": "Какая буква не читается в «cupboard»?", "options": ["p", "b", "d"], "answer": "p" },
+        { "id": "p5", "type": "choice", "prompt": "В каком слове звук /æ/?", "options": ["flat", "bed", "cup"], "answer": "flat" },
+        { "id": "p6", "type": "listen", "audio": "The bag is under the bed.", "prompt": "Что вы услышали?", "options": ["The bag is under the bed.", "The bug is under the bed.", "The bag is under the bad."], "answer": "The bag is under the bed." }
+      ]
+    },
+    {
+      "id": "a2-u05-spelling-ful-less",
+      "level": "A2",
+      "unit": 5,
+      "section": "spelling",
+      "title": "Useful or useless? -ful and -less",
+      "titleRu": "Суффиксы -ful и -less",
+      "situation": "Вы описываете квартиру в объявлении",
+      "explanation": "### -ful — «полный чего-то»\n- use → use**ful** (полезный), care → care**ful** (аккуратный), peace → peace**ful** (спокойный), colour → colour**ful** (яркий)\n- Всегда **одна l**: beautiful, helpful, wonderful.\n\n### -less — «без чего-то»\n- use → use**less** (бесполезный), care → care**less** (небрежный), home → home**less** (бездомный), end → end**less** (бесконечный)\n\n### Согласная + y → i\n- beauty → beaut**i**ful, plenty → plent**i**ful\n\n### Наречия\n- careful → careful**ly** (тогда две l!): Drive careful**ly**.",
+      "examples": [
+        "It's a peaceful neighbourhood with helpful neighbours.",
+        "This old cooker is useless.",
+        "Please carry the mirror carefully."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно?", "options": ["useful", "usefull", "usfull"], "answer": "useful" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["beautiful", "beautyful", "beautifull"], "answer": "beautiful" },
+        { "id": "s3", "type": "gap", "prompt": "This remote control doesn't work. It's ___. (бесполезный)", "answer": "useless" },
+        { "id": "s4", "type": "gap", "prompt": "careful → ___ (наречие)", "answer": "carefully" },
+        { "id": "s5", "type": "dictation", "text": "Our neighbours are very helpful.", "hint": "neighbours — британское написание" },
+        { "id": "s6", "type": "dictation", "text": "It's a peaceful area.", "hint": "peace + ful" }
+      ]
+    },
+    {
+      "id": "a2-u05-reading-ads",
+      "level": "A2",
+      "unit": 5,
+      "section": "reading",
+      "title": "Flats to rent",
+      "titleRu": "Объявления об аренде",
+      "situation": "Вы с другом выбираете квартиру по объявлениям",
+      "explanation": "Читайте выборочно: у каждого из вас есть требования, и нужно найти, какое объявление подходит. Сначала прочитайте вопросы, потом сравните три объявления.",
+      "text": "A) CITY CENTRE STUDIO — £750 a month\nModern furnished studio on the 5th floor (with a lift!). Kitchen area with a new dishwasher. Five minutes from the underground. Bills are not included. No pets. Available from 1 March.\n\nB) TWO-BEDROOM FLAT NEAR THE PARK — £980 a month, bills included\nBright, quiet flat in a peaceful neighbourhood. Large living room, a balcony with a view of the park, a washing machine. Unfurnished — bring your own furniture! Pets are welcome. 25 minutes to the centre by bus. The landlady lives downstairs and is very helpful.\n\nC) ROOM IN A SHARED HOUSE — £450 a month, bills included\nA double bedroom in a friendly house with three students. Shared kitchen, bathroom and garden. Fast Wi-Fi. The room has a desk, a wardrobe and a new bed. 15 minutes' walk from the university. Perfect for a student or a young professional. No smokers, please.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "You have a dog. Which flat can you rent?", "options": ["B", "A", "C"], "answer": "B" },
+        { "id": "r2", "type": "choice", "prompt": "Which flat is the cheapest?", "options": ["C", "A", "B"], "answer": "C" },
+        { "id": "r3", "type": "choice", "prompt": "In which flat are bills NOT included?", "options": ["A", "B", "C"], "answer": "A" },
+        { "id": "r4", "type": "choice", "prompt": "Which flat has no furniture?", "options": ["B", "A", "C"], "answer": "B" },
+        { "id": "r5", "type": "choice", "prompt": "Who lives downstairs from flat B?", "options": ["The landlady", "Three students", "Nobody"], "answer": "The landlady" },
+        { "id": "r6", "type": "choice", "prompt": "What do you share in house C?", "options": ["The kitchen, bathroom and garden", "The bedroom", "Only the garden"], "answer": "The kitchen, bathroom and garden" }
+      ]
+    },
+    {
+      "id": "a2-u05-listening-landlord",
+      "level": "A2",
+      "unit": 5,
+      "section": "listening",
+      "title": "Calling the landlord",
+      "titleRu": "Звонок хозяину квартиры",
+      "situation": "У жильца сломалось сразу несколько вещей",
+      "explanation": "Слушайте, какие проблемы есть в квартире, что хозяин уже сделал, а что ещё нет. Обратите внимание на just, already и yet.",
+      "dialogue": [
+        { "speaker": "Landlord", "text": "Hello, Mr Green speaking." },
+        { "speaker": "Zara", "text": "Hi, Mr Green, it's Zara from flat 3. I'm sorry to call so late, but there's a problem with the heating." },
+        { "speaker": "Landlord", "text": "Oh dear. Have you checked the boiler?" },
+        { "speaker": "Zara", "text": "Yes, I've already turned it off and on again, but the radiators are still cold." },
+        { "speaker": "Landlord", "text": "OK. I'll call the engineer first thing tomorrow. Anything else?" },
+        { "speaker": "Zara", "text": "Well, the kitchen tap is dripping too. I told you about it last week." },
+        { "speaker": "Landlord", "text": "Yes, sorry, I haven't had time to fix it yet. I'll come on Saturday morning. Is ten o'clock OK?" },
+        { "speaker": "Zara", "text": "Ten is fine. And one more thing — the new washing machine has just arrived. Thank you!" },
+        { "speaker": "Landlord", "text": "Great. Stay warm tonight, and sorry about the heating." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What's the main problem?", "options": ["The heating doesn't work.", "The washing machine is broken.", "The neighbours are noisy."], "answer": "The heating doesn't work." },
+        { "id": "l2", "type": "choice", "prompt": "What has Zara already done?", "options": ["Turned the boiler off and on", "Called the engineer", "Fixed the tap"], "answer": "Turned the boiler off and on" },
+        { "id": "l3", "type": "choice", "prompt": "When will Mr Green fix the tap?", "options": ["On Saturday at ten", "Tomorrow morning", "Tonight"], "answer": "On Saturday at ten" },
+        { "id": "l4", "type": "choice", "prompt": "What has just arrived?", "options": ["A new washing machine", "The engineer", "A new boiler"], "answer": "A new washing machine" },
+        { "id": "l5", "type": "listen", "audio": "The kitchen tap is dripping.", "prompt": "Что случилось?", "options": ["Капает кран на кухне.", "Сломался холодильник.", "Течёт крыша."], "answer": "Капает кран на кухне." }
+      ]
+    },
+    {
+      "id": "a2-u05-writing-flat",
+      "level": "A2",
+      "unit": 5,
+      "section": "writing",
+      "title": "Describe your home",
+      "titleRu": "Описание жилья",
+      "situation": "Вы сдаёте квартиру на время отпуска или описываете её другу",
+      "explanation": "### План описания\n1. Общее: тип, размер, этаж, район: **It's a bright two-bedroom flat on the 4th floor in a quiet area.**\n2. Комнаты и мебель: **There's… / There are… / It has got…**\n3. Плюсы: вид, транспорт, магазины рядом.\n4. Что сделано недавно: **We've just painted… / We've already bought…**\n5. Условия или приглашение.\n\n### Прилагательные\n**bright** — светлый, **spacious** — просторный, **cosy** — уютный, **modern**, **quiet**, **convenient** — удобный (по расположению).",
+      "examples": [
+        "It's a cosy one-bedroom flat in a quiet street near the river.",
+        "We've just bought a new sofa and we've already put up new shelves.",
+        "It's very convenient: the metro is two minutes away."
+      ],
+      "task": {
+        "prompt": "Опишите своё жильё (реальное или квартиру мечты) для объявления или для друга (80–100 слов): тип, комнаты, мебель, район, что недавно сделано.",
+        "checklist": [
+          "There is / there are",
+          "Не меньше четырёх прилагательных",
+          "just / already / yet хотя бы дважды",
+          "Слова на -ful / -less без ошибок",
+          "Есть плюсы района"
+        ],
+        "model": "Our flat is on the third floor of an old building in a peaceful part of the city. It isn't very big, but it's bright and cosy. There's a living room with a big sofa, a bedroom, a small kitchen and a balcony with a view of the hills. We've just painted the bedroom blue, and we've already bought a new wardrobe, but we haven't fixed the old kitchen tap yet. The area is very convenient: there's a market, a bakery and a park nearby, and our neighbours are really helpful."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Удобный по расположению — это…", "options": ["convenient", "comfortable", "cosy"], "answer": "convenient" },
+        { "id": "w2", "type": "gap", "prompt": "We've ___ painted the kitchen. It's still wet! (только что)", "answer": "just" },
+        { "id": "w3", "type": "order", "words": ["a", "It's", "bright", "flat", "cosy", "and"], "answer": "It's a bright and cosy flat", "ru": "Это светлая и уютная квартира" },
+        { "id": "w4", "type": "choice", "prompt": "Просторный — это…", "options": ["spacious", "special", "spicy"], "answer": "spacious" }
+      ]
+    },
+    {
+      "id": "a2-u05-speaking-viewing",
+      "level": "A2",
+      "unit": 5,
+      "section": "speaking",
+      "title": "Viewing a flat",
+      "titleRu": "Просмотр квартиры",
+      "situation": "Вы смотрите квартиру и задаёте вопросы хозяину",
+      "explanation": "### Вопросы при просмотре\n- **How much is the rent? Are bills included?**\n- **Is there a deposit? How much is it?**\n- **When can I move in?**\n- **Is it furnished?**\n- **Are pets allowed?** — Можно с животными?\n- **What's the neighbourhood like?**\n- **Has the boiler been checked recently?** (сложно — можно проще: **Is the heating OK?**)\n\n### Реакции\n- **It's lovely, but it's a bit small for us.**\n- **Can I think about it and call you tomorrow?**\n- **I'll take it!**",
+      "examples": [
+        "How much is the deposit?",
+        "Are pets allowed? I have a cat.",
+        "It's lovely, but it's a bit far from my office."
+      ],
+      "task": {
+        "prompt": "Запишите две части (до 90 секунд): 1) вы на просмотре: задайте хозяину пять вопросов и дайте вежливый ответ; 2) расскажите, что вы уже сделали и что ещё нет при переезде или ремонте (just / already / yet).",
+        "checklist": [
+          "Пять вопросов о квартире",
+          "Вежливое решение: I'll take it / Can I think about it?",
+          "just / already / yet на своих местах",
+          "Звуки /æ/ в flat и /e/ в rent различаются",
+          "Говорил(а) без долгих пауз"
+        ],
+        "seconds": 90,
+        "model": "Hello, thanks for showing me the flat. How much is the rent? And are bills included? Is there a deposit? When can I move in? And are pets allowed? I've got a small cat. It's lovely, but can I think about it and call you tomorrow?\n\nWe moved two weeks ago, and it's been crazy! We've already unpacked the kitchen and we've just put up the shelves in the living room. But we haven't bought a sofa yet, so we sit on the floor!"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["allowed", "Are", "pets", "?"], "answer": "Are pets allowed ?", "ru": "Можно с животными?" },
+        { "id": "sp2", "type": "order", "words": ["I", "When", "move in", "can", "?"], "answer": "When can I move in ?", "ru": "Когда я могу въехать?" },
+        { "id": "sp3", "type": "choice", "prompt": "Как вежливо взять паузу на решение?", "options": ["Can I think about it and call you tomorrow?", "I don't want it.", "Maybe. Bye."], "answer": "Can I think about it and call you tomorrow?" },
+        { "id": "sp4", "type": "choice", "prompt": "What's the neighbourhood ___?", "options": ["like", "as", "how"], "answer": "like" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "Have you paid the rent ___?", "options": ["yet", "already", "just"], "answer": "yet" },
+    { "id": "t2", "type": "choice", "prompt": "I've ___ finished. Look, the paint is still wet.", "options": ["just", "yet", "ever"], "answer": "just" },
+    { "id": "t3", "type": "choice", "prompt": "We ___ here in 2021.", "options": ["moved", "have moved", "have just moved"], "answer": "moved" },
+    { "id": "t4", "type": "gap", "prompt": "I haven't unpacked ___. (ещё)", "answer": "yet" },
+    { "id": "t5", "type": "choice", "prompt": "Хозяин квартиры — это…", "options": ["landlord", "tenant", "neighbour"], "answer": "landlord" },
+    { "id": "t6", "type": "gap", "prompt": "Is the flat ___? — Yes, there's a sofa, a bed and a wardrobe.", "answer": "furnished" },
+    { "id": "t7", "type": "listen", "audio": "bed", "prompt": "Какое слово вы услышали?", "options": ["bad", "bed"], "answer": "bed" },
+    { "id": "t8", "type": "choice", "prompt": "Как правильно?", "options": ["useful", "usefull", "usefool"], "answer": "useful" },
+    { "id": "t9", "type": "order", "words": ["included", "bills", "Are", "?"], "answer": "Are bills included ?" },
+    { "id": "t10", "type": "dictation", "text": "We've already bought a new sofa." },
+    { "id": "t11", "type": "choice", "prompt": "Oh no! I ___ my keys. I can't open the door.", "options": ["have lost", "lost yesterday", "was losing"], "answer": "have lost" },
+    { "id": "t12", "type": "gap", "prompt": "The heating doesn't ___. It's cold in here.", "answer": "work" }
+  ]
+}

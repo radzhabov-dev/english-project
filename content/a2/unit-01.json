@@ -1,0 +1,256 @@
+{
+  "level": "A2",
+  "unit": 1,
+  "title": "Last weekend",
+  "titleRu": "Прошлые выходные",
+  "goal": "Рассказать, как прошли выходные: где были, что делали, что понравилось; расспросить собеседника о его выходных.",
+  "lessons": [
+    {
+      "id": "a2-u01-grammar-past-simple",
+      "level": "A2",
+      "unit": 1,
+      "section": "grammar",
+      "title": "Past Simple: What did you do at the weekend?",
+      "titleRu": "Past Simple: правильные и неправильные глаголы",
+      "situation": "Понедельник, коллега спрашивает: «How was your weekend?»",
+      "explanation": "**Past Simple** — законченные действия в прошлом: вчера, в субботу, год назад.\n\n### Правильные глаголы: + ed\n- work → work**ed**, play → play**ed**, visit → visit**ed**\n- Форма одна для всех лиц: I / she / they **watched**.\n\n### Неправильные глаголы — учить наизусть\n- go → **went**, have → **had**, see → **saw**, eat → **ate**\n- meet → **met**, buy → **bought**, take → **took**, get → **got**, make → **made**\n\n### Отрицание и вопрос: did\n- I **didn't go** out. — после didn't глагол **в начальной форме**, не «didn't went».\n- **Did** you **see** the match? — Yes, I did. / No, I didn't.\n- **What did** you **do**? **Where did** you **go**?\n\n### Слова-маркеры\nyesterday, last Saturday, last week, two days ago, on Sunday, in 2020.",
+      "examples": [
+        "On Saturday I met my friends and we went to the mountains.",
+        "We had lunch in a small café and took a lot of photos.",
+        "I didn't do anything special on Sunday. I stayed at home.",
+        "Did you watch the match? — No, I didn't. Who won?"
+      ],
+      "exercises": [
+        { "id": "g1", "type": "gap", "prompt": "Yesterday I ___ to the cinema. (go)", "answer": "went" },
+        { "id": "g2", "type": "gap", "prompt": "We ___ a great time at the party. (have)", "answer": "had" },
+        { "id": "g3", "type": "gap", "prompt": "She ___ her grandparents last weekend. (visit)", "answer": "visited" },
+        { "id": "g4", "type": "choice", "prompt": "I didn't ___ him at the party.", "options": ["see", "saw", "seen"], "answer": "see", "explain": "После didn't — начальная форма." },
+        { "id": "g5", "type": "choice", "prompt": "___ you enjoy the concert?", "options": ["Did", "Do", "Were"], "answer": "Did" },
+        { "id": "g6", "type": "order", "words": ["did", "What", "do", "you", "on Sunday", "?"], "answer": "What did you do on Sunday ?", "ru": "Что ты делал в воскресенье?" },
+        { "id": "g7", "type": "gap", "prompt": "They ___ a new car last month. (buy)", "answer": "bought" },
+        { "id": "g8", "type": "choice", "prompt": "Где ошибка?", "options": ["We didn't went out.", "We didn't go out.", "We went out."], "answer": "We didn't went out." },
+        { "id": "g9", "type": "choice", "prompt": "Did they like the film? — Yes, ___.", "options": ["they did", "they liked", "they do"], "answer": "they did" }
+      ]
+    },
+    {
+      "id": "a2-u01-vocabulary-weekend",
+      "level": "A2",
+      "unit": 1,
+      "section": "vocabulary",
+      "title": "Weekend activities and feelings",
+      "titleRu": "Занятия на выходных и впечатления",
+      "situation": "Вы рассказываете о выходных и реагируете на рассказ друга",
+      "explanation": "### Чем занимались\n- **go out** — выйти куда-то, развлечься; **stay in** — остаться дома\n- **have a lie-in** — поспать подольше\n- **go for a walk / a drive / a run** — прогуляться / прокатиться / пробежаться\n- **catch up with friends** — встретиться и поболтать с друзьями\n- **do the housework / the shopping** — заниматься уборкой / покупками\n\n### Впечатления: -ed и -ing\n- **-ed** — что чувствует человек: I was **bored / tired / excited**.\n- **-ing** — каким был предмет или событие: The film was **boring / exciting / relaxing**.\n- Не «I was boring» — это значит «я был скучным человеком»!\n\n### Реакции\n**Sounds fun! / Lucky you! / Oh no, what a shame!**",
+      "examples": [
+        "On Saturday I had a lie-in and then went for a walk.",
+        "On Sunday evening I stayed in and watched a series.",
+        "The trip was exhausting, but really exciting.",
+        "I was bored, so I called my sister."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "The film was two hours long and nothing happened. It was…", "options": ["boring", "bored", "bore"], "answer": "boring" },
+        { "id": "v2", "type": "choice", "prompt": "I worked twelve hours. I was very…", "options": ["tired", "tiring", "tire"], "answer": "tired" },
+        { "id": "v3", "type": "gap", "prompt": "I didn't go out. I stayed ___ and read a book.", "answer": "in" },
+        { "id": "v4", "type": "choice", "prompt": "«Поспать подольше» — это…", "options": ["have a lie-in", "go to bed", "have a rest day"], "answer": "have a lie-in" },
+        { "id": "v5", "type": "gap", "prompt": "I caught ___ with my old school friends. (встретился и пообщался)", "answer": "up" },
+        { "id": "v6", "type": "choice", "prompt": "Друг: «I was ill all weekend». Как отреагировать?", "options": ["Oh no, what a shame!", "Lucky you!", "Sounds fun!"], "answer": "Oh no, what a shame!" }
+      ],
+      "vocab": [
+        { "word": "go out", "ipa": "/ˌɡəʊ ˈaʊt/", "ru": "выходить развлечься", "level": "A2", "tags": ["weekend"], "example": "Did you go out on Friday?" },
+        { "word": "stay in", "ipa": "/ˌsteɪ ˈɪn/", "ru": "остаться дома", "level": "A2", "tags": ["weekend"], "example": "I stayed in and cooked." },
+        { "word": "have a lie-in", "ipa": "/hæv ə ˈlaɪ ɪn/", "ru": "поспать подольше", "level": "A2", "tags": ["weekend"], "example": "On Sunday I had a lie-in." },
+        { "word": "catch up with", "ipa": "/ˌkætʃ ˈʌp wɪð/", "ru": "наверстать общение, повидаться", "level": "A2", "tags": ["weekend"], "example": "I caught up with an old friend." },
+        { "word": "housework", "ipa": "/ˈhaʊswɜːk/", "ru": "работа по дому", "level": "A2", "tags": ["home"], "example": "I did the housework on Saturday." },
+        { "word": "relaxing", "ipa": "/rɪˈlæksɪŋ/", "ru": "расслабляющий", "level": "A2", "tags": ["feelings"], "example": "It was a relaxing weekend." },
+        { "word": "exciting", "ipa": "/ɪkˈsaɪtɪŋ/", "ru": "захватывающий", "level": "A2", "tags": ["feelings"], "example": "The match was really exciting." },
+        { "word": "bored", "ipa": "/bɔːd/", "ru": "скучающий (о человеке)", "level": "A2", "tags": ["feelings"], "example": "I was bored at home." },
+        { "word": "tired", "ipa": "/taɪəd/", "ru": "уставший", "level": "A2", "tags": ["feelings"], "example": "I was too tired to go out." },
+        { "word": "exhausting", "ipa": "/ɪɡˈzɔːstɪŋ/", "ru": "изнурительный", "level": "A2", "tags": ["feelings"], "example": "The hike was exhausting." },
+        { "word": "enjoy", "ipa": "/ɪnˈdʒɔɪ/", "ru": "получать удовольствие", "level": "A2", "tags": ["verbs"], "example": "Did you enjoy the party?" },
+        { "word": "party", "ipa": "/ˈpɑːti/", "ru": "вечеринка", "level": "A2", "tags": ["weekend"], "example": "There was a party at Tom's." },
+        { "word": "ago", "ipa": "/əˈɡəʊ/", "ru": "тому назад", "level": "A2", "tags": ["time"], "example": "I saw her two days ago." },
+        { "word": "last", "ipa": "/lɑːst/", "ru": "прошлый; последний", "level": "A2", "tags": ["time"], "example": "What did you do last weekend?" },
+        { "word": "what a shame", "ipa": "/ˌwɒt ə ˈʃeɪm/", "ru": "как жаль", "level": "A2", "tags": ["reactions"], "example": "You missed it? What a shame!" },
+        { "word": "lucky", "ipa": "/ˈlʌki/", "ru": "везучий", "level": "A2", "tags": ["reactions"], "example": "Lucky you!" }
+      ]
+    },
+    {
+      "id": "a2-u01-phonetics-ed",
+      "level": "A2",
+      "unit": 1,
+      "section": "phonetics",
+      "title": "Walked, played, wanted: three sounds of -ed",
+      "titleRu": "Окончание -ed: /t/, /d/, /ɪd/",
+      "situation": "Вы рассказываете о прошлом и хотите, чтобы -ed звучало естественно",
+      "explanation": "Главная ошибка — читать **-ed** как отдельный слог «-ед» во всех словах: «волк-ед». На самом деле лишний слог появляется только в одном случае.\n\n### /ɪd/ — лишний слог только после t и d\n- want**ed** /ˈwɒntɪd/, visit**ed**, need**ed**, decid**ed**\n\n### /t/ — после глухих: p, k, s, f, sh, ch\n- walk**ed** /wɔːkt/, stopp**ed**, watch**ed**, wash**ed**, laugh**ed**\n- Один слог: **walked** = «уокт».\n\n### /d/ — после звонких и гласных\n- play**ed** /pleɪd/, call**ed**, liv**ed**, open**ed**, stay**ed**\n- Один слог: **played** = «плэйд».",
+      "examples": [
+        "I walked to the park and played tennis.",
+        "We wanted to go out, but we stayed in.",
+        "She visited her aunt and watched a film."
+      ],
+      "minimalPairs": [
+        { "a": "walked", "b": "wanted", "ipaA": "/wɔːkt/", "ipaB": "/ˈwɒntɪd/" },
+        { "a": "played", "b": "plated", "ipaA": "/pleɪd/", "ipaB": "/ˈpleɪtɪd/" },
+        { "a": "stayed", "b": "started", "ipaA": "/steɪd/", "ipaB": "/ˈstɑːtɪd/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "В каком слове -ed даёт лишний слог?", "options": ["visited", "walked", "played"], "answer": "visited" },
+        { "id": "p2", "type": "choice", "prompt": "Как звучит -ed в «watched»?", "options": ["/t/", "/d/", "/ɪd/"], "answer": "/t/" },
+        { "id": "p3", "type": "choice", "prompt": "Как звучит -ed в «called»?", "options": ["/d/", "/t/", "/ɪd/"], "answer": "/d/" },
+        { "id": "p4", "type": "listen", "audio": "I wanted to stay at home.", "prompt": "Что вы услышали?", "options": ["I wanted to stay at home.", "I want to stay at home.", "I waited to stay at home."], "answer": "I wanted to stay at home." },
+        { "id": "p5", "type": "listen", "audio": "We walked to the station.", "prompt": "Что вы услышали?", "options": ["We walked to the station.", "We walk to the station.", "We worked at the station."], "answer": "We walked to the station." },
+        { "id": "p6", "type": "choice", "prompt": "Сколько слогов в слове «stopped»?", "options": ["Один", "Два", "Три"], "answer": "Один" }
+      ]
+    },
+    {
+      "id": "a2-u01-spelling-ed",
+      "level": "A2",
+      "unit": 1,
+      "section": "spelling",
+      "title": "Stopped, tried, liked: spelling -ed",
+      "titleRu": "Правописание -ed",
+      "situation": "Вы пишете другу сообщение о выходных",
+      "explanation": "### Обычно + ed\n- work → work**ed**, start → start**ed**\n\n### Немая e → только d\n- like → like**d**, dance → dance**d**, live → live**d**\n\n### Согласная + y → ied\n- try → tr**ied**, study → stud**ied**, carry → carr**ied**\n- Гласная + y → ed: play → play**ed**, stay → stay**ed**, enjoy → enjoy**ed**\n\n### Удвоение\nКороткий глагол на «согласная + ударная гласная + согласная»:\n- stop → sto**pp**ed, plan → pla**nn**ed, chat → cha**tt**ed\n- В британском варианте ещё удваивается **l**: travel → trave**ll**ed (в американском — traveled).",
+      "examples": [
+        "We planned a picnic, but it rained.",
+        "I tried sushi for the first time.",
+        "They chatted and danced all night."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "gap", "prompt": "study → ___", "answer": "studied" },
+        { "id": "s2", "type": "gap", "prompt": "stop → ___", "answer": "stopped" },
+        { "id": "s3", "type": "gap", "prompt": "enjoy → ___", "answer": "enjoyed" },
+        { "id": "s4", "type": "gap", "prompt": "dance → ___", "answer": "danced" },
+        { "id": "s5", "type": "dictation", "text": "We planned a trip to the lake.", "hint": "plan → удвоение n" },
+        { "id": "s6", "type": "dictation", "text": "I tried to call you yesterday.", "hint": "try → ied" }
+      ]
+    },
+    {
+      "id": "a2-u01-reading-blog",
+      "level": "A2",
+      "unit": 1,
+      "section": "reading",
+      "title": "A weekend without my phone",
+      "titleRu": "Выходные без телефона — пост в блоге",
+      "situation": "Вы читаете блог о необычном эксперименте",
+      "explanation": "Текст длиннее, чем на уровне A1. Сначала прочитайте его быстро, чтобы понять общую идею. Затем прочитайте вопросы и найдите в тексте нужные места.",
+      "text": "Last Friday evening I did something crazy: I switched off my phone and put it in a drawer. My plan was simple — no phone until Monday morning.\n\nOn Saturday I woke up at 7 without an alarm clock. At first I didn't know what to do. Usually I check my messages in bed, but this time I got up, made pancakes and ate them by the window. Then I went for a long walk by the river. I noticed things I never saw before: an old bridge, a small bookshop, a man who was painting the river.\n\nIn the afternoon I visited my grandmother. We talked for three hours and she showed me old family photos. I didn't take any pictures, of course, but I remember every one of them.\n\nSunday was harder. I wanted to check the football results, and I almost opened the drawer. Instead, I bought a newspaper — the first one in five years!\n\nWhen I switched my phone on again on Monday, there were 214 messages. Nothing was important. I felt calm and rested, and I decided to do it again next month.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Where did the writer put the phone?", "options": ["In a drawer", "In a bag", "At a friend's house"], "answer": "In a drawer" },
+        { "id": "r2", "type": "choice", "prompt": "What did the writer do on Saturday morning?", "options": ["Made pancakes and went for a walk", "Checked messages in bed", "Visited the grandmother"], "answer": "Made pancakes and went for a walk" },
+        { "id": "r3", "type": "gap", "prompt": "The writer talked to the grandmother for ___ hours.", "answer": ["three", "3"] },
+        { "id": "r4", "type": "choice", "prompt": "Why was Sunday harder?", "options": ["The writer wanted to check the football results.", "It rained all day.", "The writer was ill."], "answer": "The writer wanted to check the football results." },
+        { "id": "r5", "type": "choice", "prompt": "Were any of the messages important?", "options": ["No, none of them.", "Yes, a few.", "Yes, all of them."], "answer": "No, none of them." },
+        { "id": "r6", "type": "choice", "prompt": "What is the writer going to do?", "options": ["Repeat the experiment next month", "Buy a new phone", "Stop reading newspapers"], "answer": "Repeat the experiment next month" }
+      ]
+    },
+    {
+      "id": "a2-u01-listening-monday",
+      "level": "A2",
+      "unit": 1,
+      "section": "listening",
+      "title": "How was your weekend?",
+      "titleRu": "Разговор в понедельник утром",
+      "situation": "Двое коллег у кофемашины",
+      "explanation": "Обратите внимание на вопросы с did и на короткие реакции: Really? / Sounds great! / Oh no! Именно они делают разговор живым.",
+      "dialogue": [
+        { "speaker": "Mark", "text": "Morning, Aisha! Did you have a good weekend?" },
+        { "speaker": "Aisha", "text": "Yes, thanks! I went to my cousin's wedding in Samarkand." },
+        { "speaker": "Mark", "text": "Really? How was it?" },
+        { "speaker": "Aisha", "text": "Amazing. There were about four hundred guests, and we danced until two in the morning." },
+        { "speaker": "Mark", "text": "Four hundred! That's a lot of people. Did you fly there?" },
+        { "speaker": "Aisha", "text": "No, we took the train. It was cheaper, and the views were beautiful. What about you?" },
+        { "speaker": "Mark", "text": "Nothing special. I wanted to go hiking, but it rained all weekend, so I stayed in and fixed my bike." },
+        { "speaker": "Aisha", "text": "Oh no! Well, at least the bike is ready for next weekend." },
+        { "speaker": "Mark", "text": "That's true. Hey, did you bring any photos?" },
+        { "speaker": "Aisha", "text": "Of course. Look at this one!" }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "Where did Aisha go?", "options": ["To a wedding", "To a concert", "Hiking"], "answer": "To a wedding" },
+        { "id": "l2", "type": "choice", "prompt": "How many guests were there?", "options": ["About 400", "About 40", "About 140"], "answer": "About 400" },
+        { "id": "l3", "type": "choice", "prompt": "How did Aisha travel?", "options": ["By train", "By plane", "By car"], "answer": "By train" },
+        { "id": "l4", "type": "choice", "prompt": "Why didn't Mark go hiking?", "options": ["Because of the rain", "Because his bike was broken", "Because he was tired"], "answer": "Because of the rain" },
+        { "id": "l5", "type": "listen", "audio": "Nothing special.", "prompt": "Что значит ответ Марка?", "options": ["Ничего особенного.", "Ничего не делал.", "Ничего не помню."], "answer": "Ничего особенного." }
+      ]
+    },
+    {
+      "id": "a2-u01-writing-email",
+      "level": "A2",
+      "unit": 1,
+      "section": "writing",
+      "title": "An email about my weekend",
+      "titleRu": "Письмо другу о выходных",
+      "situation": "Друг из другой страны спрашивает, как у вас дела",
+      "explanation": "### Структура неформального письма\n1. **Hi Alex,** — обращение с запятой\n2. Вступление: **Thanks for your email. / How are you?**\n3. Основная часть по порядку: **On Saturday… Then… After that… In the evening…**\n4. Ваше мнение: **It was great / a bit boring because…**\n5. Вопрос другу: **What about you? What did you do?**\n6. Завершение: **Write soon! / Take care,** + имя\n\n### Связки для рассказа\n- **first, then, after that, later, finally**\n- **because** — потому что, **so** — поэтому, **but** — но",
+      "examples": [
+        "Hi Alex, thanks for your email! I had a really busy weekend.",
+        "On Saturday morning I went to the market with my mum. After that, we cooked plov for the whole family.",
+        "It was tiring, but great fun. What about you?"
+      ],
+      "task": {
+        "prompt": "Напишите письмо другу (80–100 слов) о прошлых выходных: где были, что делали в субботу и воскресенье, что понравилось и что нет. Закончите вопросом.",
+        "checklist": [
+          "Не меньше 6 глаголов в Past Simple, из них 3 неправильных",
+          "Отрицание с didn't + начальная форма",
+          "Связки first / then / after that / finally",
+          "-ed / -ing прилагательные без ошибок",
+          "Обращение, вопрос другу и подпись"
+        ],
+        "model": "Hi Alex,\n\nThanks for your email! I had a great weekend. On Saturday I had a lie-in and then met my friends in the centre. First we went to a new burger place, and after that we watched a film. It was a bit boring, but the burgers were amazing! On Sunday I didn't go out. I cleaned my flat, called my parents and finally read a book in the evening. It was very relaxing.\n\nWhat about you? Did you go to the concert?\n\nTake care,\nRustam"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как закончить неформальное письмо?", "options": ["Take care,", "Yours faithfully,", "Regards from the company,"], "answer": "Take care," },
+        { "id": "w2", "type": "gap", "prompt": "It rained, ___ we stayed at home. (поэтому)", "answer": "so" },
+        { "id": "w3", "type": "order", "words": ["your", "Thanks", "for", "email", "!"], "answer": "Thanks for your email !", "ru": "Спасибо за письмо!" },
+        { "id": "w4", "type": "choice", "prompt": "Какое слово подходит для последнего действия в рассказе?", "options": ["finally", "first", "then"], "answer": "finally" }
+      ]
+    },
+    {
+      "id": "a2-u01-speaking-weekend",
+      "level": "A2",
+      "unit": 1,
+      "section": "speaking",
+      "title": "Tell me about your weekend",
+      "titleRu": "Расскажите о выходных",
+      "situation": "Small talk в понедельник: рассказ и встречные вопросы",
+      "explanation": "Цель — 1–1,5 минуты рассказывать о прошлых выходных и задавать вопросы собеседнику.\n\n### Как ответить на «How was your weekend?»\nНе отвечайте одним словом «Good». Дайте **ответ + деталь + вопрос**:\n- **It was great, thanks. I went to… What about yours?**\n\n### Вопросы собеседнику\n- **Did you do anything fun?**\n- **Where did you go?**\n- **How was it?**\n- **Who did you go with?**\n\n### Чтобы выиграть время\n- **Let me think…** — Дайте подумать…\n- **Well, actually…** — Ну, вообще-то…",
+      "examples": [
+        "It was really nice, thanks. I went hiking with some friends. What about you?",
+        "Well, actually, I didn't do much. I stayed in and caught up on sleep.",
+        "Did you do anything fun?"
+      ],
+      "task": {
+        "prompt": "Запишите рассказ о прошлых выходных (60–90 секунд): что делали в субботу и воскресенье, с кем, что понравилось. Добавьте две детали и закончите вопросом собеседнику.",
+        "checklist": [
+          "Past Simple без ошибок в неправильных глаголах",
+          "-ed звучит как /t/, /d/ или /ɪd/, а не всегда «-ед»",
+          "Есть связки first, then, after that",
+          "Есть впечатление: It was… because…",
+          "Закончил(а) вопросом"
+        ],
+        "seconds": 90,
+        "model": "It was great, thanks! On Saturday I went to the mountains with two friends. We left the city at six in the morning, so I was really tired, but the views were amazing. We walked for about five hours and had lunch by a lake. On Sunday I didn't do much. I had a lie-in, cleaned my flat and watched a football match in the evening. My team lost, unfortunately! What about you? Did you do anything fun?"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["anything", "you", "Did", "fun", "do", "?"], "answer": "Did you do anything fun ?", "ru": "Делал что-нибудь интересное?" },
+        { "id": "sp2", "type": "choice", "prompt": "Лучший ответ на «How was your weekend?»", "options": ["Great, thanks! I went to a wedding. What about yours?", "Good.", "Weekend was."], "answer": "Great, thanks! I went to a wedding. What about yours?" },
+        { "id": "sp3", "type": "choice", "prompt": "Как выиграть время, чтобы подумать?", "options": ["Let me think…", "Wait me.", "Stop, please."], "answer": "Let me think…" },
+        { "id": "sp4", "type": "order", "words": ["did", "Who", "go", "with", "you", "?"], "answer": "Who did you go with ?", "ru": "С кем ты ходил?" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "gap", "prompt": "Last summer we ___ to Turkey. (go)", "answer": "went" },
+    { "id": "t2", "type": "gap", "prompt": "I ___ a great film on Saturday. (see)", "answer": "saw" },
+    { "id": "t3", "type": "choice", "prompt": "She didn't ___ the email.", "options": ["read", "readed", "reads"], "answer": "read" },
+    { "id": "t4", "type": "choice", "prompt": "___ you go out last night?", "options": ["Did", "Were", "Do"], "answer": "Did" },
+    { "id": "t5", "type": "gap", "prompt": "try → ___", "answer": "tried" },
+    { "id": "t6", "type": "gap", "prompt": "plan → ___", "answer": "planned" },
+    { "id": "t7", "type": "choice", "prompt": "The museum was very ___.", "options": ["interesting", "interested", "interest"], "answer": "interesting" },
+    { "id": "t8", "type": "choice", "prompt": "В каком слове -ed даёт отдельный слог?", "options": ["needed", "watched", "opened"], "answer": "needed" },
+    { "id": "t9", "type": "order", "words": ["did", "Where", "go", "you", "?"], "answer": "Where did you go ?" },
+    { "id": "t10", "type": "dictation", "text": "We stayed in and watched a film." },
+    { "id": "t11", "type": "choice", "prompt": "«Поспать подольше» — это…", "options": ["have a lie-in", "stay in", "go out"], "answer": "have a lie-in" },
+    { "id": "t12", "type": "gap", "prompt": "I met her two years ___. (назад)", "answer": "ago" }
+  ]
+}

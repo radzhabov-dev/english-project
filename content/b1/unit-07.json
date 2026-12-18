@@ -1,0 +1,248 @@
+{
+  "level": "B1",
+  "unit": 7,
+  "title": "News and events",
+  "titleRu": "Новости и события",
+  "goal": "Пересказать новость или чужие слова, восстановить последовательность событий в прошлом и обсудить, можно ли доверять источнику.",
+  "lessons": [
+    {
+      "id": "b1-u07-grammar-reported-speech",
+      "level": "B1",
+      "unit": 7,
+      "section": "grammar",
+      "title": "Reported speech and the Past Perfect: She said she had seen it",
+      "titleRu": "Косвенная речь и Past Perfect",
+      "situation": "Вы пересказываете, что сказал свидетель или коллега",
+      "explanation": "### Past Perfect: had + V3 — «предпрошедшее»\nДействие произошло **раньше другого действия в прошлом**.\n- When the police **arrived**, the thieves **had** already **escaped**. — сначала сбежали, потом приехала полиция\n- I **didn't recognise** him because he **had changed** so much.\n\n### Косвенная речь: время «сдвигается назад»\nЕсли вводный глагол в прошедшем (said, told), время в пересказе сдвигается:\n- «I **am** tired.» → She said she **was** tired.\n- «I **saw** the accident.» → He said he **had seen** the accident.\n- «We **have finished**.» → They said they **had finished**.\n- «I **will** call.» → He said he **would** call.\n- «I **can** help.» → She said she **could** help.\n\n### say или tell?\n- **say** (something): He **said** (that) he was late.\n- **tell somebody**: He **told me** (that) he was late. ✗ He said me.\n\n### Меняются слова места и времени\n- today → **that day**, yesterday → **the day before**, tomorrow → **the next day**, here → **there**, now → **then**\n\n### Вопросы и просьбы\n- «Where **do** you live?» → She asked me where I **lived**. — прямой порядок слов!\n- «**Are** you OK?» → He asked **if** I **was** OK.\n- «Please wait.» → She asked me **to wait**.",
+      "examples": [
+        "The witness said she had heard a loud noise at about midnight.",
+        "The minister told journalists that the new bridge would open in May.",
+        "By the time firefighters arrived, the fire had spread to the next building.",
+        "The reporter asked the mayor what he was going to do."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "When I got to the station, the train ___.", "options": ["had already left", "already left", "has already left"], "answer": "had already left" },
+        { "id": "g2", "type": "choice", "prompt": "«I'm busy.» → She said she ___ busy.", "options": ["was", "is", "has been"], "answer": "was" },
+        { "id": "g3", "type": "choice", "prompt": "«I lost my keys.» → He said he ___ his keys.", "options": ["had lost", "lost", "has lost"], "answer": "had lost" },
+        { "id": "g4", "type": "choice", "prompt": "She ___ me she would be late.", "options": ["told", "said", "spoke"], "answer": "told" },
+        { "id": "g5", "type": "choice", "prompt": "«I will help you.» → He said he ___ help me.", "options": ["would", "will", "had"], "answer": "would" },
+        { "id": "g6", "type": "choice", "prompt": "«Where do you work?» → She asked me where ___.", "options": ["I worked", "did I work", "do I work"], "answer": "I worked", "explain": "В косвенном вопросе — прямой порядок слов." },
+        { "id": "g7", "type": "gap", "prompt": "«Are you OK?» → He asked ___ I was OK.", "answer": ["if", "whether"] },
+        { "id": "g8", "type": "order", "words": ["told", "She", "me", "to", "wait", "outside"], "answer": "She told me to wait outside", "ru": "Она велела мне подождать снаружи" },
+        { "id": "g9", "type": "choice", "prompt": "«I saw him yesterday.» → She said she had seen him ___.", "options": ["the day before", "yesterday", "tomorrow"], "answer": "the day before" }
+      ]
+    },
+    {
+      "id": "b1-u07-vocabulary-news",
+      "level": "B1",
+      "unit": 7,
+      "section": "vocabulary",
+      "title": "Headlines, witnesses and reporting verbs",
+      "titleRu": "Новости, происшествия и глаголы речи",
+      "situation": "Вы читаете или пересказываете новости",
+      "explanation": "### СМИ\n- **headline** — заголовок, **article** — статья\n- **journalist / reporter**, **source** — источник\n- **breaking news** — срочные новости\n- **the press / the media** — пресса / СМИ\n- **report** — сообщать, **cover a story** — освещать событие\n\n### Происшествия\n- **accident**, **crash**, **flood** — наводнение, **earthquake** — землетрясение\n- **witness** — свидетель, **victim** — жертва, **survivor** — выживший\n- **arrest** — арестовать, **investigate** — расследовать\n- **injured** — раненый, **damage** — ущерб\n\n### Глаголы речи — разнообразнее, чем said\n- **explain** — объяснять, **claim** — утверждать (без доказательств)\n- **admit** — признать, **deny** — отрицать\n- **announce** — объявить, **warn** — предупредить\n- **promise**, **refuse**, **agree**\n- He **denied** stealing the money. She **warned** us **not to** go out.",
+      "examples": [
+        "Breaking news: a flood has damaged hundreds of homes in the north.",
+        "Police are investigating the crash. Two people were injured.",
+        "The company denied selling customers' data.",
+        "Scientists warned that temperatures would continue to rise."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Человек, который видел происшествие, —…", "options": ["a witness", "a victim", "a reporter"], "answer": "a witness" },
+        { "id": "v2", "type": "choice", "prompt": "He ___ that he had made a mistake. (признал)", "options": ["admitted", "denied", "claimed"], "answer": "admitted" },
+        { "id": "v3", "type": "choice", "prompt": "The politician ___ taking money. (отрицал)", "options": ["denied", "admitted", "warned"], "answer": "denied" },
+        { "id": "v4", "type": "gap", "prompt": "The police are ___ the robbery. (расследуют)", "answer": "investigating" },
+        { "id": "v5", "type": "choice", "prompt": "Срочные новости — это…", "options": ["breaking news", "broken news", "fast news"], "answer": "breaking news" },
+        { "id": "v6", "type": "choice", "prompt": "Doctors warned people ___ go outside in the heat.", "options": ["not to", "don't", "to not to"], "answer": "not to" }
+      ],
+      "vocab": [
+        { "word": "headline", "ipa": "/ˈhedlaɪn/", "ru": "заголовок", "level": "B1", "tags": ["news"], "example": "Did you see today's headlines?" },
+        { "word": "article", "ipa": "/ˈɑːtɪkəl/", "ru": "статья", "level": "B1", "tags": ["news"], "example": "I read an interesting article." },
+        { "word": "source", "ipa": "/sɔːs/", "ru": "источник", "level": "B1", "tags": ["news"], "example": "Check the source before you share it." },
+        { "word": "breaking news", "ipa": "/ˌbreɪkɪŋ ˈnjuːz/", "ru": "срочные новости", "level": "B1", "tags": ["news"], "example": "This is breaking news." },
+        { "word": "the media", "ipa": "/ðə ˈmiːdiə/", "ru": "СМИ", "level": "B1", "tags": ["news"], "example": "The story was all over the media." },
+        { "word": "witness", "ipa": "/ˈwɪtnəs/", "ru": "свидетель", "level": "B1", "tags": ["events"], "example": "Police are looking for witnesses." },
+        { "word": "victim", "ipa": "/ˈvɪktɪm/", "ru": "жертва", "level": "B1", "tags": ["events"], "example": "The victims were taken to hospital." },
+        { "word": "flood", "ipa": "/flʌd/", "ru": "наводнение", "level": "B1", "tags": ["events"], "example": "The flood destroyed the bridge." },
+        { "word": "earthquake", "ipa": "/ˈɜːθkweɪk/", "ru": "землетрясение", "level": "B1", "tags": ["events"], "example": "There was a small earthquake last night." },
+        { "word": "investigate", "ipa": "/ɪnˈvestɪɡeɪt/", "ru": "расследовать", "level": "B1", "tags": ["events"], "example": "Police are investigating the case." },
+        { "word": "damage", "ipa": "/ˈdæmɪdʒ/", "ru": "ущерб; повредить", "level": "B1", "tags": ["events"], "example": "The storm caused serious damage." },
+        { "word": "claim", "ipa": "/kleɪm/", "ru": "утверждать", "level": "B1", "tags": ["reporting"], "example": "He claims he was at home." },
+        { "word": "admit", "ipa": "/ədˈmɪt/", "ru": "признавать", "level": "B1", "tags": ["reporting"], "example": "She admitted making a mistake." },
+        { "word": "deny", "ipa": "/dɪˈnaɪ/", "ru": "отрицать", "level": "B1", "tags": ["reporting"], "example": "He denied everything." },
+        { "word": "announce", "ipa": "/əˈnaʊns/", "ru": "объявлять", "level": "B1", "tags": ["reporting"], "example": "They announced the winner." },
+        { "word": "warn", "ipa": "/wɔːn/", "ru": "предупреждать", "level": "B1", "tags": ["reporting"], "example": "I warned you not to click that link!" }
+      ]
+    },
+    {
+      "id": "b1-u07-phonetics-had-that",
+      "level": "B1",
+      "unit": 7,
+      "section": "phonetics",
+      "title": "She said that she'd… : weak had and that",
+      "titleRu": "Слабые had и that в пересказе",
+      "situation": "Вы слушаете новости и пересказы, где Past Perfect почти не слышен",
+      "explanation": "### had в Past Perfect\n- После местоимения — сокращается до **'d**: she'**d** gone, they'**d** left.\n- После существительного — слабая форма /əd/ или /həd/: The train **had** /əd/ left.\n- Подсказка для слуха: после 'd стоит **третья форма** глагола (gone, seen, left).\n\n### that в косвенной речи\n- Как союз — слабое /ðət/: He said **that** /ðət/ he was tired.\n- Как указательное «тот» — сильное /ðæt/: I like **that** /ðæt/ one.\n\n### Ритм пересказа\nShe **SAID** that she'd **SEEN** the **MAN** — ударные слова несут смысл, служебные — быстро и тихо.",
+      "examples": [
+        "She said that she'd seen the accident.",
+        "The plane had landed before the storm.",
+        "He told me that he'd already eaten."
+      ],
+      "exercises": [
+        { "id": "p1", "type": "listen", "audio": "She said she'd seen it.", "prompt": "Что вы услышали?", "options": ["She said she'd seen it.", "She said she sees it.", "She said she'll see it."], "answer": "She said she'd seen it." },
+        { "id": "p2", "type": "choice", "prompt": "Как звучит «that» в «He said that he was late»?", "options": ["/ðət/", "/ðæt/"], "answer": "/ðət/" },
+        { "id": "p3", "type": "listen", "audio": "They'd already left.", "prompt": "Что вы услышали?", "options": ["They'd already left.", "They already left.", "They'll already leave."], "answer": "They'd already left." },
+        { "id": "p4", "type": "choice", "prompt": "Как понять, что 'd = had?", "options": ["После него третья форма глагола", "После него первая форма", "Он стоит в конце"], "answer": "После него третья форма глагола" },
+        { "id": "p5", "type": "listen", "audio": "The train had left.", "prompt": "Поезд…", "options": ["уже ушёл", "сейчас уходит", "уйдёт"], "answer": "уже ушёл" },
+        { "id": "p6", "type": "choice", "prompt": "Где «that» звучит сильно?", "options": ["I want that one.", "She said that she was ill.", "I think that it's true."], "answer": "I want that one." }
+      ]
+    },
+    {
+      "id": "b1-u07-spelling-direct-speech",
+      "level": "B1",
+      "unit": 7,
+      "section": "spelling",
+      "title": "Punctuating direct speech",
+      "titleRu": "Пунктуация прямой речи",
+      "situation": "Вы пишете историю или статью с цитатами",
+      "explanation": "В английском прямая речь оформляется **кавычками** \"…\" или '…' (не «ёлочками» и не тире).\n\n### Основные правила\n- Знак препинания — **внутри** кавычек:\n  \"I'm tired,\" she said.\n- Запятая вместо точки, если дальше идут слова автора:\n  \"It's late,\" he said. ✗ \"It's late.\" he said.\n- Вопрос и восклицание сохраняются:\n  \"Are you OK?\" she asked.\n- Слова автора впереди → запятая перед кавычками:\n  She said, \"I'll be back.\"\n- Новый говорящий — новая строка (абзац).\n\n### Слова автора — с маленькой буквы\n\"Help!\" **s**he shouted. — после восклицательного знака she всё равно с маленькой.\n\n### Отличие от русского\nВ русском: «Я устал», — сказал он. В английском: \"I'm tired,\" he said. — без тире, запятая внутри кавычек.",
+      "examples": [
+        "\"We had no warning,\" one resident said.",
+        "\"Where were you at midnight?\" the officer asked.",
+        "The mayor said, \"The bridge will reopen next week.\""
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно?", "options": ["\"I'm cold,\" she said.", "\"I'm cold.\" she said.", "\"I'm cold\", — she said."], "answer": "\"I'm cold,\" she said." },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["\"Are you sure?\" he asked.", "\"Are you sure?\" He asked.", "\"Are you sure,\" he asked?"], "answer": "\"Are you sure?\" he asked." },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["She said, \"I'm ready.\"", "She said \"I'm ready\".", "She said: — I'm ready."], "answer": "She said, \"I'm ready.\"" },
+        { "id": "s4", "type": "choice", "prompt": "Где ставится запятая в «\"It's late\" he said»?", "options": ["Внутри кавычек: late,\"", "После кавычек: late\",", "Не нужна"], "answer": "Внутри кавычек: late,\"" },
+        { "id": "s5", "type": "dictation", "text": "\"I saw everything,\" the woman said.", "hint": "Запятая внутри кавычек" },
+        { "id": "s6", "type": "dictation", "text": "\"Is anyone hurt?\" the reporter asked.", "hint": "Вопросительный знак внутри, the — с маленькой" }
+      ]
+    },
+    {
+      "id": "b1-u07-reading-fake-news",
+      "level": "B1",
+      "unit": 7,
+      "section": "reading",
+      "title": "How a fake story went viral",
+      "titleRu": "Как фейк стал вирусным",
+      "situation": "Статья о медиаграмотности",
+      "explanation": "Текст описывает события в хронологии, но с отступами назад (Past Perfect). Восстановите, что произошло сначала, а что потом.",
+      "text": "On a Tuesday morning in April, a photo appeared on social media showing a shark swimming along a flooded motorway. The caption claimed that the picture had been taken that morning after a storm in a large coastal city. Within six hours, it had been shared more than 200,000 times, and two TV channels had shown it in their news programmes.\n\nThere was only one problem: the photo was fake. Someone had taken a real picture of a flooded road and added a shark from a completely different photo, taken years earlier by a diver in South Africa.\n\nThe truth came out thanks to a student journalist named Priya Shah. «I noticed that the light on the shark didn't match the light on the water,» she explained. «So I did a reverse image search and found the original shark photo in less than two minutes.» She posted both pictures side by side, and her post was shared almost as widely as the fake.\n\nOne of the TV channels later admitted that it had not checked the source. «We were under pressure to report quickly,» a spokesperson said, «and we made a mistake.»\n\nExperts say the story shows three rules everyone should follow before sharing news. First, check who published it. Second, look for the same story on reliable websites. Third, if something seems too shocking or too perfect to be true, it probably is.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "What did the photo show?", "options": ["A shark on a flooded motorway", "A storm over the sea", "A diver in South Africa"], "answer": "A shark on a flooded motorway" },
+        { "id": "r2", "type": "gap", "prompt": "Within six hours the photo had been shared more than ___ times.", "answer": ["200,000", "200000", "two hundred thousand"] },
+        { "id": "r3", "type": "choice", "prompt": "How was the fake made?", "options": ["A shark from another photo was added to a real picture.", "It was drawn by an artist.", "It was created by AI."], "answer": "A shark from another photo was added to a real picture." },
+        { "id": "r4", "type": "choice", "prompt": "What made Priya suspicious?", "options": ["The light didn't match.", "The shark was too big.", "The road was dry."], "answer": "The light didn't match." },
+        { "id": "r5", "type": "choice", "prompt": "What did the TV channel admit?", "options": ["It hadn't checked the source.", "It had made the photo.", "It had paid for the photo."], "answer": "It hadn't checked the source." },
+        { "id": "r6", "type": "choice", "prompt": "Which is NOT one of the three rules?", "options": ["Only trust TV news.", "Check who published it.", "Look for it on reliable websites."], "answer": "Only trust TV news." }
+      ]
+    },
+    {
+      "id": "b1-u07-listening-radio",
+      "level": "B1",
+      "unit": 7,
+      "section": "listening",
+      "title": "Local radio news",
+      "titleRu": "Выпуск местного радио",
+      "situation": "Короткий новостной выпуск и интервью со свидетелем",
+      "explanation": "Новости читают быстро и плотно. Сначала поймите тему каждой новости, потом детали. Слушайте глаголы речи: said, warned, announced, denied.",
+      "dialogue": [
+        { "speaker": "Newsreader", "text": "Good evening. Here is the local news. Firefighters were called to a restaurant on King Street this afternoon after a fire had started in the kitchen. All customers had left the building before the fire spread, and nobody was injured." },
+        { "speaker": "Newsreader", "text": "Our reporter spoke to one of the waiters." },
+        { "speaker": "Waiter", "text": "I heard the alarm and saw smoke coming from the kitchen. The chef told everyone to leave immediately. We were outside in about two minutes." },
+        { "speaker": "Newsreader", "text": "Police said that the cause was probably an electrical problem, but they are still investigating." },
+        { "speaker": "Newsreader", "text": "In other news, the city council has announced that the central library will close for six months for repairs. The council denied that the building was unsafe and promised that a temporary library would open in the town hall." },
+        { "speaker": "Newsreader", "text": "And finally, the weather. Forecasters have warned drivers to be careful tomorrow morning, as heavy fog is expected on the motorway." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "Where did the fire start?", "options": ["In a restaurant kitchen", "In the library", "In the town hall"], "answer": "In a restaurant kitchen" },
+        { "id": "l2", "type": "choice", "prompt": "Was anyone injured?", "options": ["No", "Yes, the chef", "Yes, two customers"], "answer": "No" },
+        { "id": "l3", "type": "choice", "prompt": "What did the chef tell everyone?", "options": ["To leave immediately", "To call the police", "To stay calm and wait"], "answer": "To leave immediately" },
+        { "id": "l4", "type": "gap", "prompt": "The library will close for ___ months.", "answer": ["six", "6"] },
+        { "id": "l5", "type": "choice", "prompt": "What did forecasters warn drivers about?", "options": ["Heavy fog", "Snow", "Strong wind"], "answer": "Heavy fog" }
+      ]
+    },
+    {
+      "id": "b1-u07-writing-news-story",
+      "level": "B1",
+      "unit": 7,
+      "section": "writing",
+      "title": "Write a short news story",
+      "titleRu": "Короткая новостная заметка",
+      "situation": "Вы пишете заметку для городского сайта или корпоративной рассылки",
+      "explanation": "### Перевёрнутая пирамида\nСамое важное — в начале: кто, что, где, когда. Детали — дальше.\n\n### Структура (120–160 слов)\n1. **Заголовок** — коротко, Present Simple: *Fire Closes City Restaurant*\n2. **Первое предложение** — главный факт: *A fire broke out in a restaurant on King Street on Tuesday afternoon.*\n3. **Детали** — что случилось до (Past Perfect): *Staff had already left when…*\n4. **Цитата свидетеля** с правильной пунктуацией.\n5. **Что дальше**: *Police are investigating… The restaurant is expected to reopen…*\n\n### Стиль\n- Нейтрально, без личного мнения.\n- Разнообразные глаголы речи: **explained, admitted, warned, confirmed**.",
+      "examples": [
+        "Local Hero Saves Dog From River",
+        "A 17-year-old student rescued a dog from the river on Sunday morning.",
+        "\"I didn't think, I just jumped,\" she explained."
+      ],
+      "task": {
+        "prompt": "Напишите новостную заметку (120–160 слов) о реальном или придуманном событии в вашем городе, на работе или в университете. Используйте структуру перевёрнутой пирамиды и хотя бы одну цитату.",
+        "checklist": [
+          "Заголовок и главный факт в первом предложении",
+          "Минимум два Past Perfect",
+          "Минимум одна косвенная речь: said / told / explained that…",
+          "Прямая речь оформлена правильно",
+          "Нейтральный стиль, без своего мнения"
+        ],
+        "model": "Office Coffee Machine Floods Third Floor\n\nA broken coffee machine flooded the third floor of the Northgate business centre on Monday morning, forcing around fifty employees to work from home.\n\nCleaners discovered the problem at 7 a.m. The machine had been leaking all night, and water had already reached the meeting rooms. Several laptops and a large printer were damaged.\n\n\"When I opened the door, the carpet was like a swimming pool,\" said Elena Petrova, who works on the cleaning team. She explained that she had immediately turned off the electricity.\n\nThe building manager confirmed that nobody had been injured. He told staff that the floor would reopen on Thursday and admitted that the machine had not been checked for over a year.\n\nA new coffee machine has already been ordered."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Что должно быть в первом предложении новости?", "options": ["Главный факт: что, где, когда", "Мнение автора", "Цитата свидетеля"], "answer": "Главный факт: что, где, когда" },
+        { "id": "w2", "type": "choice", "prompt": "Какой заголовок в новостном стиле?", "options": ["Storm Damages Hundreds of Homes", "A storm was damaging many homes yesterday", "Terrible storm!!!"], "answer": "Storm Damages Hundreds of Homes" },
+        { "id": "w3", "type": "order", "words": ["confirmed", "The police", "that", "nobody", "had been injured"], "answer": "The police confirmed that nobody had been injured", "ru": "Полиция подтвердила, что никто не пострадал" },
+        { "id": "w4", "type": "gap", "prompt": "She ___ that she had turned off the electricity. (объяснила)", "answer": "explained" }
+      ]
+    },
+    {
+      "id": "b1-u07-speaking-retell",
+      "level": "B1",
+      "unit": 7,
+      "section": "speaking",
+      "title": "Retell a news story and react",
+      "titleRu": "Перескажите новость и обсудите",
+      "situation": "Вы рассказываете коллеге новость, которую прочитали утром",
+      "explanation": "### Как начать\n- **Did you hear about…?** ↗\n- **I read an interesting story this morning.**\n- **Apparently, …** — Говорят, / Судя по всему…\n\n### Как пересказывать\n- **According to the article, …** — Согласно статье…\n- **The police said that… / A witness told reporters that…**\n- **It turned out that…** — Оказалось, что…\n\n### Как отреагировать и усомниться\n- **No way! / Seriously?**\n- **That's hard to believe.**\n- **Where did you read that? Are you sure it's true?**\n- **I'd take that with a pinch of salt.** — Я бы отнёсся к этому скептически.",
+      "examples": [
+        "Did you hear about the shark photo? Apparently, it was fake.",
+        "According to the article, the fire had started in the kitchen.",
+        "It turned out that the photo had been edited.",
+        "I'd take that with a pinch of salt — it's not a reliable website."
+      ],
+      "task": {
+        "prompt": "Запишите пересказ новости (около 2 минут), которую вы недавно прочитали или услышали: что случилось, кто что сказал, что выяснилось позже. В конце оцените, насколько надёжен источник.",
+        "checklist": [
+          "Начали с Did you hear about…? или Apparently…",
+          "Минимум три косвенные речи со сдвигом времён",
+          "Past Perfect для того, что случилось раньше",
+          "Есть It turned out that…",
+          "Оценили источник"
+        ],
+        "seconds": 120,
+        "model": "Did you hear about the bus driver in Bristol? I read about it this morning. Apparently, an elderly man had fallen asleep on a night bus and missed his stop several times. When the driver noticed, the bus had already reached the end of the route. According to the article, the man told the driver that he had been visiting his daughter in hospital and hadn't slept for two days. So the driver decided to take him home — twenty minutes off the route. A passenger filmed it and posted the video, and it went viral. The bus company said at first that drivers weren't allowed to change the route, but it turned out that the manager was so impressed that he gave the driver an award. It's a nice story. I read it on the BBC website, so I think it's reliable — but you never know these days!"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["turned out", "It", "that", "the photo", "was fake"], "answer": "It turned out that the photo was fake", "ru": "Оказалось, что фото было фейком" },
+        { "id": "sp2", "type": "choice", "prompt": "«Говорят, судя по всему…» — это…", "options": ["Apparently", "Obviously", "Actually"], "answer": "Apparently" },
+        { "id": "sp3", "type": "choice", "prompt": "Как выразить сомнение?", "options": ["I'd take that with a pinch of salt.", "I'd take that with sugar.", "I take it very salty."], "answer": "I'd take that with a pinch of salt." },
+        { "id": "sp4", "type": "order", "words": ["to", "According", "the article", ",", "nobody was hurt"], "answer": "According to the article , nobody was hurt", "ru": "Согласно статье, никто не пострадал" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "When we arrived, the film ___.", "options": ["had already started", "already started", "has already started"], "answer": "had already started" },
+    { "id": "t2", "type": "choice", "prompt": "«I'm hungry.» → He said he ___ hungry.", "options": ["was", "is", "has been"], "answer": "was" },
+    { "id": "t3", "type": "choice", "prompt": "«I've finished.» → She said she ___.", "options": ["had finished", "has finished", "finished"], "answer": "had finished" },
+    { "id": "t4", "type": "choice", "prompt": "He ___ me that he was leaving.", "options": ["told", "said", "talked"], "answer": "told" },
+    { "id": "t5", "type": "choice", "prompt": "She asked me where ___.", "options": ["I lived", "did I live", "do I live"], "answer": "I lived" },
+    { "id": "t6", "type": "choice", "prompt": "Человек, видевший преступление, —…", "options": ["a witness", "a victim", "a source"], "answer": "a witness" },
+    { "id": "t7", "type": "choice", "prompt": "He ___ stealing the car. (отрицал)", "options": ["denied", "admitted", "announced"], "answer": "denied" },
+    { "id": "t8", "type": "choice", "prompt": "Как правильно?", "options": ["\"I'm fine,\" she said.", "\"I'm fine.\" she said.", "\"I'm fine\", she said."], "answer": "\"I'm fine,\" she said." },
+    { "id": "t9", "type": "listen", "audio": "He said he'd already eaten.", "prompt": "Что вы услышали?", "options": ["He said he'd already eaten.", "He said he already eats.", "He said he'll eat already."], "answer": "He said he'd already eaten." },
+    { "id": "t10", "type": "dictation", "text": "She told me that she had seen the accident." },
+    { "id": "t11", "type": "order", "words": ["warned", "They", "us", "not", "to", "go out"], "answer": "They warned us not to go out" },
+    { "id": "t12", "type": "gap", "prompt": "«Do you like it?» → He asked ___ I liked it.", "answer": ["if", "whether"] }
+  ]
+}

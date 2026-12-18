@@ -1,0 +1,254 @@
+{
+  "level": "A2",
+  "unit": 2,
+  "title": "Travel and transport",
+  "titleRu": "Путешествия и транспорт",
+  "goal": "Купить билет, спросить о пересадке и задержке, рассказать историю из поездки: что происходило, когда что-то случилось.",
+  "lessons": [
+    {
+      "id": "a2-u02-grammar-past-continuous",
+      "level": "A2",
+      "unit": 2,
+      "section": "grammar",
+      "title": "Past Continuous: I was waiting for the bus when it started to rain",
+      "titleRu": "Past Continuous: фон истории",
+      "situation": "Вы рассказываете, что случилось в дороге",
+      "explanation": "**Past Continuous** описывает действие, которое **было в процессе** в какой-то момент прошлого. Это «фон» истории.\n\n### Форма: was / were + -ing\n- I / he / she **was waiting**\n- you / we / they **were sitting**\n- Отрицание: I **wasn't sleeping**. Вопрос: **Were** you **driving**?\n\n### Фон + событие: when и while\n- I **was waiting** for the bus **when** it **started** to rain.\n  длинное действие (Continuous) прервал короткий момент (Simple)\n- **While** we **were driving**, the car **broke down**.\n- **when** + короткое событие, **while** + длительный процесс.\n\n### Два процесса одновременно\n- I **was reading** while my wife **was sleeping**.\n\n### Глаголы, которые не ставят в Continuous\nknow, like, want, need, believe: не «I was knowing», а **I knew**.",
+      "examples": [
+        "I was sleeping when the plane landed.",
+        "While we were waiting at the airport, we met an old friend.",
+        "What were you doing at 8 o'clock last night?",
+        "The sun was shining and people were swimming in the sea."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "gap", "prompt": "I ___ reading when the train stopped. (быть)", "answer": "was" },
+        { "id": "g2", "type": "gap", "prompt": "They ___ waiting for a taxi when it started to snow.", "answer": "were" },
+        { "id": "g3", "type": "choice", "prompt": "While I ___ to work, I saw an accident.", "options": ["was driving", "drove", "drive"], "answer": "was driving" },
+        { "id": "g4", "type": "choice", "prompt": "We were having dinner when the phone ___.", "options": ["rang", "was ringing", "rings"], "answer": "rang", "explain": "Короткое событие, которое прервало процесс, — Past Simple." },
+        { "id": "g5", "type": "choice", "prompt": "___ you sleeping when I called?", "options": ["Were", "Was", "Did"], "answer": "Were" },
+        { "id": "g6", "type": "choice", "prompt": "Где ошибка?", "options": ["I was knowing the answer.", "I knew the answer.", "I was looking for the answer."], "answer": "I was knowing the answer.", "explain": "know не ставится в Continuous." },
+        { "id": "g7", "type": "order", "words": ["were", "What", "doing", "you", "at 8 p.m.", "?"], "answer": "What were you doing at 8 p.m. ?", "ru": "Что ты делал в 8 вечера?" },
+        { "id": "g8", "type": "gap", "prompt": "___ we were flying, the baby cried all the time. (пока)", "answer": "While" }
+      ]
+    },
+    {
+      "id": "a2-u02-vocabulary-transport",
+      "level": "A2",
+      "unit": 2,
+      "section": "vocabulary",
+      "title": "Tickets, platforms and delays",
+      "titleRu": "Билеты, транспорт и дорога",
+      "situation": "Вы на вокзале или в аэропорту",
+      "explanation": "### Билеты\n- **single (амер. one-way) / return (амер. round-trip) ticket** — в одну сторону / туда и обратно\n- **book a ticket** — забронировать, **fare** — стоимость проезда\n\n### В пути\n- **catch / miss** the train — успеть / опоздать на поезд\n- **get on / get off** — сесть / выйти (автобус, поезд, самолёт)\n- **get in / get out of** — сесть / выйти (машина, такси)\n- **change trains** — сделать пересадку\n- **platform** — платформа, **gate** — выход на посадку\n- **delayed** — задерживается, **cancelled** — отменён\n\n### Аэропорт\n**check in** — регистрироваться, **boarding pass** — посадочный талон, **luggage** — багаж (неисчисляемое: some luggage, a piece of luggage), **hand luggage** — ручная кладь.",
+      "examples": [
+        "A return ticket to Oxford, please.",
+        "Hurry up, or we'll miss the train!",
+        "Our flight was delayed for three hours.",
+        "You need to change trains at Birmingham."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Билет туда и обратно (брит.) — это…", "options": ["a return ticket", "a single ticket", "a back ticket"], "answer": "a return ticket" },
+        { "id": "v2", "type": "choice", "prompt": "We arrived too late and ___ the bus.", "options": ["missed", "lost", "caught"], "answer": "missed" },
+        { "id": "v3", "type": "gap", "prompt": "Get ___ the bus at the third stop. (выйти)", "answer": "off" },
+        { "id": "v4", "type": "choice", "prompt": "Рейс не состоится. Он…", "options": ["cancelled", "delayed", "boarded"], "answer": "cancelled" },
+        { "id": "v5", "type": "choice", "prompt": "Как правильно?", "options": ["I have two pieces of luggage.", "I have two luggages.", "I have two luggage."], "answer": "I have two pieces of luggage." },
+        { "id": "v6", "type": "gap", "prompt": "You must ___ in two hours before the flight. (регистрироваться)", "answer": "check" }
+      ],
+      "vocab": [
+        { "word": "return ticket", "ipa": "/rɪˈtɜːn ˌtɪkɪt/", "ru": "билет туда и обратно", "level": "A2", "tags": ["travel"], "example": "A return ticket to Leeds, please." },
+        { "word": "single ticket", "ipa": "/ˈsɪŋɡəl ˌtɪkɪt/", "ru": "билет в одну сторону", "level": "A2", "tags": ["travel"], "example": "Just a single ticket, thanks." },
+        { "word": "book", "ipa": "/bʊk/", "ru": "бронировать", "level": "A2", "tags": ["travel"], "example": "I booked the tickets online." },
+        { "word": "miss", "ipa": "/mɪs/", "ru": "опоздать на (транспорт); скучать", "level": "A2", "tags": ["travel"], "example": "I missed the last bus." },
+        { "word": "catch", "ipa": "/kætʃ/", "ru": "успеть на (транспорт)", "level": "A2", "tags": ["travel"], "example": "We caught the 8:15 train." },
+        { "word": "get off", "ipa": "/ˌɡet ˈɒf/", "ru": "выходить (из автобуса, поезда)", "level": "A2", "tags": ["travel"], "example": "Get off at the next stop." },
+        { "word": "change trains", "ipa": "/ˌtʃeɪndʒ ˈtreɪnz/", "ru": "делать пересадку", "level": "A2", "tags": ["travel"], "example": "Do I need to change trains?" },
+        { "word": "platform", "ipa": "/ˈplætfɔːm/", "ru": "платформа", "level": "A2", "tags": ["travel"], "example": "The train leaves from platform 4." },
+        { "word": "delayed", "ipa": "/dɪˈleɪd/", "ru": "задержанный", "level": "A2", "tags": ["travel"], "example": "The flight is delayed." },
+        { "word": "cancelled", "ipa": "/ˈkænsəld/", "ru": "отменённый", "level": "A2", "tags": ["travel"], "example": "Our train was cancelled." },
+        { "word": "check in", "ipa": "/ˌtʃek ˈɪn/", "ru": "регистрироваться", "level": "A2", "tags": ["airport"], "example": "Where do we check in?" },
+        { "word": "boarding pass", "ipa": "/ˈbɔːdɪŋ ˌpɑːs/", "ru": "посадочный талон", "level": "A2", "tags": ["airport"], "example": "Can I see your boarding pass?" },
+        { "word": "luggage", "ipa": "/ˈlʌɡɪdʒ/", "ru": "багаж", "level": "A2", "tags": ["airport"], "example": "How much luggage have you got?" },
+        { "word": "gate", "ipa": "/ɡeɪt/", "ru": "выход на посадку", "level": "A2", "tags": ["airport"], "example": "Go to gate 12." },
+        { "word": "journey", "ipa": "/ˈdʒɜːni/", "ru": "поездка, путь", "level": "A2", "tags": ["travel"], "example": "How was your journey?" },
+        { "word": "fare", "ipa": "/feə/", "ru": "плата за проезд", "level": "A2", "tags": ["travel"], "example": "The bus fare is two euros." }
+      ]
+    },
+    {
+      "id": "a2-u02-phonetics-word-stress",
+      "level": "A2",
+      "unit": 2,
+      "section": "phonetics",
+      "title": "HOtel or hoTEL? Word stress",
+      "titleRu": "Ударение в словах",
+      "situation": "Вы говорите названия мест и слова о путешествиях",
+      "explanation": "Неправильное ударение мешает пониманию сильнее, чем неточный звук. Многие слова похожи на русские, но ударение у них другое.\n\n### Слова-ловушки\n- ho**TEL** — как в русском, но **TIC**ket, **TAX**i\n- **AIR**port, **PLAT**form, **TOUR**ist\n- a**BROAD** — за границей, de**LAYED**\n- **COM**fortable — три слога: «КАМФ-тэбл»\n- **VE**getable, **IN**teresting — середина проглатывается\n\n### Сложные существительные\nУдарение обычно на **первой** части: **BUS** stop, **TRAIN** station, **BOARD**ing pass, **CAR** park.\n\n### Безударные слоги ослабляются до /ə/\nIn **trav**el**ler** второй и третий слоги звучат быстро и нечётко — так и должно быть.",
+      "examples": [
+        "The airport is far from the hotel.",
+        "It was a comfortable journey.",
+        "Where's the bus stop?"
+      ],
+      "minimalPairs": [
+        { "a": "hotel", "b": "hostel", "ipaA": "/həʊˈtel/", "ipaB": "/ˈhɒstəl/" },
+        { "a": "desert", "b": "dessert", "ipaA": "/ˈdezət/", "ipaB": "/dɪˈzɜːt/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Где ударение в «hotel»?", "options": ["ho-TEL", "HO-tel"], "answer": "ho-TEL" },
+        { "id": "p2", "type": "choice", "prompt": "Где ударение в «airport»?", "options": ["AIR-port", "air-PORT"], "answer": "AIR-port" },
+        { "id": "p3", "type": "choice", "prompt": "Где ударение в «abroad»?", "options": ["a-BROAD", "A-broad"], "answer": "a-BROAD" },
+        { "id": "p4", "type": "choice", "prompt": "Сколько слогов слышно в «comfortable»?", "options": ["Три", "Четыре", "Пять"], "answer": "Три" },
+        { "id": "p5", "type": "listen", "audio": "dessert", "prompt": "Какое слово вы услышали?", "options": ["desert", "dessert"], "answer": "dessert", "explain": "dessert — десерт, ударение на втором слоге." },
+        { "id": "p6", "type": "listen", "audio": "Where is the bus stop?", "prompt": "Что ищет человек?", "options": ["the bus stop", "the bus station", "the boss"], "answer": "the bus stop" }
+      ]
+    },
+    {
+      "id": "a2-u02-spelling-british-american",
+      "level": "A2",
+      "unit": 2,
+      "section": "spelling",
+      "title": "Colour or color? British and American spelling",
+      "titleRu": "Британское и американское написание",
+      "situation": "Вы читаете сайты путешествий из разных стран",
+      "explanation": "Оба варианта правильные. Главное — **не смешивать** их в одном тексте.\n\n### Основные различия\n- **-our / -or**: colour → color, favourite → favorite, neighbour → neighbor\n- **-re / -er**: centre → center, theatre → theater, metre → meter\n- **-ise / -ize**: organise → organize, realise → realize\n- **-ll- / -l-**: travelled → traveled, cancelled → canceled\n- **-ogue / -og**: catalogue → catalog\n\n### Разные слова\n- **flat** / apartment, **lift** / elevator, **underground** / subway\n- **timetable** / schedule, **queue** / line, **petrol** / gas",
+      "examples": [
+        "My favourite place in the city centre is the theatre. (брит.)",
+        "My favorite place downtown is the theater. (амер.)",
+        "We travelled by underground. / We traveled by subway."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Британский вариант «center» — это…", "options": ["centre", "centr", "senter"], "answer": "centre" },
+        { "id": "s2", "type": "choice", "prompt": "Американский вариант «colour» — это…", "options": ["color", "colur", "coller"], "answer": "color" },
+        { "id": "s3", "type": "choice", "prompt": "Американское «elevator» в Британии называют…", "options": ["lift", "underground", "flat"], "answer": "lift" },
+        { "id": "s4", "type": "gap", "prompt": "travel → ___ (британское Past Simple)", "answer": "travelled" },
+        { "id": "s5", "type": "dictation", "text": "My favourite colour is green.", "hint": "Британское написание" },
+        { "id": "s6", "type": "dictation", "text": "We met in the city centre.", "hint": "centre — британское" }
+      ]
+    },
+    {
+      "id": "a2-u02-reading-train",
+      "level": "A2",
+      "unit": 2,
+      "section": "reading",
+      "title": "The longest train journey of my life",
+      "titleRu": "Самая долгая поездка на поезде",
+      "situation": "Рассказ путешественника на сайте о поездах",
+      "explanation": "В истории действия идут по порядку, а фон описан через Past Continuous. Следите за последовательностью событий: часть вопросов о том, что было раньше, а что позже.",
+      "text": "Three years ago I decided to travel from Moscow to Vladivostok by train. The journey takes almost seven days, and many people told me I was crazy.\n\nI shared a compartment with three people: a grandmother who was going to visit her son, a young soldier and a quiet man who was reading the same thick book all week. On the first day nobody talked much. But on the second evening, while we were drinking tea, the grandmother took out a huge bag of homemade pies. After that, we were friends.\n\nEvery day the view from the window was different. One morning I woke up and we were travelling next to Lake Baikal. The water was so blue that I thought I was dreaming. I took about three hundred photos that day.\n\nThe hardest part was the time. We crossed seven time zones, and I never knew what time it was. Once I ate lunch at 4 a.m. Moscow time!\n\nWhen we finally arrived in Vladivostok, I was tired and dirty, but happy. The quiet man finished his book on the last day. He gave it to me — and I still haven't read it.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "How long does the journey take?", "options": ["Almost seven days", "Three days", "Three years"], "answer": "Almost seven days" },
+        { "id": "r2", "type": "choice", "prompt": "Why was the grandmother on the train?", "options": ["She was going to visit her son.", "She was a soldier's mother.", "She was selling pies."], "answer": "She was going to visit her son." },
+        { "id": "r3", "type": "choice", "prompt": "When did the passengers become friends?", "options": ["On the second evening", "On the first day", "In Vladivostok"], "answer": "On the second evening" },
+        { "id": "r4", "type": "choice", "prompt": "What was the hardest part of the trip?", "options": ["The time zones", "The food", "The other passengers"], "answer": "The time zones" },
+        { "id": "r5", "type": "gap", "prompt": "The writer took about ___ photos of Lake Baikal.", "answer": ["three hundred", "300"] },
+        { "id": "r6", "type": "choice", "prompt": "What did the quiet man give the writer?", "options": ["His book", "Some pies", "A photo"], "answer": "His book" }
+      ]
+    },
+    {
+      "id": "a2-u02-listening-station",
+      "level": "A2",
+      "unit": 2,
+      "section": "listening",
+      "title": "At the ticket office",
+      "titleRu": "В билетной кассе",
+      "situation": "Пассажирка покупает билет и узнаёт о пересадке",
+      "explanation": "Слушайте числа: время, номер платформы, цену. Перед прослушиванием посмотрите на вопросы, чтобы знать, что ловить.",
+      "dialogue": [
+        { "speaker": "Clerk", "text": "Good morning. Where to?" },
+        { "speaker": "Elena", "text": "Hi. I'd like a return ticket to York, please." },
+        { "speaker": "Clerk", "text": "Coming back today?" },
+        { "speaker": "Elena", "text": "No, on Sunday." },
+        { "speaker": "Clerk", "text": "OK, that's forty-two pounds fifty." },
+        { "speaker": "Elena", "text": "Is there a direct train?" },
+        { "speaker": "Clerk", "text": "Not this morning, I'm afraid. The 10:20 is cancelled. Take the 10:45 and change at Leeds." },
+        { "speaker": "Elena", "text": "Which platform does it leave from?" },
+        { "speaker": "Clerk", "text": "Platform six. And it's running five minutes late today." },
+        { "speaker": "Elena", "text": "Thanks. Can I pay by card?" },
+        { "speaker": "Clerk", "text": "Of course. Have a good journey!" }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What kind of ticket does Elena buy?", "options": ["Return", "Single", "First class"], "answer": "Return" },
+        { "id": "l2", "type": "choice", "prompt": "How much is the ticket?", "options": ["£42.50", "£24.50", "£42.15"], "answer": "£42.50" },
+        { "id": "l3", "type": "choice", "prompt": "Why can't she take the 10:20?", "options": ["It's cancelled.", "It's full.", "It's too expensive."], "answer": "It's cancelled." },
+        { "id": "l4", "type": "choice", "prompt": "Where must she change trains?", "options": ["At Leeds", "At York", "At platform six"], "answer": "At Leeds" },
+        { "id": "l5", "type": "listen", "audio": "It's running five minutes late.", "prompt": "Что с поездом?", "options": ["Он опаздывает на 5 минут.", "Он уходит через 5 минут.", "Он идёт 5 часов."], "answer": "Он опаздывает на 5 минут." }
+      ]
+    },
+    {
+      "id": "a2-u02-writing-story",
+      "level": "A2",
+      "unit": 2,
+      "section": "writing",
+      "title": "A travel story",
+      "titleRu": "История из поездки",
+      "situation": "Конкурс историй на сайте путешествий: «My worst / best journey»",
+      "explanation": "### Структура истории\n1. **Фон**: когда, где, кто, какая погода — Past Continuous и Past Simple.\n   *Last summer I was travelling to Batumi with my brother. It was raining.*\n2. **Событие**: что пошло не так — **when / suddenly**.\n   *We were waiting at the airport when suddenly they cancelled our flight.*\n3. **Что сделали**: **so, then, in the end**.\n4. **Финал и чувства**: *In the end, it was the best trip of my life.*\n\n### Полезные слова\n**suddenly** — вдруг, **luckily** — к счастью, **unfortunately** — к сожалению, **in the end** — в итоге.",
+      "examples": [
+        "Last winter I was flying to Istanbul when suddenly the pilot made an announcement.",
+        "Unfortunately, our bags didn't arrive. Luckily, the hotel gave us toothbrushes."
+      ],
+      "task": {
+        "prompt": "Напишите историю о поездке (100–120 слов), реальную или придуманную, в которой что-то пошло не так. Начните с фона, потом событие, ваши действия и итог.",
+        "checklist": [
+          "Фон в Past Continuous: was / were + -ing",
+          "Событие с when или suddenly",
+          "Минимум два слова: luckily, unfortunately, in the end",
+          "Лексика транспорта: miss, delayed, change…",
+          "Есть вывод или ваши чувства"
+        ],
+        "model": "Last summer I was travelling from Dushanbe to Tbilisi with my brother. We were sitting in the airport café and drinking coffee when suddenly we heard our names. We missed the last call for our flight! We ran to the gate, but it was too late. Unfortunately, the next flight was the following morning. Luckily, the airline gave us a hotel room. In the evening, while we were walking around the city, we found an amazing little restaurant. In the end, the delay was the best part of the trip — and now we always check the time at airports!"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Какое слово вводит неожиданное событие?", "options": ["suddenly", "usually", "finally"], "answer": "suddenly" },
+        { "id": "w2", "type": "gap", "prompt": "___, we found our bags at the next airport. (к счастью)", "answer": "Luckily" },
+        { "id": "w3", "type": "order", "words": ["walking", "We", "when", "were", "it", "started", "raining"], "answer": "We were walking when it started raining", "ru": "Мы гуляли, когда начался дождь" },
+        { "id": "w4", "type": "choice", "prompt": "«В итоге» — это…", "options": ["In the end", "At the end of", "Finally at"], "answer": "In the end" }
+      ]
+    },
+    {
+      "id": "a2-u02-speaking-tickets",
+      "level": "A2",
+      "unit": 2,
+      "section": "speaking",
+      "title": "Buy a ticket and tell a travel story",
+      "titleRu": "Купите билет и расскажите историю",
+      "situation": "Вокзал за границей и разговор с попутчиком",
+      "explanation": "### В кассе\n- **A single / return to…, please.**\n- **What time is the next train to…?**\n- **Do I need to change?**\n- **Which platform does it leave from?**\n- **How long does it take?** — Сколько ехать?\n\n### Если не поняли\n- **Sorry, could you repeat the platform number?**\n- **Could you write it down, please?**\n\n### История попутчику\nНачните с **Once…** — Однажды… или **A few years ago…**",
+      "examples": [
+        "What time is the next train to Manchester?",
+        "How long does it take? — About two hours.",
+        "A few years ago I was travelling in Georgia when…"
+      ],
+      "task": {
+        "prompt": "Запишите две части (до 90 секунд): 1) диалог в кассе за себя: купите билет, спросите время, пересадку и платформу; 2) короткая история попутчику о необычной поездке.",
+        "checklist": [
+          "Спросил(а) время, пересадку и платформу",
+          "Использовал(а) Could you…? для вежливости",
+          "В истории есть was / were + -ing и when",
+          "Ударение: HOtel → hoTEL, AIRport",
+          "Есть финал истории"
+        ],
+        "seconds": 90,
+        "model": "Hi, a return ticket to Oxford, please. What time is the next train? Ten fifteen, great. Do I need to change? OK, at Reading. And which platform does it leave from? Platform two. Thank you!\n\nYou know, a few years ago I was travelling by bus in Uzbekistan when the bus broke down in the middle of nowhere. While we were waiting, a farmer came and invited everybody for tea and melons. We waited for four hours, but it was a great afternoon!"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["does", "How", "take", "long", "it", "?"], "answer": "How long does it take ?", "ru": "Сколько времени занимает (поездка)?" },
+        { "id": "sp2", "type": "order", "words": ["need", "Do", "change", "I", "to", "?"], "answer": "Do I need to change ?", "ru": "Мне нужно делать пересадку?" },
+        { "id": "sp3", "type": "choice", "prompt": "Вы не расслышали номер платформы. Что сказать?", "options": ["Sorry, could you repeat the platform number?", "What platform? Say again!", "Platform? I don't know."], "answer": "Sorry, could you repeat the platform number?" },
+        { "id": "sp4", "type": "choice", "prompt": "Как начать историю «Однажды…»?", "options": ["Once…", "One time ago…", "In one day…"], "answer": "Once…" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "gap", "prompt": "I ___ sleeping when you called. (быть)", "answer": "was" },
+    { "id": "t2", "type": "choice", "prompt": "While they ___ dinner, the lights went out.", "options": ["were having", "had", "have"], "answer": "were having" },
+    { "id": "t3", "type": "choice", "prompt": "I was walking home when I ___ an old friend.", "options": ["met", "was meeting", "meet"], "answer": "met" },
+    { "id": "t4", "type": "choice", "prompt": "We got up late and ___ the train.", "options": ["missed", "lost", "passed"], "answer": "missed" },
+    { "id": "t5", "type": "choice", "prompt": "The flight is ___. It's two hours late.", "options": ["delayed", "cancelled", "booked"], "answer": "delayed" },
+    { "id": "t6", "type": "gap", "prompt": "Get ___ the train at Leeds and change. (выйти)", "answer": "off" },
+    { "id": "t7", "type": "choice", "prompt": "Где ударение в «hotel»?", "options": ["ho-TEL", "HO-tel"], "answer": "ho-TEL" },
+    { "id": "t8", "type": "choice", "prompt": "Британское написание:", "options": ["theatre", "theater", "theatr"], "answer": "theatre" },
+    { "id": "t9", "type": "order", "words": ["platform", "Which", "it", "does", "leave", "from", "?"], "answer": "Which platform does it leave from ?" },
+    { "id": "t10", "type": "dictation", "text": "Our train was delayed." },
+    { "id": "t11", "type": "choice", "prompt": "Как правильно?", "options": ["How much luggage have you got?", "How many luggages have you got?", "How much luggages?"], "answer": "How much luggage have you got?" },
+    { "id": "t12", "type": "gap", "prompt": "___, the pilot said we had a problem. (вдруг)", "answer": "Suddenly" }
+  ]
+}

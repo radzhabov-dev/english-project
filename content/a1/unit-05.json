@@ -1,0 +1,266 @@
+{
+  "level": "A1",
+  "unit": 5,
+  "title": "Shopping and prices",
+  "titleRu": "Покупки и цены",
+  "goal": "Спросить цену и размер, понять числа на слух, купить вещь в магазине или на рынке и попросить другой цвет или размер.",
+  "lessons": [
+    {
+      "id": "a1-u05-grammar-this-that",
+      "level": "A1",
+      "unit": 5,
+      "section": "grammar",
+      "title": "This, that, these, those. How much is it?",
+      "titleRu": "This / that / these / those, how much / how many",
+      "situation": "Вы в магазине показываете на вещи и спрашиваете цену",
+      "explanation": "### Этот или тот?\n- один предмет: **this** (этот) / **that** (тот)\n- несколько: **these** (эти) / **those** (те)\n\nПримеры: **This** bag is nice. **That** shop is closed. **These** shoes are cheap. **Those** apples look fresh.\n\n### Сколько стоит?\n- **How much is** this T-shirt? — It's ten pounds.\n- **How much are** these jeans? — They're thirty dollars.\n- Брюки, джинсы, очки, ножницы — всегда во множественном числе: **these jeans are**…\n\n### How much или how many?\n- **How many** — со считаемыми: How many apples do you need?\n- **How much** — с неисчисляемыми и с ценой: How much milk? How much is it?\n\n### One / ones — чтобы не повторять слово\n- I like the red bag. — The blue **one** is nicer.\n- Not these shoes, those **ones**.",
+      "examples": [
+        "How much is this jacket? — It's forty-five euros.",
+        "How much are those sunglasses?",
+        "These apples are two dollars a kilo.",
+        "I don't like the black one. Have you got a white one?"
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "How much ___ these shoes?", "options": ["are", "is", "am"], "answer": "are" },
+        { "id": "g2", "type": "choice", "prompt": "___ shirt here is nice. (одна вещь, рядом)", "options": ["This", "These", "Those"], "answer": "This" },
+        { "id": "g3", "type": "choice", "prompt": "Look at ___ cars over there! (несколько, далеко)", "options": ["those", "these", "that"], "answer": "those" },
+        { "id": "g4", "type": "choice", "prompt": "How ___ apples do you want?", "options": ["many", "much", "more"], "answer": "many", "explain": "apples можно посчитать → many." },
+        { "id": "g5", "type": "choice", "prompt": "How ___ is this bag?", "options": ["much", "many", "cost"], "answer": "much", "explain": "Про цену — How much." },
+        { "id": "g6", "type": "gap", "prompt": "These jeans ___ too small. (быть)", "answer": "are", "explain": "jeans — всегда множественное число." },
+        { "id": "g7", "type": "gap", "prompt": "I don't like the green T-shirt. I'd like the red ___.", "answer": "one" },
+        { "id": "g8", "type": "order", "words": ["much", "this", "How", "is", "?"], "answer": "How much is this ?", "ru": "Сколько это стоит?" },
+        { "id": "g9", "type": "choice", "prompt": "Где ошибка?", "options": ["This shoes are new.", "These shoes are new.", "This shirt is new."], "answer": "This shoes are new.", "explain": "shoes — много, значит these." },
+        { "id": "g10", "type": "gap", "prompt": "How much ___ those glasses?", "answer": "are" }
+      ]
+    },
+    {
+      "id": "a1-u05-vocabulary-shopping",
+      "level": "A1",
+      "unit": 5,
+      "section": "vocabulary",
+      "title": "Numbers, money and colours",
+      "titleRu": "Числа, деньги, цвета и магазины",
+      "situation": "Вы покупаете одежду и продукты",
+      "explanation": "### Большие числа\n- 100 — **a hundred**, 250 — **two hundred and fifty** (в британском варианте с and)\n- 1,000 — **a thousand**. Запятая в английских числах разделяет тысячи: 1,500 = 1500.\n- Точка — дробная часть: £4.99 = four ninety-nine / four pounds ninety-nine.\n\n### Деньги\n- **price** — цена, **cheap** — дешёвый, **expensive** — дорогой\n- **cash** — наличные, **card** — карта, **change** — сдача\n- **It costs…** — Это стоит… / **It's on sale** — со скидкой\n\n### В магазине\n- **size** — размер, **try on** — примерить, **fitting room** — примерочная\n- Цвета: **black, white, red, blue, green, yellow, grey, brown, pink**",
+      "examples": [
+        "This dress is very expensive. It costs three hundred dollars!",
+        "Can I try it on? — Sure, the fitting room is over there.",
+        "Do you have it in a bigger size?",
+        "Here's your change."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "350 — это…", "options": ["three hundred and fifty", "thirty-five hundred", "three hundreds fifty"], "answer": "three hundred and fifty" },
+        { "id": "v2", "type": "gap", "prompt": "It's only $2. It's very ___. (дешёвый)", "answer": "cheap" },
+        { "id": "v3", "type": "choice", "prompt": "«Можно примерить?» — это…", "options": ["Can I try it on?", "Can I put it?", "Can I test it?"], "answer": "Can I try it on?" },
+        { "id": "v4", "type": "choice", "prompt": "Вам дают деньги обратно после оплаты. Это…", "options": ["change", "cash", "price"], "answer": "change" },
+        { "id": "v5", "type": "gap", "prompt": "Do you pay by card or in ___? (наличные)", "answer": "cash" },
+        { "id": "v6", "type": "choice", "prompt": "The sky is…", "options": ["blue", "brown", "pink"], "answer": "blue" },
+        { "id": "v7", "type": "choice", "prompt": "£12.50 читается…", "options": ["twelve pounds fifty", "twelve fifty pounds point", "one two five zero"], "answer": "twelve pounds fifty" }
+      ],
+      "vocab": [
+        { "word": "how much", "ipa": "/haʊ ˈmʌtʃ/", "ru": "сколько (стоит)", "level": "A1", "tags": ["shopping"], "example": "How much is it?" },
+        { "word": "price", "ipa": "/praɪs/", "ru": "цена", "level": "A1", "tags": ["shopping"], "example": "What's the price?" },
+        { "word": "cheap", "ipa": "/tʃiːp/", "ru": "дешёвый", "level": "A1", "tags": ["shopping"], "example": "The market is cheap." },
+        { "word": "expensive", "ipa": "/ɪkˈspensɪv/", "ru": "дорогой", "level": "A1", "tags": ["shopping"], "example": "This phone is too expensive." },
+        { "word": "cost", "ipa": "/kɒst/", "ru": "стоить", "level": "A1", "tags": ["shopping"], "example": "It costs ten euros." },
+        { "word": "cash", "ipa": "/kæʃ/", "ru": "наличные", "level": "A1", "tags": ["money"], "example": "Can I pay in cash?" },
+        { "word": "change", "ipa": "/tʃeɪndʒ/", "ru": "сдача", "level": "A1", "tags": ["money"], "example": "Here's your change." },
+        { "word": "size", "ipa": "/saɪz/", "ru": "размер", "level": "A1", "tags": ["shopping"], "example": "What size are you?" },
+        { "word": "try on", "ipa": "/ˌtraɪ ˈɒn/", "ru": "примерять", "level": "A1", "tags": ["shopping"], "example": "Can I try on these jeans?" },
+        { "word": "buy", "ipa": "/baɪ/", "ru": "покупать", "level": "A1", "tags": ["shopping"], "example": "I want to buy a present." },
+        { "word": "sell", "ipa": "/sel/", "ru": "продавать", "level": "A1", "tags": ["shopping"], "example": "Do you sell phone cases?" },
+        { "word": "shop", "ipa": "/ʃɒp/", "ru": "магазин", "level": "A1", "tags": ["places"], "example": "The shop opens at nine." },
+        { "word": "market", "ipa": "/ˈmɑːkɪt/", "ru": "рынок", "level": "A1", "tags": ["places"], "example": "I buy fruit at the market." },
+        { "word": "hundred", "ipa": "/ˈhʌndrəd/", "ru": "сто", "level": "A1", "tags": ["numbers"], "example": "It's a hundred dollars." },
+        { "word": "thousand", "ipa": "/ˈθaʊzənd/", "ru": "тысяча", "level": "A1", "tags": ["numbers"], "example": "A thousand roubles, please." },
+        { "word": "colour", "ipa": "/ˈkʌlə/", "ru": "цвет", "level": "A1", "tags": ["colours"], "example": "What colour is it?" },
+        { "word": "grey", "ipa": "/ɡreɪ/", "ru": "серый", "level": "A1", "tags": ["colours"], "example": "A grey jacket, please." },
+        { "word": "brown", "ipa": "/braʊn/", "ru": "коричневый", "level": "A1", "tags": ["colours"], "example": "I like brown shoes." },
+        { "word": "bag", "ipa": "/bæɡ/", "ru": "сумка; пакет", "level": "A1", "tags": ["shopping"], "example": "Do you need a bag?" },
+        { "word": "receipt", "ipa": "/rɪˈsiːt/", "ru": "чек", "level": "A1", "tags": ["money"], "example": "Can I have the receipt, please?" }
+      ]
+    },
+    {
+      "id": "a1-u05-phonetics-teen-ty",
+      "level": "A1",
+      "unit": 5,
+      "section": "phonetics",
+      "title": "Fifteen or fifty?",
+      "titleRu": "Ударение: -teen и -ty",
+      "situation": "Продавец называет цену, и вы не уверены: 15 или 50?",
+      "explanation": "Числа на **-teen** и **-ty** легко перепутать на слух, а ошибка стоит денег.\n\n### Правило ударения\n- **-teen** (13–19): ударение в конце, долгий /iː/ — thir**TEEN**, fif**TEEN**, nine**TEEN**\n- **-ty** (30, 40…): ударение в начале, короткий слабый конец — **THIR**ty, **FIF**ty, **NINE**ty\n\n### Ещё одна подсказка\nВ американском английском **t** в -ty часто звучит мягко, почти как «д»: forty → «фóрди».\n\n### Если сомневаетесь — уточните\n- **Sorry, fifteen or fifty?**\n- **One five or five zero?**",
+      "examples": [
+        "It's fifteen dollars. — Fifteen? OK.",
+        "The bus is at five forty.",
+        "Sorry, is that thirteen or thirty?"
+      ],
+      "minimalPairs": [
+        { "a": "thirteen", "b": "thirty", "ipaA": "/ˌθɜːˈtiːn/", "ipaB": "/ˈθɜːti/" },
+        { "a": "fifteen", "b": "fifty", "ipaA": "/ˌfɪfˈtiːn/", "ipaB": "/ˈfɪfti/" },
+        { "a": "eighteen", "b": "eighty", "ipaA": "/ˌeɪˈtiːn/", "ipaB": "/ˈeɪti/" },
+        { "a": "nineteen", "b": "ninety", "ipaA": "/ˌnaɪnˈtiːn/", "ipaB": "/ˈnaɪnti/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Где ударение в «sixteen»?", "options": ["six-TEEN", "SIX-teen"], "answer": "six-TEEN" },
+        { "id": "p2", "type": "choice", "prompt": "Где ударение в «sixty»?", "options": ["SIX-ty", "six-TY"], "answer": "SIX-ty" },
+        { "id": "p3", "type": "listen", "audio": "fifteen", "prompt": "Какое число вы услышали?", "options": ["15", "50"], "answer": "15" },
+        { "id": "p4", "type": "listen", "audio": "forty", "prompt": "Какое число вы услышали?", "options": ["14", "40"], "answer": "40" },
+        { "id": "p5", "type": "listen", "audio": "It's eighteen pounds.", "prompt": "Сколько стоит?", "options": ["£18", "£80", "£8"], "answer": "£18" },
+        { "id": "p6", "type": "listen", "audio": "It's ninety dollars.", "prompt": "Сколько стоит?", "options": ["$90", "$19", "$9"], "answer": "$90" },
+        { "id": "p7", "type": "choice", "prompt": "Как вежливо уточнить число?", "options": ["Sorry, thirteen or thirty?", "What? Again!", "Say number."], "answer": "Sorry, thirteen or thirty?" }
+      ]
+    },
+    {
+      "id": "a1-u05-spelling-numbers",
+      "level": "A1",
+      "unit": 5,
+      "section": "spelling",
+      "title": "Writing numbers in words",
+      "titleRu": "Числа словами",
+      "situation": "Вы пишете сумму в сообщении или заполняете чек",
+      "explanation": "В числах-словах несколько ловушек, где пишут не так, как слышат.\n\n### Запомните написание\n- **four** → **fourteen**, но **forty** (без u!)\n- **five** → **fifteen**, **fifty** (v меняется на f)\n- **three** → **thirteen**, **thirty**\n- **eight** → **eighteen** (одна t), **eighty**\n- **nine** → **ninety** (e остаётся), но **ninth**\n- **twelve** → **twelfth**\n\n### Дефис\nДесятки и единицы пишутся через дефис: **twenty-one**, **forty-five**, **ninety-nine**.\n\n### Порядковые\nfirst (1st), second (2nd), third (3rd), fourth (4th), fifth (5th) — нужны для дат и этажей.",
+      "examples": [
+        "Forty-four dollars and fifty cents.",
+        "The shop is on the second floor.",
+        "My birthday is on the twenty-first of May."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как пишется 40?", "options": ["forty", "fourty", "fourtee"], "answer": "forty" },
+        { "id": "s2", "type": "choice", "prompt": "Как пишется 15?", "options": ["fifteen", "fiveteen", "fifeteen"], "answer": "fifteen" },
+        { "id": "s3", "type": "gap", "prompt": "90 = ___", "answer": "ninety" },
+        { "id": "s4", "type": "gap", "prompt": "25 = twenty-___", "answer": "five" },
+        { "id": "s5", "type": "choice", "prompt": "3rd — это…", "options": ["third", "threeth", "thirth"], "answer": "third" },
+        { "id": "s6", "type": "dictation", "text": "It's forty dollars.", "hint": "Число — словом" },
+        { "id": "s7", "type": "dictation", "text": "It costs twelve pounds.", "hint": "cost + s" }
+      ]
+    },
+    {
+      "id": "a1-u05-reading-market",
+      "level": "A1",
+      "unit": 5,
+      "section": "reading",
+      "title": "Saturday market",
+      "titleRu": "Объявление о субботнем рынке",
+      "situation": "Вы видите объявление в подъезде и решаете, идти ли на рынок",
+      "explanation": "Объявления пишут коротко. Ищите ответы на вопросы «когда?», «где?», «сколько?». Не переживайте из-за незнакомых слов — смысл часто понятен из контекста.",
+      "text": "SATURDAY MARKET — every Saturday, 9 a.m. to 3 p.m., Central Square\n\nCome and buy fresh food from local farmers! Fruit and vegetables from £1 a kilo. Fresh bread and homemade cakes. Cheese and honey from the mountains.\n\nNot only food! Our second-hand stalls sell clothes, books and old records. Prices start at 50p. There is also a stall with handmade bags and jewellery.\n\nThis month only: buy three jars of honey and get one free!\n\nMost stalls take cards, but some only take cash. There is a cash machine next to the café.\n\nKids' corner from 10 to 12: face painting is free.\n\nPlease bring your own bags — plastic bags cost 20p.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "When is the market?", "options": ["On Saturdays", "Every day", "On Sundays"], "answer": "On Saturdays" },
+        { "id": "r2", "type": "gap", "prompt": "The market closes at ___ p.m.", "answer": ["3", "three"] },
+        { "id": "r3", "type": "choice", "prompt": "What can you buy at the second-hand stalls?", "options": ["Clothes, books and records", "Fruit and vegetables", "Cakes and honey"], "answer": "Clothes, books and records" },
+        { "id": "r4", "type": "choice", "prompt": "You buy three jars of honey. What do you get?", "options": ["One more jar free", "A free bag", "A cake"], "answer": "One more jar free" },
+        { "id": "r5", "type": "choice", "prompt": "All stalls take cards. True or false?", "options": ["True", "False"], "answer": "False", "explain": "«some only take cash»." },
+        { "id": "r6", "type": "choice", "prompt": "Where is the cash machine?", "options": ["Next to the café", "In the kids' corner", "The text doesn't say."], "answer": "Next to the café" },
+        { "id": "r7", "type": "choice", "prompt": "How much is a plastic bag?", "options": ["20p", "50p", "It's free."], "answer": "20p" }
+      ]
+    },
+    {
+      "id": "a1-u05-listening-shop",
+      "level": "A1",
+      "unit": 5,
+      "section": "listening",
+      "title": "Can I try it on?",
+      "titleRu": "В магазине одежды",
+      "situation": "Покупательница выбирает куртку в магазине",
+      "explanation": "В диалоге есть цвета, размеры и цена. Перед прослушиванием прочитайте вопросы и подумайте, какие числа и цвета вы ожидаете услышать.",
+      "dialogue": [
+        { "speaker": "Assistant", "text": "Hi, can I help you?" },
+        { "speaker": "Maria", "text": "Yes, please. How much is this jacket?" },
+        { "speaker": "Assistant", "text": "It's sixty pounds. But it's on sale today — it's forty." },
+        { "speaker": "Maria", "text": "Great! Have you got it in black?" },
+        { "speaker": "Assistant", "text": "Let me see… Yes, we have black and grey. What size are you?" },
+        { "speaker": "Maria", "text": "Medium, I think. Can I try it on?" },
+        { "speaker": "Assistant", "text": "Of course. The fitting rooms are over there." },
+        { "speaker": "Maria", "text": "Hmm, it's a bit small. Have you got a large one?" },
+        { "speaker": "Assistant", "text": "Here you are." },
+        { "speaker": "Maria", "text": "Perfect. I'll take it. Can I pay by card?" },
+        { "speaker": "Assistant", "text": "Sure. Would you like a bag?" },
+        { "speaker": "Maria", "text": "No, thanks." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "How much is the jacket today?", "options": ["£40", "£60", "£14"], "answer": "£40" },
+        { "id": "l2", "type": "choice", "prompt": "What colour does Maria want?", "options": ["Black", "Grey", "Blue"], "answer": "Black" },
+        { "id": "l3", "type": "choice", "prompt": "What is the problem with the medium jacket?", "options": ["It's a bit small.", "It's too expensive.", "It's the wrong colour."], "answer": "It's a bit small." },
+        { "id": "l4", "type": "choice", "prompt": "How does Maria pay?", "options": ["By card", "In cash", "She doesn't buy it."], "answer": "By card" },
+        { "id": "l5", "type": "listen", "audio": "I'll take it.", "prompt": "Что значит фраза Марии?", "options": ["Я возьму её.", "Я примерю её.", "Я подумаю."], "answer": "Я возьму её." }
+      ]
+    },
+    {
+      "id": "a1-u05-writing-buy",
+      "level": "A1",
+      "unit": 5,
+      "section": "writing",
+      "title": "Can you buy it for me?",
+      "titleRu": "Сообщение с просьбой о покупке",
+      "situation": "Друг идёт в магазин, и вы просите купить вам вещь",
+      "explanation": "Чтобы получить именно то, что нужно, укажите в сообщении: **что**, **какого цвета / размера**, **сколько** и **максимальную цену**.\n\n### Полезные фразы\n- **Are you at the shopping centre? Can you buy me…?**\n- **I need a… in size M / in blue.**\n- **Not more than $20, please.** — Не дороже 20 долларов.\n- **If they haven't got blue, black is OK.** — Если синего нет, подойдёт чёрный.\n- **I'll pay you back.** — Я верну деньги.",
+      "examples": [
+        "Hi Tim! Are you at the mall? Can you buy me a phone charger, please? Not more than $15. I'll pay you back tonight. Thanks!"
+      ],
+      "task": {
+        "prompt": "Напишите сообщение другу (40–60 слов) с просьбой купить вам одну вещь из одежды и одну из еды: что, цвет или размер, количество, максимальная цена, запасной вариант.",
+        "checklist": [
+          "Есть просьба с please",
+          "Указаны цвет, размер или количество",
+          "Цена написана правильно",
+          "Есть запасной вариант с If…",
+          "Благодарность в конце"
+        ],
+        "model": "Hi Tim! Are you at the shopping centre now? Can you buy me a white T-shirt, please? I need size L. Not more than £15. If they haven't got white, grey is OK. Can you also get two kilos of apples at the market? I'll pay you back tonight. Thanks a lot!"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как сказать «Не дороже 20 долларов»?", "options": ["Not more than $20.", "No more expensive 20 dollars.", "Maximum dollars 20."], "answer": "Not more than $20." },
+        { "id": "w2", "type": "gap", "prompt": "I'll pay you ___ tonight. (верну деньги)", "answer": "back" },
+        { "id": "w3", "type": "order", "words": ["me", "Can", "you", "buy", "a", "charger", "?"], "answer": "Can you buy me a charger ?", "ru": "Можешь купить мне зарядку?" },
+        { "id": "w4", "type": "choice", "prompt": "I need it ___ size M.", "options": ["in", "on", "at"], "answer": "in" }
+      ]
+    },
+    {
+      "id": "a1-u05-speaking-buy",
+      "level": "A1",
+      "unit": 5,
+      "section": "speaking",
+      "title": "Buy something in a shop",
+      "titleRu": "Купите что-нибудь в магазине",
+      "situation": "Вы покупаете подарок в магазине за границей",
+      "explanation": "Пройдите весь сценарий покупки за роль покупателя.\n\n### Сценарий\n1. **I'm looking for…** — Я ищу… (или **I'm just looking, thanks** — я просто смотрю)\n2. **How much is it? / How much are they?**\n3. **Have you got it in…?** (цвет / размер)\n4. **Can I try it on?**\n5. **I'll take it.** / **I'll think about it.** — Я подумаю.\n6. **Can I pay by card?**\n\n### Если не поняли цену\n- **Sorry, how much?**\n- **Can you write it down, please?**",
+      "examples": [
+        "I'm looking for a present for my mum.",
+        "Have you got this in a smaller size?",
+        "It's nice, but it's too expensive. I'll think about it."
+      ],
+      "task": {
+        "prompt": "Запишите себя в роли покупателя (около 60 секунд): вы ищете подарок, спрашиваете цену, просите другой цвет или размер, примеряете и решаете — купить или подумать.",
+        "checklist": [
+          "Начал(а) с I'm looking for…",
+          "Спросил(а) цену с is / are правильно",
+          "Использовал(а) this / these или one",
+          "-teen и -ty с правильным ударением",
+          "Закончил(а) I'll take it или I'll think about it"
+        ],
+        "seconds": 60,
+        "model": "Hello! I'm looking for a present for my sister. How much is this scarf? Thirty? Sorry, thirteen or thirty? Thirty, OK. Have you got it in blue? She loves blue. Oh, this one is nice. And how much are those gloves? Fifteen — great. I'll take the scarf and the gloves. Can I pay by card? Thank you very much!"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["for", "I'm", "a", "looking", "present"], "answer": "I'm looking for a present", "ru": "Я ищу подарок" },
+        { "id": "sp2", "type": "choice", "prompt": "Продавец: «Can I help you?» Вы просто смотрите. Что ответить?", "options": ["I'm just looking, thanks.", "No, go away.", "I don't help."], "answer": "I'm just looking, thanks." },
+        { "id": "sp3", "type": "order", "words": ["in", "Have", "it", "you", "got", "red", "?"], "answer": "Have you got it in red ?", "ru": "У вас есть такое красного цвета?" },
+        { "id": "sp4", "type": "choice", "prompt": "Цена слишком высокая. Как вежливо отказаться?", "options": ["I'll think about it.", "It's bad.", "No money."], "answer": "I'll think about it." }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "How much ___ these trousers?", "options": ["are", "is", "does"], "answer": "are" },
+    { "id": "t2", "type": "choice", "prompt": "___ bag here is mine. (одна, рядом)", "options": ["This", "These", "Those"], "answer": "This" },
+    { "id": "t3", "type": "choice", "prompt": "How ___ eggs do we need?", "options": ["many", "much", "lot"], "answer": "many" },
+    { "id": "t4", "type": "gap", "prompt": "I don't like the black shoes. I like the brown ___.", "answer": "ones" },
+    { "id": "t5", "type": "gap", "prompt": "It's $500! It's very ___. (дорогой)", "answer": "expensive" },
+    { "id": "t6", "type": "choice", "prompt": "«Можно примерить?»", "options": ["Can I try it on?", "Can I wear it in?", "Can I put on it?"], "answer": "Can I try it on?" },
+    { "id": "t7", "type": "listen", "audio": "It's thirty dollars.", "prompt": "Сколько стоит?", "options": ["$30", "$13", "$3"], "answer": "$30" },
+    { "id": "t8", "type": "choice", "prompt": "Как пишется 44?", "options": ["forty-four", "fourty-four", "forty four"], "answer": "forty-four" },
+    { "id": "t9", "type": "order", "words": ["by", "pay", "Can", "card", "I", "?"], "answer": "Can I pay by card ?" },
+    { "id": "t10", "type": "dictation", "text": "How much is this bag?" },
+    { "id": "t11", "type": "choice", "prompt": "Деньги, которые возвращает кассир, — это…", "options": ["change", "cash", "price"], "answer": "change" },
+    { "id": "t12", "type": "gap", "prompt": "I'm ___ for a birthday present. (ищу)", "answer": "looking" }
+  ]
+}

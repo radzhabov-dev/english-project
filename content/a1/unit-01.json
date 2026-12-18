@@ -1,0 +1,266 @@
+{
+  "level": "A1",
+  "unit": 1,
+  "title": "Meeting people",
+  "titleRu": "Знакомство",
+  "goal": "Поздороваться, назвать имя по буквам, сказать, откуда вы и кем работаете, и задать те же вопросы собеседнику.",
+  "lessons": [
+    {
+      "id": "a1-u01-grammar-to-be",
+      "level": "A1",
+      "unit": 1,
+      "section": "grammar",
+      "title": "To be: I'm Rustam. Where are you from?",
+      "titleRu": "Глагол to be: am / is / are",
+      "situation": "Первая встреча на курсах, в коворкинге или в разговорном клубе",
+      "explanation": "В русском мы говорим «Я — Рустам», «Он — врач», и глагол-связка пропадает. В английском без него предложения не бывает: это глагол **to be** — «быть, являться».\n\n### Три формы в настоящем времени\n- **I am** → I'm\n- **he / she / it is** → he's, she's, it's\n- **you / we / they are** → you're, we're, they're\n\nВ разговоре почти всегда используют короткие формы: **I'm Rustam**, а не I am Rustam.\n\n### Отрицание: добавьте not\n- I'm **not** a student.\n- She **isn't** from Moscow. (is not)\n- They **aren't** at home. (are not)\n\n### Вопрос: глагол встаёт перед подлежащим\n- You **are** from Dushanbe. → **Are** you from Dushanbe?\n- **Where are** you from?\n- **What's** your name? (what is)\n\nКороткие ответы: **Yes, I am. / No, I'm not.** В утвердительном коротком ответе сокращение не используют: не «Yes, I'm».",
+      "examples": [
+        "Hi, I'm Rustam. I'm from Tajikistan.",
+        "This is Anna. She's a designer.",
+        "Are you a student? — No, I'm not. I'm a developer.",
+        "Where are you from? — I'm from Kazan.",
+        "We aren't late. The class is at seven."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "gap", "prompt": "Hi! I ___ Sara.", "answer": ["am", "'m"], "hint": "I + ?", "explain": "С I всегда am: I am / I'm." },
+        { "id": "g2", "type": "gap", "prompt": "My friend Tom ___ from London.", "answer": ["is", "'s"], "hint": "he → ?", "explain": "Tom = he, поэтому is." },
+        { "id": "g3", "type": "gap", "prompt": "We ___ in the same group.", "answer": ["are", "'re"], "explain": "С we, you, they — are." },
+        { "id": "g4", "type": "choice", "prompt": "___ you from Spain?", "options": ["Are", "Is", "Am"], "answer": "Are", "explain": "Вопрос с you начинается с Are." },
+        { "id": "g5", "type": "choice", "prompt": "She ___ a teacher. She's a doctor.", "options": ["isn't", "aren't", "not"], "answer": "isn't", "explain": "Отрицание для she: is not → isn't." },
+        { "id": "g6", "type": "choice", "prompt": "Are you a student? — Yes, ___.", "options": ["I am", "I'm", "I are"], "answer": "I am", "explain": "В коротком положительном ответе не сокращаем: Yes, I am." },
+        { "id": "g7", "type": "order", "words": ["from", "are", "Where", "you", "?"], "answer": "Where are you from ?", "ru": "Откуда ты?", "explain": "Вопросительное слово → are → подлежащее → from." },
+        { "id": "g8", "type": "order", "words": ["name", "your", "What's", "?"], "answer": "What's your name ?", "ru": "Как тебя зовут?" },
+        { "id": "g9", "type": "gap", "prompt": "They ___ at work today. They're at home. (отрицание)", "answer": ["aren't", "are not"], "explain": "They + are not = aren't." },
+        { "id": "g10", "type": "choice", "prompt": "Где ошибка?", "options": ["I'm from Bishkek.", "He from Almaty.", "We're friends."], "answer": "He from Almaty.", "explain": "Пропущен глагол to be: He's from Almaty." }
+      ]
+    },
+    {
+      "id": "a1-u01-vocabulary-greetings",
+      "level": "A1",
+      "unit": 1,
+      "section": "vocabulary",
+      "title": "Hello, nice to meet you",
+      "titleRu": "Приветствия, страны и профессии",
+      "situation": "Знакомство в компании новых людей",
+      "explanation": "Учите слова сразу во фразах: так их проще вспомнить в разговоре. Все слова урока автоматически попадают в раздел «Словарь» с интервальным повторением.\n\n### Приветствие и прощание\n- **Hi / Hello** — привет / здравствуйте\n- **Nice to meet you.** — Приятно познакомиться. Ответ: **Nice to meet you too.**\n- **See you later! / Bye!** — Увидимся! / Пока!\n\n### Страна и национальность\nОткуда вы — **country**, кто вы — **nationality**. Оба слова пишутся с большой буквы: Russia → Russian, Tajikistan → Tajik, Spain → Spanish.\n\n### Профессия: не забудьте a / an\n- I'm **a** developer. / She's **a** teacher.\n- **an** перед гласным звуком: I'm **an** engineer.",
+      "examples": [
+        "Hello, I'm Lena. — Hi Lena, nice to meet you.",
+        "I'm from Russia. I'm Russian.",
+        "My brother is an engineer.",
+        "See you later!"
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Nice to meet you! — ___", "options": ["Nice to meet you too.", "I'm fine.", "See you later."], "answer": "Nice to meet you too." },
+        { "id": "v2", "type": "gap", "prompt": "I'm from Spain. I'm ___.", "answer": "Spanish", "explain": "Spain — страна, Spanish — национальность." },
+        { "id": "v3", "type": "choice", "prompt": "She's ___ engineer.", "options": ["an", "a", "—"], "answer": "an", "explain": "engineer начинается с гласного звука → an." },
+        { "id": "v4", "type": "choice", "prompt": "Как сказать «Пока, увидимся!»?", "options": ["See you later!", "Nice to meet you!", "How are you?"], "answer": "See you later!" },
+        { "id": "v5", "type": "gap", "prompt": "I'm a ___. I write code. (разработчик)", "answer": "developer" },
+        { "id": "v6", "type": "choice", "prompt": "Какое слово — страна?", "options": ["Germany", "German", "Germans"], "answer": "Germany" },
+        { "id": "v7", "type": "gap", "prompt": "What's your ___? — I'm a nurse. (работа)", "answer": "job" }
+      ],
+      "vocab": [
+        { "word": "hello", "ipa": "/həˈləʊ/", "ru": "здравствуйте, привет", "level": "A1", "tags": ["greetings"], "example": "Hello, I'm Anna." },
+        { "word": "nice to meet you", "ipa": "/naɪs tə ˈmiːt juː/", "ru": "приятно познакомиться", "level": "A1", "tags": ["greetings"], "example": "Nice to meet you, Tom." },
+        { "word": "see you later", "ipa": "/ˈsiː juː ˈleɪtə/", "ru": "увидимся", "level": "A1", "tags": ["greetings"], "example": "Bye! See you later!" },
+        { "word": "name", "ipa": "/neɪm/", "ru": "имя", "level": "A1", "tags": ["personal"], "example": "What's your name?" },
+        { "word": "surname", "ipa": "/ˈsɜːneɪm/", "ru": "фамилия", "level": "A1", "tags": ["personal"], "example": "My surname is Ivanov." },
+        { "word": "country", "ipa": "/ˈkʌntri/", "ru": "страна", "level": "A1", "tags": ["places"], "example": "What country are you from?" },
+        { "word": "city", "ipa": "/ˈsɪti/", "ru": "город", "level": "A1", "tags": ["places"], "example": "Dushanbe is a big city." },
+        { "word": "from", "ipa": "/frɒm/", "ru": "из (откуда)", "level": "A1", "tags": ["personal"], "example": "I'm from Tajikistan." },
+        { "word": "job", "ipa": "/dʒɒb/", "ru": "работа", "level": "A1", "tags": ["work"], "example": "What's your job?" },
+        { "word": "developer", "ipa": "/dɪˈveləpə/", "ru": "разработчик", "level": "A1", "tags": ["work"], "example": "I'm a web developer." },
+        { "word": "teacher", "ipa": "/ˈtiːtʃə/", "ru": "учитель", "level": "A1", "tags": ["work"], "example": "My mum is a teacher." },
+        { "word": "engineer", "ipa": "/ˌendʒɪˈnɪə/", "ru": "инженер", "level": "A1", "tags": ["work"], "example": "He's an engineer." },
+        { "word": "student", "ipa": "/ˈstjuːdənt/", "ru": "студент", "level": "A1", "tags": ["work"], "example": "Are you a student?" },
+        { "word": "friend", "ipa": "/frend/", "ru": "друг", "level": "A1", "tags": ["people"], "example": "This is my friend Lena." },
+        { "word": "married", "ipa": "/ˈmærid/", "ru": "женат, замужем", "level": "A1", "tags": ["personal"], "example": "Are you married?" },
+        { "word": "single", "ipa": "/ˈsɪŋɡəl/", "ru": "холост, не замужем", "level": "A1", "tags": ["personal"], "example": "No, I'm single." },
+        { "word": "phone number", "ipa": "/ˈfəʊn ˌnʌmbə/", "ru": "номер телефона", "level": "A1", "tags": ["personal"], "example": "What's your phone number?" },
+        { "word": "age", "ipa": "/eɪdʒ/", "ru": "возраст", "level": "A1", "tags": ["personal"], "example": "Age: 27" },
+        { "word": "language", "ipa": "/ˈlæŋɡwɪdʒ/", "ru": "язык", "level": "A1", "tags": ["personal"], "example": "I speak two languages." },
+        { "word": "speak", "ipa": "/spiːk/", "ru": "говорить (на языке)", "level": "A1", "tags": ["verbs"], "example": "Do you speak English?" }
+      ]
+    },
+    {
+      "id": "a1-u01-phonetics-alphabet",
+      "level": "A1",
+      "unit": 1,
+      "section": "phonetics",
+      "title": "The alphabet: spell your name",
+      "titleRu": "Алфавит: имя по буквам",
+      "situation": "Вас просят продиктовать имя, фамилию или email: «How do you spell that?»",
+      "explanation": "Названия английских букв проще запомнить группами — по гласному звуку в названии буквы. Нажмите на группу, чтобы прослушать.\n\n### Семь групп\n- **/eɪ/** — A, H, J, K\n- **/iː/** — B, C, D, E, G, P, T, V\n- **/e/** — F, L, M, N, S, X, Z\n- **/aɪ/** — I, Y\n- **/əʊ/** — O\n- **/uː/** — Q, U, W\n- **/ɑː/** — R\n\n### Ловушки для русскоязычных\n- **E** читается /iː/, а **I** — /aɪ/. Их чаще всего путают.\n- **G** /dʒiː/ и **J** /dʒeɪ/ — тоже пара-путаница.\n- **H** — /eɪtʃ/, без «х» в начале.\n- Две одинаковые буквы подряд: **double** — Anna = A, double N, A.\n- В email: **@** — at, **.** — dot.",
+      "examples": [
+        "How do you spell your name? — R-U-S-T-A-M.",
+        "Anna: A, double N, A.",
+        "My email is lena at mail dot com."
+      ],
+      "minimalPairs": [
+        { "a": "E", "b": "I", "ipaA": "/iː/", "ipaB": "/aɪ/" },
+        { "a": "G", "b": "J", "ipaA": "/dʒiː/", "ipaB": "/dʒeɪ/" },
+        { "a": "A", "b": "R", "ipaA": "/eɪ/", "ipaB": "/ɑː/" },
+        { "a": "ship", "b": "sheep", "ipaA": "/ʃɪp/", "ipaB": "/ʃiːp/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Какая буква звучит так же, как A /eɪ/?", "options": ["K", "E", "R"], "answer": "K" },
+        { "id": "p2", "type": "choice", "prompt": "Какая буква читается /iː/?", "options": ["E", "I", "A"], "answer": "E", "explain": "E = /iː/, I = /aɪ/." },
+        { "id": "p3", "type": "listen", "audio": "J", "prompt": "Какую букву вы услышали?", "options": ["G", "J", "H"], "answer": "J" },
+        { "id": "p4", "type": "listen", "audio": "I", "prompt": "Какую букву вы услышали?", "options": ["E", "I", "A"], "answer": "I" },
+        { "id": "p5", "type": "listen", "audio": "M, A, R, K", "prompt": "Какое имя продиктовали?", "options": ["Mark", "Mike", "Max"], "answer": "Mark" },
+        { "id": "p6", "type": "choice", "prompt": "Как продиктовать «Emma»?", "options": ["E, double M, A", "E, M, M, A, double", "I, double M, A"], "answer": "E, double M, A" },
+        { "id": "p7", "type": "listen", "audio": "sheep", "prompt": "Какое слово вы услышали?", "options": ["ship", "sheep"], "answer": "sheep", "explain": "sheep — долгий звук /iː/, ship — краткий /ɪ/." }
+      ]
+    },
+    {
+      "id": "a1-u01-spelling-capitals",
+      "level": "A1",
+      "unit": 1,
+      "section": "spelling",
+      "title": "Capital letters",
+      "titleRu": "Заглавные буквы",
+      "situation": "Заполняете анкету или пишете первое сообщение новому знакомому",
+      "explanation": "В английском с большой буквы пишется больше слов, чем в русском.\n\n### Всегда с большой буквы\n- **I** — местоимение «я», даже в середине предложения: Tom and I are friends.\n- имена и фамилии: **Rustam**, **Anna Smith**\n- страны и города: **Tajikistan**, **London**\n- **национальности и языки** — в отличие от русского: **Russian**, **English**, **Tajik**\n- дни недели и месяцы: **Monday**, **May**\n\n### С маленькой буквы\n- профессии: a **teacher**, a **developer**\n- обычные слова после имени: my **friend** Anna",
+      "examples": [
+        "My name is Rustam and I'm from Dushanbe.",
+        "I speak Russian, Tajik and a little English.",
+        "The class is on Monday."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Какое предложение написано правильно?", "options": ["I speak english.", "I speak English.", "i speak English."], "answer": "I speak English.", "explain": "Языки и местоимение I — с большой буквы." },
+        { "id": "s2", "type": "choice", "prompt": "Какое предложение написано правильно?", "options": ["She's a Teacher from Paris.", "She's a teacher from paris.", "She's a teacher from Paris."], "answer": "She's a teacher from Paris.", "explain": "Профессия — с маленькой, город — с большой." },
+        { "id": "s3", "type": "dictation", "text": "I'm from Russia.", "hint": "Три слова и точка" },
+        { "id": "s4", "type": "dictation", "text": "My name is Anna.", "hint": "Имя — с большой буквы" },
+        { "id": "s5", "type": "dictation", "text": "We are friends.", "hint": "Три слова" },
+        { "id": "s6", "type": "gap", "prompt": "Tom and ___ are developers. (я)", "answer": "I", "explain": "Местоимение I всегда заглавное." }
+      ]
+    },
+    {
+      "id": "a1-u01-reading-new-group",
+      "level": "A1",
+      "unit": 1,
+      "section": "reading",
+      "title": "A message to the new group",
+      "titleRu": "Сообщение в чат новой группы",
+      "situation": "Вы вступили в чат разговорного клуба, и участники представляются",
+      "explanation": "Прочитайте сообщения. Не переводите каждое слово: сначала поймите общий смысл, потом ответьте на вопросы. Незнакомое слово можно озвучить кнопкой «Слушать текст».",
+      "text": "Hi everyone! My name is Dilnoza and I'm from Khujand, a city in the north of Tajikistan. I'm 26. I'm a nurse at a children's hospital. My English isn't very good, but I want to speak with people from other countries. My favourite things are books and tea.\n\nHello! I'm Marco. I'm Italian, from Milan, but I live in Almaty now. I'm a chef in a small restaurant. I'm married and my wife, Aliya, is a teacher. We are both in this group. Nice to meet you all!\n\nHi, I'm Oleg. I'm a student at a university in Novosibirsk. I'm 19 and I'm not married. I'm here because I want to travel. See you on Saturday!",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Where is Dilnoza from?", "options": ["Khujand", "Almaty", "Milan"], "answer": "Khujand" },
+        { "id": "r2", "type": "choice", "prompt": "What is Dilnoza's job?", "options": ["She's a teacher.", "She's a nurse.", "She's a student."], "answer": "She's a nurse." },
+        { "id": "r3", "type": "choice", "prompt": "Marco is from Italy, but he lives in…", "options": ["Milan", "Almaty", "Novosibirsk"], "answer": "Almaty" },
+        { "id": "r4", "type": "choice", "prompt": "Who is Aliya?", "options": ["Marco's wife", "Oleg's friend", "Dilnoza's sister"], "answer": "Marco's wife" },
+        { "id": "r5", "type": "choice", "prompt": "Oleg is married. True or false?", "options": ["True", "False"], "answer": "False", "explain": "«I'm not married»." },
+        { "id": "r6", "type": "gap", "prompt": "Oleg is ___ years old.", "answer": ["19", "nineteen"] },
+        { "id": "r7", "type": "choice", "prompt": "Why is Oleg in the group?", "options": ["He wants to travel.", "He's a chef.", "He likes tea."], "answer": "He wants to travel." }
+      ]
+    },
+    {
+      "id": "a1-u01-listening-cafe",
+      "level": "A1",
+      "unit": 1,
+      "section": "listening",
+      "title": "At the language café",
+      "titleRu": "Знакомство в языковом кафе",
+      "situation": "Двое знакомятся на встрече разговорного клуба",
+      "explanation": "Сначала прослушайте диалог целиком, не глядя в текст. Потом ответьте на вопросы. Если трудно — включите текст и послушайте ещё раз медленнее.",
+      "dialogue": [
+        { "speaker": "Kate", "text": "Hi! Is this seat free?" },
+        { "speaker": "Amir", "text": "Yes, it is. Please, sit down." },
+        { "speaker": "Kate", "text": "Thanks. I'm Kate, by the way." },
+        { "speaker": "Amir", "text": "Nice to meet you, Kate. I'm Amir." },
+        { "speaker": "Kate", "text": "Nice to meet you too. Where are you from, Amir?" },
+        { "speaker": "Amir", "text": "I'm from Samarkand, in Uzbekistan. And you?" },
+        { "speaker": "Kate", "text": "I'm from Canada, from Toronto. Are you a student here?" },
+        { "speaker": "Amir", "text": "No, I'm not. I'm a designer. I work for a small company. What about you?" },
+        { "speaker": "Kate", "text": "I'm an English teacher. That's why I'm here!" },
+        { "speaker": "Amir", "text": "Great! So my English is in good hands." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "Where is Amir from?", "options": ["Samarkand", "Toronto", "Tashkent"], "answer": "Samarkand" },
+        { "id": "l2", "type": "choice", "prompt": "Where is Kate from?", "options": ["Canada", "the USA", "England"], "answer": "Canada" },
+        { "id": "l3", "type": "choice", "prompt": "What is Amir's job?", "options": ["He's a student.", "He's a designer.", "He's a teacher."], "answer": "He's a designer." },
+        { "id": "l4", "type": "choice", "prompt": "What is Kate's job?", "options": ["She's an English teacher.", "She's a designer.", "She's a student."], "answer": "She's an English teacher." },
+        { "id": "l5", "type": "listen", "audio": "Is this seat free?", "prompt": "Что спросила Кейт в начале?", "options": ["Is this seat free?", "Is this your seat?", "Is it three?"], "answer": "Is this seat free?" }
+      ]
+    },
+    {
+      "id": "a1-u01-writing-profile",
+      "level": "A1",
+      "unit": 1,
+      "section": "writing",
+      "title": "Fill in a form and write about you",
+      "titleRu": "Анкета и сообщение о себе",
+      "situation": "Регистрация в разговорном клубе: анкета и короткое сообщение для группы",
+      "explanation": "### Анкета\nВ английских анкетах: **First name** — имя, **Surname / Last name** — фамилия, **Nationality** — национальность, **Occupation** — род занятий, **Date of birth** — дата рождения.\n\n### Сообщение о себе: 4–5 предложений\n1. Приветствие: Hi everyone!\n2. Имя и откуда вы: My name is… I'm from…\n3. Работа или учёба: I'm a… / I work at…\n4. Одна деталь о себе: I like… / My favourite…\n5. Завершение: Nice to meet you all!\n\nСоединяйте предложения словами **and** и **but**: I'm from Dushanbe, **but** I live in Moscow.",
+      "examples": [
+        "Hi everyone! My name is Rustam and I'm from Dushanbe.",
+        "I'm a frontend developer, but I'm not very good at English yet.",
+        "Nice to meet you all!"
+      ],
+      "task": {
+        "prompt": "Напишите сообщение для чата новой группы (40–60 слов): кто вы, откуда, чем занимаетесь, одна деталь о себе.",
+        "checklist": [
+          "Есть приветствие и завершение",
+          "Использованы am / is / are",
+          "Профессия с артиклем a / an",
+          "Страны, города, языки и I — с большой буквы",
+          "Есть хотя бы одно and или but"
+        ],
+        "model": "Hi everyone! My name is Rustam and I'm from Dushanbe, in Tajikistan. I'm a frontend developer. I live in Moscow now, but my family is in Dushanbe. I speak Russian and Tajik, and my English is not very good yet. I like football and good coffee. Nice to meet you all!"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Что писать в поле «Surname»?", "options": ["Фамилию", "Имя", "Возраст"], "answer": "Фамилию" },
+        { "id": "w2", "type": "choice", "prompt": "Что писать в поле «Occupation»?", "options": ["Developer", "Russian", "27"], "answer": "Developer" },
+        { "id": "w3", "type": "gap", "prompt": "I'm from Bishkek, ___ I live in Moscow now.", "answer": "but", "explain": "but — противопоставление: «но»." },
+        { "id": "w4", "type": "order", "words": ["all", "Nice", "you", "to", "meet", "!"], "answer": "Nice to meet you all !", "ru": "Приятно со всеми познакомиться!" }
+      ]
+    },
+    {
+      "id": "a1-u01-speaking-introduce",
+      "level": "A1",
+      "unit": 1,
+      "section": "speaking",
+      "title": "Introduce yourself",
+      "titleRu": "Расскажите о себе",
+      "situation": "Small talk при знакомстве: первые 30–60 секунд разговора",
+      "explanation": "Цель урока — 30–60 секунд рассказать о себе и задать 2–3 вопроса в ответ. Запишите себя, прослушайте и сравните с чек-листом. Это ваша точка отсчёта: через месяц запишите снова.\n\n### Полезные фразы\n- **Hi, I'm…** / **My name's…**\n- **I'm from… / I live in…**\n- **I'm a… / I work as a…**\n- **And you? / What about you?** — вернуть вопрос собеседнику\n- **Sorry, can you say that again?** — если не расслышали\n\n### Вопросы собеседнику\n- What's your name?\n- Where are you from?\n- What do you do? — Чем вы занимаетесь?",
+      "examples": [
+        "Hi, I'm Rustam. Nice to meet you.",
+        "I'm from Tajikistan, but I live in Moscow.",
+        "What do you do? — I'm a nurse. And you?"
+      ],
+      "task": {
+        "prompt": "Запишите рассказ о себе на 30–60 секунд: имя, страна и город, работа, одна деталь. Закончите вопросом «And you?».",
+        "checklist": [
+          "Говорил(а) без пауз длиннее 3 секунд",
+          "Используются I'm / I am",
+          "Назвал(а) имя, город и работу",
+          "Задал(а) вопрос в конце",
+          "Произнёс(ла) th не как «з» или «с» (если было)"
+        ],
+        "seconds": 60,
+        "model": "Hi, I'm Rustam. Nice to meet you. I'm from Dushanbe, in Tajikistan, but I live in Moscow now. I'm a frontend developer — I make websites. In my free time I play football. And you? Where are you from?"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["you", "do", "What", "do", "?"], "answer": "What do you do ?", "ru": "Чем вы занимаетесь?" },
+        { "id": "sp2", "type": "choice", "prompt": "Вы не расслышали имя собеседника. Что сказать?", "options": ["Sorry, can you say that again?", "What?", "Repeat."], "answer": "Sorry, can you say that again?", "explain": "«What?» звучит грубо; лучше вежливая просьба." },
+        { "id": "sp3", "type": "choice", "prompt": "Как вернуть вопрос собеседнику?", "options": ["And you?", "And me?", "You too?"], "answer": "And you?" },
+        { "id": "sp4", "type": "order", "words": ["live", "I", "in", "Moscow", "now"], "answer": "I live in Moscow now", "ru": "Сейчас я живу в Москве" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "gap", "prompt": "My sister ___ a doctor.", "answer": ["is", "'s"] },
+    { "id": "t2", "type": "choice", "prompt": "___ you from Turkey?", "options": ["Are", "Is", "Do"], "answer": "Are" },
+    { "id": "t3", "type": "choice", "prompt": "I ___ married. I'm single.", "options": ["'m not", "isn't", "aren't"], "answer": "'m not" },
+    { "id": "t4", "type": "gap", "prompt": "He's ___ engineer.", "answer": "an" },
+    { "id": "t5", "type": "choice", "prompt": "Nice to meet you. — ___", "options": ["Nice to meet you too.", "Yes, I am.", "I'm from Russia."], "answer": "Nice to meet you too." },
+    { "id": "t6", "type": "gap", "prompt": "I'm from Russia. I'm ___.", "answer": "Russian" },
+    { "id": "t7", "type": "order", "words": ["your", "What's", "job", "?"], "answer": "What's your job ?" },
+    { "id": "t8", "type": "choice", "prompt": "Какое предложение написано правильно?", "options": ["My friend speaks french.", "My friend speaks French.", "my Friend speaks French."], "answer": "My friend speaks French." },
+    { "id": "t9", "type": "listen", "audio": "E", "prompt": "Какую букву вы услышали?", "options": ["E", "I", "A"], "answer": "E" },
+    { "id": "t10", "type": "dictation", "text": "Where are you from?" },
+    { "id": "t11", "type": "choice", "prompt": "Are they students? — No, ___.", "options": ["they aren't", "they not", "they isn't"], "answer": "they aren't" },
+    { "id": "t12", "type": "gap", "prompt": "Where ___ Marco from? — He's from Italy.", "answer": "is" }
+  ]
+}

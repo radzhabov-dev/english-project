@@ -1,0 +1,264 @@
+{
+  "level": "A1",
+  "unit": 3,
+  "title": "My day",
+  "titleRu": "Мой день",
+  "goal": "Рассказать о своём обычном дне, назвать время и дни недели, спросить собеседника о его распорядке и договориться о встрече.",
+  "lessons": [
+    {
+      "id": "a1-u03-grammar-present-simple",
+      "level": "A1",
+      "unit": 3,
+      "section": "grammar",
+      "title": "Present Simple: I usually get up at seven",
+      "titleRu": "Present Simple: привычки и распорядок",
+      "situation": "Вы рассказываете, как проходит ваш обычный будний день",
+      "explanation": "**Present Simple** — время для того, что происходит регулярно: привычки, расписание, факты.\n\n### Утверждение\n- I / you / we / they **work**\n- he / she / it **works** — не забудьте **-s**!\n\nЭто самая частая ошибка: «She work» вместо **She works**.\n\n### Отрицание: don't / doesn't + глагол без -s\n- I **don't** drink coffee.\n- He **doesn't** work on Fridays. Не «doesn't works».\n\n### Вопрос: Do / Does впереди\n- **Do** you work at home? — Yes, I do. / No, I don't.\n- **Does** she get up early? — Yes, she does.\n- **What time do** you start work?\n\n### Как часто: always, usually, often, sometimes, never\nЭти слова стоят **перед** обычным глаголом, но **после** am / is / are:\n- I **usually** have breakfast at 8.\n- She's **never** late.",
+      "examples": [
+        "I get up at seven and have breakfast at half past seven.",
+        "My wife works in a bank. She starts at nine.",
+        "We don't work on Sundays.",
+        "Does your brother live with you? — No, he doesn't.",
+        "I always drink tea in the morning."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "gap", "prompt": "My sister ___ in a hospital. (work)", "answer": "works", "explain": "she → works, с -s." },
+        { "id": "g2", "type": "gap", "prompt": "I ___ to work by bus. (go)", "answer": "go" },
+        { "id": "g3", "type": "choice", "prompt": "___ you live near here?", "options": ["Do", "Does", "Are"], "answer": "Do" },
+        { "id": "g4", "type": "choice", "prompt": "___ he play football?", "options": ["Does", "Do", "Is"], "answer": "Does" },
+        { "id": "g5", "type": "choice", "prompt": "She doesn't ___ meat.", "options": ["eat", "eats", "eating"], "answer": "eat", "explain": "После doesn't глагол без -s." },
+        { "id": "g6", "type": "gap", "prompt": "We ___ watch TV in the morning. (отрицание)", "answer": ["don't", "do not"] },
+        { "id": "g7", "type": "order", "words": ["usually", "at", "I", "get up", "seven"], "answer": "I usually get up at seven", "ru": "Обычно я встаю в семь", "explain": "usually — перед глаголом." },
+        { "id": "g8", "type": "order", "words": ["time", "you", "What", "do", "start", "work", "?"], "answer": "What time do you start work ?", "ru": "Во сколько ты начинаешь работать?" },
+        { "id": "g9", "type": "choice", "prompt": "Какое предложение правильное?", "options": ["He is always late.", "He always is late.", "Always he is late."], "answer": "He is always late.", "explain": "С is частотное слово стоит после глагола." },
+        { "id": "g10", "type": "choice", "prompt": "Does Anna like coffee? — Yes, ___.", "options": ["she does", "she likes", "she is"], "answer": "she does" }
+      ]
+    },
+    {
+      "id": "a1-u03-vocabulary-routine",
+      "level": "A1",
+      "unit": 3,
+      "section": "vocabulary",
+      "title": "Time, days and daily routine",
+      "titleRu": "Время, дни недели и распорядок",
+      "situation": "Вы договариваетесь о времени и рассказываете о расписании",
+      "explanation": "### Который час?\n- **What time is it?** — It's **seven o'clock**. (7:00)\n- It's **half past** seven. (7:30)\n- It's **quarter past** seven. (7:15) / **quarter to** eight. (7:45)\n- Проще всего: It's seven **fifteen**, seven **forty-five**.\n\n### Предлоги времени\n- **at** + время: at 7, at night, at the weekend\n- **on** + день: on Monday, on Friday morning\n- **in** + часть дня: in the morning, in the afternoon, in the evening\n\n### Дни недели — с большой буквы\nMonday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday\n\n### Распорядок дня\n**get up** — вставать, **have breakfast / lunch / dinner** — завтракать / обедать / ужинать, **go to work** — идти на работу, **get home** — приходить домой, **go to bed** — ложиться спать.",
+      "examples": [
+        "I get up at half past six.",
+        "I have lunch at one o'clock.",
+        "On Saturday I get up late.",
+        "I go to bed at eleven in the evening."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "7:30 — это…", "options": ["half past seven", "half past eight", "seven past half"], "answer": "half past seven" },
+        { "id": "v2", "type": "gap", "prompt": "The meeting is ___ Monday.", "answer": "on", "explain": "Дни недели — с on." },
+        { "id": "v3", "type": "gap", "prompt": "I go to the gym ___ the evening.", "answer": "in" },
+        { "id": "v4", "type": "gap", "prompt": "The film starts ___ 8 p.m.", "answer": "at" },
+        { "id": "v5", "type": "choice", "prompt": "Какой день идёт после Tuesday?", "options": ["Wednesday", "Thursday", "Monday"], "answer": "Wednesday" },
+        { "id": "v6", "type": "choice", "prompt": "«Ложиться спать» — это…", "options": ["go to bed", "get up", "go home"], "answer": "go to bed" },
+        { "id": "v7", "type": "choice", "prompt": "8:45 — это…", "options": ["quarter to nine", "quarter past eight", "quarter to eight"], "answer": "quarter to nine" }
+      ],
+      "vocab": [
+        { "word": "get up", "ipa": "/ˌɡet ˈʌp/", "ru": "вставать (с постели)", "level": "A1", "tags": ["routine"], "example": "I get up at seven." },
+        { "word": "have breakfast", "ipa": "/hæv ˈbrekfəst/", "ru": "завтракать", "level": "A1", "tags": ["routine"], "example": "I have breakfast at home." },
+        { "word": "lunch", "ipa": "/lʌntʃ/", "ru": "обед", "level": "A1", "tags": ["routine"], "example": "Let's have lunch together." },
+        { "word": "dinner", "ipa": "/ˈdɪnə/", "ru": "ужин", "level": "A1", "tags": ["routine"], "example": "We have dinner at seven." },
+        { "word": "go to bed", "ipa": "/ˌɡəʊ tə ˈbed/", "ru": "ложиться спать", "level": "A1", "tags": ["routine"], "example": "I go to bed at midnight." },
+        { "word": "get home", "ipa": "/ˌɡet ˈhəʊm/", "ru": "приходить домой", "level": "A1", "tags": ["routine"], "example": "What time do you get home?" },
+        { "word": "work", "ipa": "/wɜːk/", "ru": "работать; работа", "level": "A1", "tags": ["routine"], "example": "I start work at nine." },
+        { "word": "early", "ipa": "/ˈɜːli/", "ru": "рано", "level": "A1", "tags": ["time"], "example": "I get up early." },
+        { "word": "late", "ipa": "/leɪt/", "ru": "поздно; опоздавший", "level": "A1", "tags": ["time"], "example": "Sorry, I'm late!" },
+        { "word": "morning", "ipa": "/ˈmɔːnɪŋ/", "ru": "утро", "level": "A1", "tags": ["time"], "example": "I run in the morning." },
+        { "word": "afternoon", "ipa": "/ˌɑːftəˈnuːn/", "ru": "день (после полудня)", "level": "A1", "tags": ["time"], "example": "See you in the afternoon." },
+        { "word": "evening", "ipa": "/ˈiːvnɪŋ/", "ru": "вечер", "level": "A1", "tags": ["time"], "example": "I read in the evening." },
+        { "word": "weekend", "ipa": "/ˌwiːkˈend/", "ru": "выходные", "level": "A1", "tags": ["time"], "example": "What do you do at the weekend?" },
+        { "word": "o'clock", "ipa": "/əˈklɒk/", "ru": "ровно (о времени)", "level": "A1", "tags": ["time"], "example": "It's five o'clock." },
+        { "word": "half past", "ipa": "/ˈhɑːf pɑːst/", "ru": "половина (…:30)", "level": "A1", "tags": ["time"], "example": "It's half past ten." },
+        { "word": "Monday", "ipa": "/ˈmʌndeɪ/", "ru": "понедельник", "level": "A1", "tags": ["days"], "example": "See you on Monday." },
+        { "word": "Wednesday", "ipa": "/ˈwenzdeɪ/", "ru": "среда", "level": "A1", "tags": ["days"], "example": "The class is on Wednesday." },
+        { "word": "usually", "ipa": "/ˈjuːʒuəli/", "ru": "обычно", "level": "A1", "tags": ["frequency"], "example": "I usually walk to work." },
+        { "word": "sometimes", "ipa": "/ˈsʌmtaɪmz/", "ru": "иногда", "level": "A1", "tags": ["frequency"], "example": "I sometimes cook dinner." },
+        { "word": "never", "ipa": "/ˈnevə/", "ru": "никогда", "level": "A1", "tags": ["frequency"], "example": "He never drinks coffee." }
+      ]
+    },
+    {
+      "id": "a1-u03-phonetics-s-ending",
+      "level": "A1",
+      "unit": 3,
+      "section": "phonetics",
+      "title": "Works, plays, watches: three sounds of -s",
+      "titleRu": "Окончание -s: /s/, /z/, /ɪz/",
+      "situation": "Вы рассказываете про чужой распорядок: he works, she goes, it finishes",
+      "explanation": "Окончание **-s** пишется одинаково, но звучит тремя способами. Правило зависит от последнего **звука** глагола.\n\n### /s/ — после глухих звуков p, t, k, f\n- work**s**, get**s**, stop**s**, like**s**\n\n### /z/ — после звонких и гласных\n- play**s**, go**es**, live**s**, read**s**, run**s**\n- Звучит именно «з», а не «с»: **plays** /pleɪz/.\n\n### /ɪz/ — после s, z, sh, ch, x, dʒ\n- watch**es**, finish**es**, wash**es**, relax**es**\n- Получается лишний слог: **wat-ches**.\n\nСамое важное — **не проглатывать** -s совсем. Без него «she work» звучит как ошибка, даже если вы её не делали.",
+      "examples": [
+        "She works from nine to five.",
+        "He plays tennis and reads a lot.",
+        "The shop closes at eight, and she watches TV at nine."
+      ],
+      "minimalPairs": [
+        { "a": "works", "b": "plays", "ipaA": "/wɜːks/", "ipaB": "/pleɪz/" },
+        { "a": "watch", "b": "watches", "ipaA": "/wɒtʃ/", "ipaB": "/ˈwɒtʃɪz/" },
+        { "a": "live", "b": "lives", "ipaA": "/lɪv/", "ipaB": "/lɪvz/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Как звучит -s в слове «gets»?", "options": ["/s/", "/z/", "/ɪz/"], "answer": "/s/" },
+        { "id": "p2", "type": "choice", "prompt": "Как звучит -s в слове «plays»?", "options": ["/z/", "/s/", "/ɪz/"], "answer": "/z/" },
+        { "id": "p3", "type": "choice", "prompt": "В каком слове окончание добавляет лишний слог /ɪz/?", "options": ["finishes", "drinks", "goes"], "answer": "finishes" },
+        { "id": "p4", "type": "listen", "audio": "She watches TV.", "prompt": "Что вы услышали?", "options": ["She watches TV.", "She watch TV.", "We watch TV."], "answer": "She watches TV." },
+        { "id": "p5", "type": "listen", "audio": "He lives in London.", "prompt": "Что вы услышали?", "options": ["He lives in London.", "He lived in London.", "We live in London."], "answer": "He lives in London." },
+        { "id": "p6", "type": "choice", "prompt": "Где -s звучит как /z/?", "options": ["reads", "cooks", "stops"], "answer": "reads", "explain": "d — звонкий, поэтому /z/." },
+        { "id": "p7", "type": "listen", "audio": "It closes at six.", "prompt": "Во сколько закрывается?", "options": ["At six", "At seven", "At sixteen"], "answer": "At six" }
+      ]
+    },
+    {
+      "id": "a1-u03-spelling-verb-s",
+      "level": "A1",
+      "unit": 3,
+      "section": "spelling",
+      "title": "He goes, she studies, it finishes",
+      "titleRu": "Правописание he / she + -s",
+      "situation": "Вы пишете о распорядке дня брата или коллеги",
+      "explanation": "Правила те же, что у множественного числа существительных.\n\n### Обычно + s\n- work → work**s**, read → read**s**, play → play**s**\n\n### После s, sh, ch, x, o → + es\n- watch → watch**es**, finish → finish**es**, relax → relax**es**\n- **go → goes**, **do → does**\n\n### Согласная + y → ies\n- study → stud**ies**, try → tr**ies**\n- Гласная + y → s: play → play**s**, stay → stay**s**\n\n### Особый глагол\n- **have → has**: She **has** breakfast at 8.",
+      "examples": [
+        "He goes to the gym every day.",
+        "My son studies at school number five.",
+        "She has lunch at one and finishes work at six."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "gap", "prompt": "She ___ to work by metro. (go)", "answer": "goes" },
+        { "id": "s2", "type": "gap", "prompt": "He ___ English every evening. (study)", "answer": "studies" },
+        { "id": "s3", "type": "gap", "prompt": "My dad ___ the news on TV. (watch)", "answer": "watches" },
+        { "id": "s4", "type": "gap", "prompt": "Max ___ football on Sundays. (play)", "answer": "plays", "explain": "Гласная + y → просто s." },
+        { "id": "s5", "type": "choice", "prompt": "She ___ a shower in the morning.", "options": ["has", "haves", "have"], "answer": "has" },
+        { "id": "s6", "type": "dictation", "text": "He gets up at seven.", "hint": "get + s" },
+        { "id": "s7", "type": "dictation", "text": "She finishes work at six.", "hint": "finish + es" }
+      ]
+    },
+    {
+      "id": "a1-u03-reading-baker",
+      "level": "A1",
+      "unit": 3,
+      "section": "reading",
+      "title": "A day in the life of a baker",
+      "titleRu": "Один день из жизни пекаря",
+      "situation": "Короткая статья в городском журнале о людях необычных профессий",
+      "explanation": "Читайте и отмечайте время: в таком тексте вопросы почти всегда про «когда?». Сначала найдите все числа, потом прочитайте, что рядом с ними.",
+      "text": "Farida is a baker. She has a small bakery near the city park. Her day is very different from other people's days.\n\nShe gets up at three o'clock in the morning — when her neighbours are asleep. She has a cup of strong tea, but she never has breakfast at home. At half past three she starts work. She makes bread, cakes and her famous apple pies.\n\nThe bakery opens at seven. Farida's son, Rashid, helps her in the shop. He studies at college in the afternoon, so he only works in the morning.\n\nFarida finishes work at two o'clock. She has lunch at home and then she sleeps for two hours. In the evening she reads or walks in the park with her husband. She goes to bed at nine. «It's a hard job,» she says, «but I love the smell of fresh bread.»\n\nThe bakery is closed on Mondays.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "What time does Farida get up?", "options": ["At 3 a.m.", "At 7 a.m.", "At 9 p.m."], "answer": "At 3 a.m." },
+        { "id": "r2", "type": "choice", "prompt": "Farida has breakfast at home. True or false?", "options": ["True", "False"], "answer": "False", "explain": "«she never has breakfast at home»." },
+        { "id": "r3", "type": "choice", "prompt": "What time does the bakery open?", "options": ["At seven", "At half past three", "At two"], "answer": "At seven" },
+        { "id": "r4", "type": "choice", "prompt": "Why does Rashid only work in the morning?", "options": ["He studies in the afternoon.", "He sleeps in the afternoon.", "He works in the park."], "answer": "He studies in the afternoon." },
+        { "id": "r5", "type": "gap", "prompt": "After lunch Farida sleeps for ___ hours.", "answer": ["two", "2"] },
+        { "id": "r6", "type": "choice", "prompt": "When is the bakery closed?", "options": ["On Mondays", "On Sundays", "In the evening"], "answer": "On Mondays" },
+        { "id": "r7", "type": "choice", "prompt": "What does Farida love?", "options": ["The smell of fresh bread", "Getting up early", "Apple tea"], "answer": "The smell of fresh bread" }
+      ]
+    },
+    {
+      "id": "a1-u03-listening-plans",
+      "level": "A1",
+      "unit": 3,
+      "section": "listening",
+      "title": "When are you free?",
+      "titleRu": "Когда ты свободен?",
+      "situation": "Двое друзей по телефону ищут время для встречи",
+      "explanation": "В этом диалоге много дней недели и времени. Перед прослушиванием прочитайте вопросы — так вы будете знать, что именно слушать.",
+      "dialogue": [
+        { "speaker": "Lena", "text": "Hi Tom! Do you want to meet this week?" },
+        { "speaker": "Tom", "text": "Sure! But I work late on Monday and Tuesday." },
+        { "speaker": "Lena", "text": "What about Wednesday evening?" },
+        { "speaker": "Tom", "text": "Sorry, I have a Spanish class on Wednesdays. Is Thursday OK?" },
+        { "speaker": "Lena", "text": "Thursday is fine. What time do you finish work?" },
+        { "speaker": "Tom", "text": "At half past five. I usually get home at six." },
+        { "speaker": "Lena", "text": "OK, let's meet at seven at the Green Café." },
+        { "speaker": "Tom", "text": "Great. See you on Thursday at seven!" },
+        { "speaker": "Lena", "text": "See you!" }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "Why is Tom busy on Wednesday?", "options": ["He has a Spanish class.", "He works late.", "He goes to the gym."], "answer": "He has a Spanish class." },
+        { "id": "l2", "type": "choice", "prompt": "What day do they meet?", "options": ["Thursday", "Tuesday", "Wednesday"], "answer": "Thursday" },
+        { "id": "l3", "type": "choice", "prompt": "What time does Tom finish work?", "options": ["5:30", "6:00", "7:00"], "answer": "5:30" },
+        { "id": "l4", "type": "choice", "prompt": "Where do they meet?", "options": ["At the Green Café", "At Tom's home", "At the Spanish class"], "answer": "At the Green Café" },
+        { "id": "l5", "type": "listen", "audio": "I work late on Monday and Tuesday.", "prompt": "В какие дни Том работает допоздна?", "options": ["Monday and Tuesday", "Tuesday and Thursday", "Monday and Wednesday"], "answer": "Monday and Tuesday" }
+      ]
+    },
+    {
+      "id": "a1-u03-writing-late",
+      "level": "A1",
+      "unit": 3,
+      "section": "writing",
+      "title": "Sorry, I'm late! Short messages",
+      "titleRu": "Короткие сообщения о времени и встречах",
+      "situation": "Вы опаздываете, переносите встречу или предлагаете время",
+      "explanation": "В мессенджерах пишут коротко, но вежливо.\n\n### Полезные фразы\n- **Sorry, I'm late. See you at 6.** — Извини, опаздываю. Увидимся в 6.\n- **Are you free on Friday?** — Ты свободен в пятницу?\n- **Let's meet at…** — Давай встретимся в…\n- **Can we meet at 7 instead?** — Можем встретиться в 7 вместо этого?\n- **See you soon!** — До скорого!\n\n### Структура\n1. Обращение: Hi Anna!\n2. Суть: Sorry, I'm late. My bus is slow.\n3. Новое время: I'm there at 6:15.\n4. Завершение: See you soon!",
+      "examples": [
+        "Hi Anna! Sorry, I'm late. The metro is very slow today. I'm there at 6:15. See you soon!",
+        "Are you free on Saturday? Let's have lunch at one."
+      ],
+      "task": {
+        "prompt": "Напишите два сообщения по 20–40 слов: 1) другу, что вы опаздываете и когда будете на месте; 2) коллеге с предложением встретиться на неделе (день, время, место).",
+        "checklist": [
+          "Есть обращение и завершение",
+          "Правильные предлоги: at + время, on + день",
+          "Дни недели с большой буквы",
+          "Есть вопрос: Are you free…? / Can we…?",
+          "Present Simple с -s для he / she, если есть"
+        ],
+        "model": "Hi Anna! Sorry, I'm late. My bus is very slow today. I'm there at 6:15. Order a coffee for me, please! See you soon.\n\nHi Sam! Are you free on Thursday? Let's have lunch at the Italian café near the office at one o'clock. Is that OK for you?"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как предложить встретиться?", "options": ["Let's meet at six.", "Let's to meet at six.", "Let meet at six."], "answer": "Let's meet at six." },
+        { "id": "w2", "type": "gap", "prompt": "Are you free ___ Friday?", "answer": "on" },
+        { "id": "w3", "type": "order", "words": ["late", "I'm", "Sorry", ",", "!"], "answer": "Sorry , I'm late !", "ru": "Извини, я опаздываю!" },
+        { "id": "w4", "type": "choice", "prompt": "Как вежливо перенести время?", "options": ["Can we meet at seven instead?", "Meet at seven.", "No six, seven."], "answer": "Can we meet at seven instead?" }
+      ]
+    },
+    {
+      "id": "a1-u03-speaking-day",
+      "level": "A1",
+      "unit": 3,
+      "section": "speaking",
+      "title": "Describe your typical day",
+      "titleRu": "Расскажите о своём дне",
+      "situation": "Small talk: «So, what's your typical day like?»",
+      "explanation": "Цель — минуту рассказывать о своём дне по порядку и не путать he / she с -s, если говорите о других.\n\n### Слова-связки для последовательности\n- **First,** I… — Сначала я…\n- **Then** / **After that,** I… — Потом / После этого я…\n- **In the afternoon,** I… — Днём я…\n- **Finally,** I go to bed at… — Наконец, ложусь спать в…\n\n### Как спросить собеседника\n- **What's your typical day like?**\n- **What time do you usually get up?**\n- **Do you work at the weekend?**",
+      "examples": [
+        "First, I get up at seven and have a quick breakfast.",
+        "Then I go to work by bus. I start at nine.",
+        "In the evening I usually cook dinner and watch a series."
+      ],
+      "task": {
+        "prompt": "Запишите рассказ о вашем обычном будничном дне (около минуты): от подъёма до сна. Используйте время, связки и хотя бы два слова частотности.",
+        "checklist": [
+          "Назвал(а) время минимум 4 раза",
+          "Использовал(а) first, then, after that, finally",
+          "Есть usually / always / sometimes / never",
+          "Правильные предлоги at / in / on",
+          "Закончил(а) вопросом: What about you?"
+        ],
+        "seconds": 60,
+        "model": "On weekdays I get up at seven. First, I have a shower and a quick breakfast — usually eggs and tea. Then I go to work by metro. I start at nine and have lunch at one. I finish work at six and get home at about seven. In the evening I sometimes go to the gym, or I cook dinner with my wife. I never go to bed before midnight! What about you?"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["your", "like", "What's", "typical", "day", "?"], "answer": "What's your typical day like ?", "ru": "Как проходит твой обычный день?" },
+        { "id": "sp2", "type": "choice", "prompt": "Какое слово подходит для последнего шага рассказа?", "options": ["Finally", "First", "Then"], "answer": "Finally" },
+        { "id": "sp3", "type": "choice", "prompt": "Как сказать «Я никогда не опаздываю»?", "options": ["I'm never late.", "I never am late.", "I don't never late."], "answer": "I'm never late." },
+        { "id": "sp4", "type": "order", "words": ["usually", "you", "do", "get up", "What time", "?"], "answer": "What time do you usually get up ?", "ru": "Во сколько ты обычно встаёшь?" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "gap", "prompt": "My brother ___ in a bank. (work)", "answer": "works" },
+    { "id": "t2", "type": "choice", "prompt": "___ your sister live in Moscow?", "options": ["Does", "Do", "Is"], "answer": "Does" },
+    { "id": "t3", "type": "choice", "prompt": "I ___ eat meat.", "options": ["don't", "doesn't", "not"], "answer": "don't" },
+    { "id": "t4", "type": "gap", "prompt": "She ___ English at university. (study)", "answer": "studies" },
+    { "id": "t5", "type": "gap", "prompt": "I have a meeting ___ Tuesday.", "answer": "on" },
+    { "id": "t6", "type": "gap", "prompt": "The shop opens ___ 9 o'clock.", "answer": "at" },
+    { "id": "t7", "type": "choice", "prompt": "6:30 — это…", "options": ["half past six", "half past seven", "six half"], "answer": "half past six" },
+    { "id": "t8", "type": "order", "words": ["always", "She", "late", "is"], "answer": "She is always late" },
+    { "id": "t9", "type": "listen", "audio": "He watches TV in the evening.", "prompt": "Что вы услышали?", "options": ["He watches TV in the evening.", "He watch TV in the evening.", "We watch TV in the evening."], "answer": "He watches TV in the evening." },
+    { "id": "t10", "type": "dictation", "text": "What time do you get up?" },
+    { "id": "t11", "type": "choice", "prompt": "Do you work on Saturday? — No, ___.", "options": ["I don't", "I'm not", "I doesn't"], "answer": "I don't" },
+    { "id": "t12", "type": "choice", "prompt": "«Ужинать» — это…", "options": ["have dinner", "have lunch", "have breakfast"], "answer": "have dinner" }
+  ]
+}

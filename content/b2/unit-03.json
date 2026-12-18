@@ -1,0 +1,256 @@
+{
+  "level": "B2",
+  "unit": 3,
+  "title": "Money and consumerism",
+  "titleRu": "Деньги и потребление",
+  "goal": "Обсуждать финансовые решения и привычки трат, критиковать прошлые решения (свои и чужие), точно говорить о суммах, процентах и ценах.",
+  "lessons": [
+    {
+      "id": "b2-u03-grammar-past-modals",
+      "level": "B2",
+      "unit": 3,
+      "section": "grammar",
+      "title": "I should have saved. You needn't have paid. He must have spent it all",
+      "titleRu": "Модальные глаголы в прошлом",
+      "situation": "Вы разбираете, куда ушли деньги и что надо было сделать иначе",
+      "explanation": "**Модальный + have + V3** — оценка или предположение о **прошлом**.\n\n### Критика и сожаление\n- **should have / ought to have** — следовало (но не сделали): I **should have saved** more.\n- **shouldn't have** — не следовало (но сделали): You **shouldn't have bought** that car on credit.\n\n### Упущенная возможность\n- **could have** — мог бы (но не стал): We **could have got** it cheaper online.\n\n### Ненужное действие\n- **needn't have** — сделал, но это было не нужно: You **needn't have paid** — it was free!\n- **didn't need to** — не нужно было (и, обычно, не делали): I **didn't need to pay**, so I didn't.\n\n### Предположения о прошлом\n- **must have** — наверняка: He **must have spent** a fortune on that watch.\n- **might / may / could have** — возможно: I **might have left** my card in the shop.\n- **can't / couldn't have** — не может быть: She **can't have earned** that much in a month.\n\n⚠️ Как и в настоящем: «не может быть» — **can't have**, не mustn't have.",
+      "examples": [
+        "I should have read the small print before I signed the contract.",
+        "We could have saved thousands if we'd compared mortgages.",
+        "You needn't have bought a new charger — I had a spare one.",
+        "My card was declined. I must have gone over my limit."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "I'm broke. I ___ so much on clothes last month.", "options": ["shouldn't have spent", "mustn't have spent", "needn't spend"], "answer": "shouldn't have spent" },
+        { "id": "g2", "type": "choice", "prompt": "Her flat is enormous. She ___ paid a fortune for it.", "options": ["must have", "should have", "needn't have"], "answer": "must have" },
+        { "id": "g3", "type": "choice", "prompt": "He ___ bought a Ferrari. He earns a teacher's salary!", "options": ["can't have", "mustn't have", "shouldn't"], "answer": "can't have" },
+        { "id": "g4", "type": "choice", "prompt": "You ___ brought money. Dinner was included.", "options": ["needn't have", "mustn't have", "couldn't have"], "answer": "needn't have" },
+        { "id": "g5", "type": "choice", "prompt": "We ___ got a discount if we had asked.", "options": ["could have", "must have", "can have"], "answer": "could have" },
+        { "id": "g6", "type": "gap", "prompt": "I can't find my wallet. I might ___ left it in the taxi.", "answer": "have" },
+        { "id": "g7", "type": "order", "words": ["have", "I", "should", "read", "the small print"], "answer": "I should have read the small print", "ru": "Надо было прочитать то, что мелким шрифтом" },
+        { "id": "g8", "type": "choice", "prompt": "Где ошибка?", "options": ["He mustn't have known the price.", "He can't have known the price.", "He might not have known the price."], "answer": "He mustn't have known the price." }
+      ]
+    },
+    {
+      "id": "b2-u03-vocabulary-finance",
+      "level": "B2",
+      "unit": 3,
+      "section": "vocabulary",
+      "title": "Budget, debt, impulse buying",
+      "titleRu": "Личные финансы и потребление",
+      "situation": "Вы обсуждаете бюджет, кредиты и привычки трат",
+      "explanation": "### Личные финансы\n- **budget** — бюджет; **stick to a budget** — придерживаться бюджета\n- **savings** — сбережения, **put aside** — откладывать\n- **income / expenses** — доходы / расходы\n- **debt** /det/ — долг; **be in debt**, **pay off a debt**\n- **loan** — кредит, заём; **mortgage** /ˈmɔːɡɪdʒ/ — ипотека\n- **interest rate** — процентная ставка\n- **make ends meet** — сводить концы с концами\n- **live beyond your means** — жить не по средствам\n\n### Потребление\n- **impulse buying** — импульсивные покупки\n- **splash out on** — потратиться, шикануть\n- **a rip-off** — грабёж, обдираловка\n- **value for money** — соотношение цены и качества\n- **cut back on** — урезать расходы\n- **second-hand** — подержанный\n- **subscription** — подписка",
+      "examples": [
+        "We're trying to stick to a budget and put aside 20% of our income.",
+        "Fifteen dollars for a coffee? That's a rip-off!",
+        "I splashed out on a new laptop, but I've cut back on eating out.",
+        "Many young people are living beyond their means on credit cards."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Ипотека — это…", "options": ["a mortgage", "a loan rate", "a deposit"], "answer": "a mortgage" },
+        { "id": "v2", "type": "gap", "prompt": "It's hard to make ends ___ on such a low salary.", "answer": "meet" },
+        { "id": "v3", "type": "choice", "prompt": "That price is ridiculous. It's a ___.", "options": ["rip-off", "take-off", "pay-off"], "answer": "rip-off" },
+        { "id": "v4", "type": "gap", "prompt": "We need to cut ___ on takeaways.", "answer": "back" },
+        { "id": "v5", "type": "choice", "prompt": "Жить не по средствам —…", "options": ["live beyond your means", "live over your money", "live above your budget line"], "answer": "live beyond your means" },
+        { "id": "v6", "type": "choice", "prompt": "I ___ out on a weekend in Paris for her birthday.", "options": ["splashed", "spent", "paid"], "answer": "splashed" }
+      ],
+      "vocab": [
+        { "word": "budget", "ipa": "/ˈbʌdʒɪt/", "ru": "бюджет", "level": "B2", "tags": ["money"], "example": "Try to stick to a budget." },
+        { "word": "savings", "ipa": "/ˈseɪvɪŋz/", "ru": "сбережения", "level": "B2", "tags": ["money"], "example": "We spent all our savings on the house." },
+        { "word": "put aside", "ipa": "/ˌpʊt əˈsaɪd/", "ru": "откладывать (деньги)", "level": "B2", "tags": ["money"], "example": "I put aside $200 a month." },
+        { "word": "income", "ipa": "/ˈɪnkʌm/", "ru": "доход", "level": "B2", "tags": ["money"], "example": "What's your monthly income?" },
+        { "word": "debt", "ipa": "/det/", "ru": "долг", "level": "B2", "tags": ["money"], "example": "He's finally paid off his debts." },
+        { "word": "loan", "ipa": "/ləʊn/", "ru": "кредит, заём", "level": "B2", "tags": ["money"], "example": "I took out a loan to buy a car." },
+        { "word": "mortgage", "ipa": "/ˈmɔːɡɪdʒ/", "ru": "ипотека", "level": "B2", "tags": ["money"], "example": "Our mortgage is for 20 years." },
+        { "word": "interest rate", "ipa": "/ˈɪntrəst reɪt/", "ru": "процентная ставка", "level": "B2", "tags": ["money"], "example": "Interest rates have gone up." },
+        { "word": "make ends meet", "ipa": "/ˌmeɪk ˌendz ˈmiːt/", "ru": "сводить концы с концами", "level": "B2", "tags": ["money"], "example": "Many families struggle to make ends meet." },
+        { "word": "beyond your means", "ipa": "/bɪˌjɒnd jə ˈmiːnz/", "ru": "не по средствам", "level": "B2", "tags": ["money"], "example": "Don't live beyond your means." },
+        { "word": "impulse buying", "ipa": "/ˈɪmpʌls ˌbaɪɪŋ/", "ru": "импульсивные покупки", "level": "B2", "tags": ["shopping"], "example": "Sales encourage impulse buying." },
+        { "word": "splash out", "ipa": "/ˌsplæʃ ˈaʊt/", "ru": "потратиться, шикануть", "level": "B2", "tags": ["shopping"], "example": "Let's splash out on a nice dinner." },
+        { "word": "rip-off", "ipa": "/ˈrɪp ɒf/", "ru": "обдираловка", "level": "B2", "tags": ["shopping"], "example": "The tickets were a total rip-off." },
+        { "word": "cut back on", "ipa": "/ˌkʌt ˈbæk ɒn/", "ru": "сокращать (расходы)", "level": "B2", "tags": ["money"], "example": "We're cutting back on travel this year." },
+        { "word": "second-hand", "ipa": "/ˌsekənd ˈhænd/", "ru": "подержанный, б/у", "level": "B2", "tags": ["shopping"], "example": "I bought a second-hand bike." },
+        { "word": "subscription", "ipa": "/səbˈskrɪpʃən/", "ru": "подписка", "level": "B2", "tags": ["shopping"], "example": "I cancelled three subscriptions." }
+      ]
+    },
+    {
+      "id": "b2-u03-phonetics-weak-have",
+      "level": "B2",
+      "unit": 3,
+      "section": "phonetics",
+      "title": "Should've, must've, can't have: hearing past modals",
+      "titleRu": "Модальные в прошлом на слух",
+      "situation": "Вы различаете «надо было» и «наверняка» в быстрой речи",
+      "explanation": "### have → /əv/ после любого модального\n- should have → /ˈʃʊdəv/, must have → /ˈmʌstəv/, might have → /ˈmaɪtəv/\n- **t** в must have часто исчезает: /ˈmʌsəv/ — «масэв»\n\n### can't have vs can have\n- **can't** — ударное, долгий /ɑː/: She **CAN'T** have known. /kɑːnt/\n- В американском /kænt/ — но тоже ударное; различайте по силе.\n\n### needn't have\n- /ˈniːdntəv/ — «нидэнтэв»: You **NEEDn't** have **BOTHered**.\n\n### Ударение выдаёт смысл\n- I **SHOULD** have saved. — с ударением на should: сильное сожаление.\n- I should have **SAVED**. — нейтрально.\n\n### Не путайте на слух\n- should've /ˈʃʊdəv/ и shouldn't /ˈʃʊdnt/ — в отрицании слышно **n** и **t**.",
+      "examples": [
+        "You should've told me it was a rip-off!",
+        "She must've spent a fortune.",
+        "He can't have paid that much."
+      ],
+      "minimalPairs": [
+        { "a": "should've", "b": "shouldn't", "ipaA": "/ˈʃʊdəv/", "ipaB": "/ˈʃʊdnt/" },
+        { "a": "could've", "b": "couldn't", "ipaA": "/ˈkʊdəv/", "ipaB": "/ˈkʊdnt/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "listen", "audio": "She must've spent a fortune.", "prompt": "Что значит фраза?", "options": ["Она наверняка потратила целое состояние.", "Ей надо было потратить состояние.", "Она должна потратить состояние."], "answer": "Она наверняка потратила целое состояние." },
+        { "id": "p2", "type": "listen", "audio": "You shouldn't have paid.", "prompt": "Что вы услышали?", "options": ["You shouldn't have paid.", "You should have paid.", "You should pay."], "answer": "You shouldn't have paid." },
+        { "id": "p3", "type": "listen", "audio": "He can't have known.", "prompt": "Что значит фраза?", "options": ["Не может быть, чтобы он знал.", "Он мог знать.", "Он не может знать."], "answer": "Не может быть, чтобы он знал." },
+        { "id": "p4", "type": "choice", "prompt": "Как часто звучит «must have»?", "options": ["/ˈmʌsəv/", "/mʌst hæv/", "/mʌstə/"], "answer": "/ˈmʌsəv/" },
+        { "id": "p5", "type": "listen", "audio": "You needn't have bothered.", "prompt": "Что значит фраза?", "options": ["Не стоило беспокоиться.", "Тебе нужно было побеспокоиться.", "Ты не побеспокоился."], "answer": "Не стоило беспокоиться." },
+        { "id": "p6", "type": "listen", "audio": "We could've saved money.", "prompt": "Что вы услышали?", "options": ["We could've saved money.", "We couldn't save money.", "We can save money."], "answer": "We could've saved money." }
+      ]
+    },
+    {
+      "id": "b2-u03-spelling-numbers",
+      "level": "B2",
+      "unit": 3,
+      "section": "spelling",
+      "title": "$1.5m, 3,000, 12%: writing numbers and money",
+      "titleRu": "Как писать числа, суммы и проценты",
+      "situation": "Вы пишете отчёт, письмо или пост о деньгах",
+      "explanation": "### Разделители — наоборот, чем в русском\n- Тысячи — **запятая**: 3**,**000; 1**,**250**,**000\n- Десятичные — **точка**: 2**.**5; $4**.**99\n- ✗ 3 000 руб. / 2,5% → ✓ 3,000 / 2.5%\n\n### Валюта\n- Символ **перед** числом, без пробела: **$**50, **€**20, **£**1.5m\n- Словами — **после**, с маленькой буквы: 50 **dollars**, 3,000 **roubles**\n- Сокращения: **k** — тысячи ($60k), **m** — миллионы, **bn** — миллиарды\n\n### Цифры или словами?\n- В текстах числа до десяти — **словами**: three options, nine people\n- Не начинайте предложение с цифры: ✗ 25 people came. → ✓ Twenty-five people came.\n- Числа 21–99 словами — **через дефис**: forty-two\n\n### Проценты\n- В деловом тексте: 12**%**; в эссе часто 12 **per cent** (брит.) / **percent** (амер.)\n\n### million без s после числа\n- **three million** people ✗ three millions",
+      "examples": [
+        "The flat costs $350,000, and the mortgage rate is 4.5%.",
+        "Twenty-five per cent of our income goes on rent.",
+        "The company was sold for £1.2bn.",
+        "Three million users signed up in a year."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно по-английски?", "options": ["$2,500.50", "$2.500,50", "2 500,50 $"], "answer": "$2,500.50" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["three million people", "three millions people", "three millions of people"], "answer": "three million people" },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно начать предложение?", "options": ["Forty people applied.", "40 people applied.", "Fourty people applied."], "answer": "Forty people applied." },
+        { "id": "s4", "type": "choice", "prompt": "Как правильно?", "options": ["€20", "20€", "20 €"], "answer": "€20", "explain": "В английском символ валюты ставится перед числом." },
+        { "id": "s5", "type": "dictation", "text": "Twenty-five per cent of people are in debt.", "hint": "Начало словами, через дефис" },
+        { "id": "s6", "type": "dictation", "text": "The house cost $350,000.", "hint": "Символ перед числом, запятая для тысяч" }
+      ]
+    },
+    {
+      "id": "b2-u03-reading-buy-nothing",
+      "level": "B2",
+      "unit": 3,
+      "section": "reading",
+      "title": "My year of buying nothing new",
+      "titleRu": "Мой год без новых покупок",
+      "situation": "Колонка журналистки о годе без новых вещей",
+      "explanation": "Автор описывает эксперимент с самоиронией. Различайте её тогдашние ожидания, реальность и итоговую оценку. Модальные в прошлом помогают понять, что она считает ошибкой.",
+      "text": "The idea came to me at 2 a.m., when I found myself adding a fourth pair of black trainers to an online basket. I didn't need them. I didn't even particularly like them. I was simply bored, and buying things had become my way of dealing with boredom. So I made a rule: for twelve months, I wouldn't buy anything new except food, medicine and basic toiletries. Repairs and second-hand purchases were allowed.\n\nThe first month was surprisingly easy, mostly because I was still riding a wave of self-righteousness. The second month was hell. Every advert seemed to be speaking to me personally, and I realised how many of my purchases had been triggered by tiny emotional moments: a bad day at work, a friend's holiday photos, a «limited offer» email.\n\nI made mistakes, of course. In March I bought a second-hand coat online that turned out to be two sizes too small; I should have checked the measurements. In June, my phone screen cracked, and I spent three evenings learning to replace it myself — an experience I wouldn't repeat, although I must admit I've never felt more competent.\n\nThe financial results were impressive. By December, I had put aside just over £4,800, most of which, I calculated, would otherwise have gone on things I'd have forgotten within weeks. But the money wasn't the main change. I had become far more aware of the difference between wanting something and wanting the feeling of buying it.\n\nWould I recommend the experiment? With reservations. A strict rule worked for me because I'm an all-or-nothing person; for others, a «one in, one out» policy might be more realistic. And I'm aware that «buying nothing» is easier for someone who already owns plenty. Still, I'd suggest everyone try a month. You needn't give up everything — just notice what you reach for, and when.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "What made the author start the experiment?", "options": ["She noticed she was buying things out of boredom.", "She was in serious debt.", "Her friend challenged her."], "answer": "She noticed she was buying things out of boredom." },
+        { "id": "r2", "type": "choice", "prompt": "Which purchases were allowed?", "options": ["Second-hand items and repairs", "Clothes in the sale", "Electronics for work"], "answer": "Second-hand items and repairs" },
+        { "id": "r3", "type": "choice", "prompt": "Why was the second month difficult?", "options": ["She noticed how emotions triggered her buying.", "She ran out of food.", "She had no money."], "answer": "She noticed how emotions triggered her buying." },
+        { "id": "r4", "type": "choice", "prompt": "What was the mistake with the coat?", "options": ["She hadn't checked the measurements.", "It was new, not second-hand.", "It was too expensive."], "answer": "She hadn't checked the measurements." },
+        { "id": "r5", "type": "choice", "prompt": "What does she consider the main change?", "options": ["Awareness of why she wants to buy things", "Saving £4,800", "Learning to repair phones"], "answer": "Awareness of why she wants to buy things" },
+        { "id": "r6", "type": "choice", "prompt": "What reservation does she express?", "options": ["It's easier for people who already own a lot.", "It's bad for the economy.", "It's impossible for families."], "answer": "It's easier for people who already own a lot." },
+        { "id": "r7", "type": "choice", "prompt": "What does she suggest to everyone?", "options": ["Try it for a month and notice your habits", "Give up shopping for a year", "Only buy second-hand"], "answer": "Try it for a month and notice your habits" }
+      ]
+    },
+    {
+      "id": "b2-u03-listening-advisor",
+      "level": "B2",
+      "unit": 3,
+      "section": "listening",
+      "title": "A conversation with a financial coach",
+      "titleRu": "Разговор с финансовым консультантом",
+      "situation": "Молодой специалист обсуждает с консультантом, почему не получается копить",
+      "explanation": "Слушайте цифры (суммы, проценты) и советы. Обратите внимание, как консультант мягко критикует прошлые решения с помощью should have / could have.",
+      "dialogue": [
+        { "speaker": "Coach", "text": "So, you earn about two thousand a month after tax, but your savings account is empty. Let's look at where it goes." },
+        { "speaker": "Client", "text": "Rent is eight hundred, food maybe four hundred… and then it just disappears." },
+        { "speaker": "Coach", "text": "Your bank statement says otherwise. You're paying for six subscriptions — that's almost ninety a month — and you spent three hundred and twenty on food delivery in May alone." },
+        { "speaker": "Client", "text": "Three hundred and twenty? That can't be right. I must have ordered more than I thought." },
+        { "speaker": "Coach", "text": "It's very common. And this loan for the new phone — the interest rate is twenty-four per cent. Honestly, you should have bought a cheaper model or saved for it first." },
+        { "speaker": "Client", "text": "I know. My old phone worked fine. I just wanted the new one." },
+        { "speaker": "Coach", "text": "OK, no judgement. Here's the plan. On payday, ten per cent goes automatically into savings, before you can spend it. Cancel four of the subscriptions. And set a weekly limit of thirty for delivery." },
+        { "speaker": "Client", "text": "Only ten per cent? I thought you'd say more." },
+        { "speaker": "Coach", "text": "Start with ten. The habit matters more than the amount. Once the loan's paid off, we'll raise it to twenty." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "How much does the client earn per month after tax?", "options": ["About 2,000", "About 800", "About 3,200"], "answer": "About 2,000" },
+        { "id": "l2", "type": "gap", "prompt": "In May, the client spent ___ on food delivery.", "answer": ["320", "three hundred and twenty"] },
+        { "id": "l3", "type": "choice", "prompt": "What is the interest rate on the phone loan?", "options": ["24%", "14%", "4%"], "answer": "24%" },
+        { "id": "l4", "type": "choice", "prompt": "What should happen on payday?", "options": ["10% goes automatically into savings.", "Pay off the whole loan.", "Cancel all subscriptions."], "answer": "10% goes automatically into savings." },
+        { "id": "l5", "type": "choice", "prompt": "Why does the coach start with only 10%?", "options": ["The habit matters more than the amount.", "The client earns too little.", "The bank doesn't allow more."], "answer": "The habit matters more than the amount." }
+      ]
+    },
+    {
+      "id": "b2-u03-writing-report",
+      "level": "B2",
+      "unit": 3,
+      "section": "writing",
+      "title": "A short report with recommendations",
+      "titleRu": "Короткий отчёт с рекомендациями",
+      "situation": "Руководитель попросил отчёт о расходах команды или вы пишете отчёт для экзамена B2",
+      "explanation": "Отчёт отличается от эссе: он **структурирован заголовками**, сухой и ориентирован на действие.\n\n### Структура (200–250 слов)\n- **Title**\n- **Introduction**: *The aim of this report is to… / This report examines…*\n- **Findings** (1–2 раздела с подзаголовками): факты, цифры\n- **Recommendations**: *It is recommended that… / I would suggest…*\n- **Conclusion** (по желанию)\n\n### Язык отчёта\n- Безличный стиль и пассив: *It was found that… / A survey was conducted…*\n- Цифры: *Approximately a third of… / The majority (62%) of…*\n- Анализ прошлого: *The company could have saved… / This should have been reviewed…*\n- Рекомендации: *It is recommended that the team (should) review…*\n\n### Подсказка\nВ интерфейсе курса заголовки можно писать строкой с заглавными: **FINDINGS**, **RECOMMENDATIONS**.",
+      "examples": [
+        "The aim of this report is to examine the team's software spending.",
+        "It was found that approximately a third of licences were never used.",
+        "The company could have saved around $12,000 last year.",
+        "It is recommended that all subscriptions be reviewed every quarter."
+      ],
+      "task": {
+        "prompt": "Напишите отчёт (200–250 слов) о расходах: вашей семьи, команды или вымышленной компании. Приведите цифры, оцените, что можно было сделать иначе (could have / should have), и дайте 2–3 рекомендации.",
+        "checklist": [
+          "Заголовок и разделы: Introduction, Findings, Recommendations",
+          "Безличный стиль, минимум два пассива",
+          "Минимум две конструкции should have / could have",
+          "Числа и валюта оформлены по-английски: $1,200, 4.5%",
+          "Конкретные рекомендации"
+        ],
+        "model": "REPORT: SOFTWARE SPENDING IN THE PRODUCT TEAM\n\nINTRODUCTION\nThe aim of this report is to examine how the product team spent its software budget last year and to suggest ways of reducing unnecessary costs.\n\nFINDINGS\nThe team spent a total of $48,600 on software subscriptions. It was found that approximately a third of this amount went on licences that were rarely or never used. For example, 25 design tool licences were paid for, although only 14 designers were employed. In addition, three different video-call services were used at the same time.\n\nMost subscriptions were renewed automatically, and nobody was responsible for checking them. The team could have saved around $15,000 if unused licences had been cancelled. These contracts should also have been renegotiated when the team became smaller in the spring.\n\nRECOMMENDATIONS\nIt is recommended that:\n- one person be made responsible for all software subscriptions;\n- every subscription be reviewed every three months;\n- the team choose one video-call service and cancel the others.\n\nCONCLUSION\nNone of these changes would affect the team's productivity. If they are introduced, annual spending could fall by up to 30%, and the money saved could be used for training."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как начать отчёт?", "options": ["The aim of this report is to…", "Hi everyone, so here's my report…", "I want to tell a story about…"], "answer": "The aim of this report is to…" },
+        { "id": "w2", "type": "choice", "prompt": "Какая фраза — в стиле отчёта?", "options": ["It was found that most licences were unused.", "We found out lots of stuff wasn't used.", "OMG, nobody used them!"], "answer": "It was found that most licences were unused." },
+        { "id": "w3", "type": "order", "words": ["recommended", "It is", "that", "costs", "be reviewed", "quarterly"], "answer": "It is recommended that costs be reviewed quarterly", "ru": "Рекомендуется пересматривать расходы ежеквартально" },
+        { "id": "w4", "type": "gap", "prompt": "The company could ___ saved $15,000.", "answer": "have" }
+      ]
+    },
+    {
+      "id": "b2-u03-speaking-money",
+      "level": "B2",
+      "unit": 3,
+      "section": "speaking",
+      "title": "Talk about money decisions",
+      "titleRu": "Говорим о финансовых решениях",
+      "situation": "Разговор о лучших и худших покупках, кредитах и сбережениях",
+      "explanation": "### Лучшая и худшая покупка\n- **The best money I've ever spent was on…**\n- **It was worth every penny.** — Стоило каждой копейки.\n- **It was a complete waste of money.**\n- **I should have… / I could have got it for half the price.**\n\n### Мнение о деньгах\n- **I'm quite careful with money. / I'm a bit of a spender.**\n- **I'd rather spend on experiences than on things.**\n- **Money can't buy happiness, but…**\n\n### Мягко не согласиться\n- **I'm not sure I agree. / I see it slightly differently.**\n- **It depends on what you mean by…**\n\nДеньги — деликатная тема: не называйте точную зарплату, если не хотите. Говорите **«a decent salary»**, **«more than I could really afford»**.",
+      "examples": [
+        "The best money I've ever spent was on a language course — it was worth every penny.",
+        "My worst purchase was an expensive exercise bike. I should have tried a gym first.",
+        "I'd rather spend money on travelling than on clothes."
+      ],
+      "task": {
+        "prompt": "Запишите рассказ (около 2 минут): ваша лучшая и худшая покупка, что надо было сделать иначе, и ваше отношение к деньгам — копите или тратите, на что не жалко.",
+        "checklist": [
+          "Минимум три модальных в прошлом: should have / could have / must have / needn't have",
+          "Минимум четыре слова из урока",
+          "have звучит слабо: should've /ˈʃʊdəv/",
+          "Есть сравнение: I'd rather… than…",
+          "Деликатность: без точной зарплаты, если не хотите"
+        ],
+        "seconds": 120,
+        "model": "The best money I've ever spent was on a good office chair. It cost more than I could really afford at the time — I splashed out about four hundred dollars — but I sit in it ten hours a day, and my back pain disappeared within a month. Definitely worth every penny.\n\nMy worst purchase, on the other hand, was a smartwatch. I bought it on credit, at quite a high interest rate, because everyone at work had one. I must have used it for two weeks before it went into a drawer. I should have borrowed one from a friend first, and I definitely shouldn't have taken out a loan for something I didn't need.\n\nIn general, I'd say I'm fairly careful with money now. I put aside a fixed amount every month, and I've cut back on subscriptions. But I'd much rather spend money on experiences than on things — travelling, concerts, good food with friends. Ten years from now, I won't remember the watch, but I'll remember the trips."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["worth", "It", "was", "every penny"], "answer": "It was worth every penny", "ru": "Это стоило каждой копейки" },
+        { "id": "sp2", "type": "choice", "prompt": "I'd rather spend on experiences ___ on things.", "options": ["than", "that", "then"], "answer": "than" },
+        { "id": "sp3", "type": "choice", "prompt": "Как сказать «Я довольно транжира»?", "options": ["I'm a bit of a spender.", "I'm a big spending man.", "I'm much spend."], "answer": "I'm a bit of a spender." },
+        { "id": "sp4", "type": "choice", "prompt": "I ___ bought it on credit. It was a mistake.", "options": ["shouldn't have", "mustn't have", "needn't"], "answer": "shouldn't have" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "I ___ more money when I was younger. Now I regret it.", "options": ["should have saved", "must have saved", "needn't have saved"], "answer": "should have saved" },
+    { "id": "t2", "type": "choice", "prompt": "Her bag is designer. It ___ cost a fortune.", "options": ["must have", "should have", "needn't have"], "answer": "must have" },
+    { "id": "t3", "type": "choice", "prompt": "He ___ paid that much — he's always broke.", "options": ["can't have", "mustn't have", "shouldn't"], "answer": "can't have" },
+    { "id": "t4", "type": "choice", "prompt": "You ___ bought tickets — entry was free.", "options": ["needn't have", "mustn't have", "couldn't"], "answer": "needn't have" },
+    { "id": "t5", "type": "gap", "prompt": "It's hard to make ends ___.", "answer": "meet" },
+    { "id": "t6", "type": "choice", "prompt": "Ипотека —…", "options": ["mortgage", "loan rate", "debit"], "answer": "mortgage" },
+    { "id": "t7", "type": "gap", "prompt": "We're trying to cut ___ on eating out.", "answer": "back" },
+    { "id": "t8", "type": "choice", "prompt": "Как правильно?", "options": ["$1,500.75", "$1.500,75", "1 500,75$"], "answer": "$1,500.75" },
+    { "id": "t9", "type": "listen", "audio": "She must've spent everything.", "prompt": "Что значит фраза?", "options": ["Она наверняка всё потратила.", "Ей надо было всё потратить.", "Она должна всё потратить."], "answer": "Она наверняка всё потратила." },
+    { "id": "t10", "type": "dictation", "text": "I should have read the small print." },
+    { "id": "t11", "type": "order", "words": ["could", "We", "have", "got", "it cheaper"], "answer": "We could have got it cheaper" },
+    { "id": "t12", "type": "choice", "prompt": "Как правильно?", "options": ["two million dollars", "two millions dollars", "two million of dollars"], "answer": "two million dollars" }
+  ]
+}

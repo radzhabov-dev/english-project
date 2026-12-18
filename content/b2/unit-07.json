@@ -1,0 +1,962 @@
+{
+  "level": "B2",
+  "unit": 7,
+  "title": "Career and ambitions",
+  "titleRu": "Карьера и цели",
+  "goal": "Рассказать о карьерных целях убедительно, расставлять акценты в речи и письме, написать сопроводительное письмо и пройти вопрос «Why should we hire you?».",
+  "lessons": [
+    {
+      "id": "b2-u07-grammar-cleft",
+      "level": "B2",
+      "unit": 7,
+      "section": "grammar",
+      "title": "What I really enjoy is… It was my manager who…",
+      "titleRu": "Cleft-предложения: выделение главного",
+      "situation": "Вы хотите подчеркнуть главное в рассказе о карьере",
+      "explanation": "**Cleft sentences** («расщеплённые» предложения) выделяют одну часть мысли — как интонационное ударение, но грамматически. В русском для этого есть «именно» и порядок слов.\n\n### What-cleft: What … is / was …\n- I enjoy solving problems. → **What I enjoy is** solving problems.\n- **What I'm looking for is** a team where I can grow.\n- **What surprised me was** how fast the company grew.\n- **What we need to do is** (to) talk to the users.\n\n### It-cleft: It is / was … who / that …\n- My manager encouraged me. → **It was my manager who** encouraged me (не кто-то другой).\n- **It was in 2019 that** I wrote my first line of code.\n- **It's not the salary that** matters to me, **it's** the people.\n\n### Другие варианты\n- **All I want is** a fair chance. — Всё, чего я хочу…\n- **The reason (why) I applied is that** …\n- **The thing that** motivates me most **is** …\n- **The person who** taught me most **was** …\n\n### Ошибки\n- ✗ What I enjoy is **to solve** → ✓ **solving** (после enjoy — -ing сохраняется)\n- ✗ The reason is **because** → ✓ The reason is **that**",
+      "examples": [
+        "What I'm really looking for is more responsibility.",
+        "It was a hackathon that changed my career, not my degree.",
+        "The reason I'm leaving is that I've stopped learning.",
+        "All I need is a chance to prove myself."
+      ],
+      "exercises": [
+        {
+          "id": "g1",
+          "type": "choice",
+          "prompt": "___ I enjoy most is mentoring juniors.",
+          "options": [
+            "What",
+            "That",
+            "Which"
+          ],
+          "answer": "What"
+        },
+        {
+          "id": "g2",
+          "type": "choice",
+          "prompt": "It was my sister ___ suggested I apply.",
+          "options": [
+            "who",
+            "what",
+            "which who"
+          ],
+          "answer": "who"
+        },
+        {
+          "id": "g3",
+          "type": "choice",
+          "prompt": "The reason I applied is ___ I love your product.",
+          "options": [
+            "that",
+            "because",
+            "why"
+          ],
+          "answer": "that"
+        },
+        {
+          "id": "g4",
+          "type": "choice",
+          "prompt": "What I enjoy is ___ complex problems.",
+          "options": [
+            "solving",
+            "to solving",
+            "solve it"
+          ],
+          "answer": "solving"
+        },
+        {
+          "id": "g5",
+          "type": "gap",
+          "prompt": "It was in 2020 ___ I decided to change careers.",
+          "answer": "that"
+        },
+        {
+          "id": "g6",
+          "type": "choice",
+          "prompt": "It's not the money ___ motivates me.",
+          "options": [
+            "that",
+            "what",
+            "who"
+          ],
+          "answer": "that"
+        },
+        {
+          "id": "g7",
+          "type": "order",
+          "words": [
+            "looking for",
+            "What",
+            "I'm",
+            "is",
+            "a challenge"
+          ],
+          "answer": "What I'm looking for is a challenge",
+          "ru": "Чего я ищу — это вызов"
+        },
+        {
+          "id": "g8",
+          "type": "choice",
+          "prompt": "Где ошибка?",
+          "options": [
+            "The reason is because I need more money.",
+            "The reason is that I need more money.",
+            "The reason I'm leaving is that I need more money."
+          ],
+          "answer": "The reason is because I need more money."
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-vocabulary-career",
+      "level": "B2",
+      "unit": 7,
+      "section": "vocabulary",
+      "title": "Career path, transferable skills and work-life balance",
+      "titleRu": "Карьерный путь и навыки",
+      "situation": "Вы обсуждаете карьерный рост, смену профессии и мотивацию",
+      "explanation": "### Карьерный путь\n- **career path / career ladder** — карьерный путь / лестница\n- **climb the career ladder**, **get promoted / be promoted**\n- **a career change / switch careers** — сменить профессию\n- **a dead-end job** — работа без перспектив\n- **take on (responsibility)** — брать на себя\n- **step down** — уйти с должности\n- **headhunt** — переманить (о рекрутере)\n\n### Навыки\n- **transferable skills** — универсальные навыки\n- **hard skills / soft skills**\n- **track record** — подтверждённый опыт, послужной список\n- **expertise** — экспертиза\n- **be up to the job** — справляться\n\n### Мотивация и условия\n- **job satisfaction** — удовлетворённость работой\n- **work-life balance**\n- **perks / benefits** — бонусы, соцпакет\n- **burnout** — выгорание\n- **meaningful work** — осмысленная работа\n- **long-term goal / short-term goal**",
+      "examples": [
+        "I've got a proven track record of delivering projects on time.",
+        "Teamwork and communication are transferable skills that every employer values.",
+        "I switched careers from finance to UX design at thirty.",
+        "Burnout is often a sign of poor work-life balance, not of weakness."
+      ],
+      "exercises": [
+        {
+          "id": "v1",
+          "type": "choice",
+          "prompt": "Универсальные навыки (подходят для разных профессий) —…",
+          "options": [
+            "transferable skills",
+            "transferring skills",
+            "transport skills"
+          ],
+          "answer": "transferable skills"
+        },
+        {
+          "id": "v2",
+          "type": "choice",
+          "prompt": "Подтверждённый опыт, послужной список —…",
+          "options": [
+            "track record",
+            "record track",
+            "work story"
+          ],
+          "answer": "track record"
+        },
+        {
+          "id": "v3",
+          "type": "gap",
+          "prompt": "She was ___ to team lead after two years. (повышена)",
+          "answer": "promoted"
+        },
+        {
+          "id": "v4",
+          "type": "choice",
+          "prompt": "Работа без перспектив —…",
+          "options": [
+            "a dead-end job",
+            "a no-way job",
+            "an end job"
+          ],
+          "answer": "a dead-end job"
+        },
+        {
+          "id": "v5",
+          "type": "gap",
+          "prompt": "I'm ready to take ___ more responsibility.",
+          "answer": "on"
+        },
+        {
+          "id": "v6",
+          "type": "choice",
+          "prompt": "Эмоциональное выгорание —…",
+          "options": [
+            "burnout",
+            "burndown",
+            "blackout"
+          ],
+          "answer": "burnout"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "career path",
+          "ipa": "/kəˈrɪə pɑːθ/",
+          "ru": "карьерный путь",
+          "level": "B2",
+          "tags": [
+            "career"
+          ],
+          "example": "My career path hasn't been straight."
+        },
+        {
+          "word": "career ladder",
+          "ipa": "/kəˈrɪə ˌlædə/",
+          "ru": "карьерная лестница",
+          "level": "B2",
+          "tags": [
+            "career"
+          ],
+          "example": "She climbed the career ladder quickly."
+        },
+        {
+          "word": "promote",
+          "ipa": "/prəˈməʊt/",
+          "ru": "повышать (в должности)",
+          "level": "B2",
+          "tags": [
+            "career"
+          ],
+          "example": "He was promoted to senior developer."
+        },
+        {
+          "word": "switch careers",
+          "ipa": "/ˌswɪtʃ kəˈrɪəz/",
+          "ru": "сменить профессию",
+          "level": "B2",
+          "tags": [
+            "career"
+          ],
+          "example": "It's never too late to switch careers."
+        },
+        {
+          "word": "dead-end job",
+          "ipa": "/ˌded end ˈdʒɒb/",
+          "ru": "работа без перспектив",
+          "level": "B2",
+          "tags": [
+            "career"
+          ],
+          "example": "I was stuck in a dead-end job."
+        },
+        {
+          "word": "take on",
+          "ipa": "/ˌteɪk ˈɒn/",
+          "ru": "брать на себя",
+          "level": "B2",
+          "tags": [
+            "career"
+          ],
+          "example": "She took on the role of team lead."
+        },
+        {
+          "word": "headhunt",
+          "ipa": "/ˈhedhʌnt/",
+          "ru": "переманивать (кадры)",
+          "level": "B2",
+          "tags": [
+            "career"
+          ],
+          "example": "He was headhunted by Google."
+        },
+        {
+          "word": "transferable skills",
+          "ipa": "/trænsˈfɜːrəbəl skɪlz/",
+          "ru": "универсальные навыки",
+          "level": "B2",
+          "tags": [
+            "skills"
+          ],
+          "example": "Communication is a transferable skill."
+        },
+        {
+          "word": "soft skills",
+          "ipa": "/ˈsɒft skɪlz/",
+          "ru": "гибкие навыки",
+          "level": "B2",
+          "tags": [
+            "skills"
+          ],
+          "example": "Soft skills are hard to teach."
+        },
+        {
+          "word": "track record",
+          "ipa": "/ˈtræk ˌrekɔːd/",
+          "ru": "послужной список",
+          "level": "B2",
+          "tags": [
+            "skills"
+          ],
+          "example": "She has an excellent track record."
+        },
+        {
+          "word": "expertise",
+          "ipa": "/ˌekspɜːˈtiːz/",
+          "ru": "экспертиза, компетенция",
+          "level": "B2",
+          "tags": [
+            "skills"
+          ],
+          "example": "We need your expertise in security."
+        },
+        {
+          "word": "job satisfaction",
+          "ipa": "/ˈdʒɒb sætɪsˌfækʃən/",
+          "ru": "удовлетворённость работой",
+          "level": "B2",
+          "tags": [
+            "motivation"
+          ],
+          "example": "Job satisfaction matters more than salary."
+        },
+        {
+          "word": "work-life balance",
+          "ipa": "/ˌwɜːk laɪf ˈbæləns/",
+          "ru": "баланс работы и жизни",
+          "level": "B2",
+          "tags": [
+            "motivation"
+          ],
+          "example": "Remote work improved my work-life balance."
+        },
+        {
+          "word": "perks",
+          "ipa": "/pɜːks/",
+          "ru": "бонусы, привилегии",
+          "level": "B2",
+          "tags": [
+            "motivation"
+          ],
+          "example": "Free lunch is a nice perk."
+        },
+        {
+          "word": "burnout",
+          "ipa": "/ˈbɜːnaʊt/",
+          "ru": "выгорание",
+          "level": "B2",
+          "tags": [
+            "motivation"
+          ],
+          "example": "He's recovering from burnout."
+        },
+        {
+          "word": "meaningful",
+          "ipa": "/ˈmiːnɪŋfəl/",
+          "ru": "осмысленный, значимый",
+          "level": "B2",
+          "tags": [
+            "motivation"
+          ],
+          "example": "I want to do meaningful work."
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-phonetics-contrastive",
+      "level": "B2",
+      "unit": 7,
+      "section": "phonetics",
+      "title": "I didn't say SHE took it: contrastive stress",
+      "titleRu": "Контрастное ударение",
+      "situation": "Вы исправляете недопонимание или подчёркиваете главное",
+      "explanation": "Перенос **ударения** на другое слово меняет смысл предложения. Это мощный инструмент — особенно на собеседованиях и в спорах.\n\n### Одно предложение — разные смыслы\n- **I** led the project. — я, а не кто-то другой\n- I **led** the project. — руководил, а не просто участвовал\n- I led **the** project. — /ðiː/ — тот самый, главный проект\n- I led the **project**. — проект, а не что-то другое\n\n### Исправление\n- A: So you worked in **marketing**? — B: No, in **SALES**. — ударение на исправленном слове\n- A: You were a junior? — B: I was a **SEN**ior developer.\n\n### Сравнение двух вещей\n- It's not the **MON**ey that matters, it's the **PEO**ple.\n- I'm not a **FRONT**end developer — I'm a **BACK**end developer.\n\n### Cleft + ударение = максимальный акцент\n- What I **REALLY** want is a **CHAL**lenge.",
+      "examples": [
+        "I didn't BUILD the app — I DESIGNED it.",
+        "It wasn't my MANAGER who suggested it, it was my COLLEAGUE.",
+        "I don't want MORE money, I want more RESPONSIBILITY."
+      ],
+      "exercises": [
+        {
+          "id": "p1",
+          "type": "choice",
+          "prompt": "«I led the project» — ударение на I значит…",
+          "options": [
+            "Именно я, а не кто-то другой",
+            "Руководил, а не участвовал",
+            "Проект, а не задачу"
+          ],
+          "answer": "Именно я, а не кто-то другой"
+        },
+        {
+          "id": "p2",
+          "type": "choice",
+          "prompt": "A: You worked in Berlin? B: No, in MUNICH. Куда ударение?",
+          "options": [
+            "Munich",
+            "No",
+            "in"
+          ],
+          "answer": "Munich"
+        },
+        {
+          "id": "p3",
+          "type": "choice",
+          "prompt": "Как «the» звучит в значении «тот самый, главный»?",
+          "options": [
+            "/ðiː/",
+            "/ðə/"
+          ],
+          "answer": "/ðiː/"
+        },
+        {
+          "id": "p4",
+          "type": "listen",
+          "audio": "I didn't build the app, I designed it.",
+          "prompt": "Что противопоставлено?",
+          "options": [
+            "build и designed",
+            "I и app",
+            "app и it"
+          ],
+          "answer": "build и designed"
+        },
+        {
+          "id": "p5",
+          "type": "listen",
+          "audio": "It's not the money that matters, it's the people.",
+          "prompt": "Что важно говорящему?",
+          "options": [
+            "Люди",
+            "Деньги",
+            "И то и другое"
+          ],
+          "answer": "Люди"
+        },
+        {
+          "id": "p6",
+          "type": "choice",
+          "prompt": "Где ударение в «I'm a BACKend developer, not a frontend developer»?",
+          "options": [
+            "back и front",
+            "I'm и a",
+            "developer"
+          ],
+          "answer": "back и front"
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-spelling-british-american",
+      "level": "B2",
+      "unit": 7,
+      "section": "spelling",
+      "title": "Organise or organize? Consistency in your CV",
+      "titleRu": "Британский или американский вариант: последовательность",
+      "situation": "Вы пишете резюме и сопроводительное письмо",
+      "explanation": "Оба варианта правильные, но **смешивать их в одном документе — ошибка**. Выберите один (часто по стране работодателя) и держитесь его.\n\n### Основные различия (BrE — AmE)\n- **-ise / -ize**: organi**s**e, reali**s**e — organi**z**e, reali**z**e (в BrE -ize тоже допустимо, но будьте последовательны)\n- **-our / -or**: behavi**our**, col**our** — behavi**or**, col**or**\n- **-re / -er**: cent**re** — cent**er**\n- **-ll- / -l-**: trave**ll**ed, cance**ll**ed — trave**l**ed, cance**l**ed\n- **-ence / -ense**: lic**ence**, def**ence** — lic**ense**, def**ense**\n- prog**ramme** — prog**ram** (но computer **program** — в обоих)\n\n### Даты\n- BrE: **12 March 2024** / 12/03/2024\n- AmE: **March 12, 2024** / 03/12/2024\n- В резюме для международной компании надёжнее писать месяц словами.\n\n### Должности\nВ резюме и подписи — с заглавной: **Senior Frontend Developer**. В тексте — можно с маленькой: I work as a senior developer.",
+      "examples": [
+        "I organised a team of five and travelled to three countries. (BrE)",
+        "I organized a team of five and traveled to three countries. (AmE)",
+        "Senior Frontend Developer, March 2021 – present"
+      ],
+      "exercises": [
+        {
+          "id": "s1",
+          "type": "choice",
+          "prompt": "Какое предложение последовательно британское?",
+          "options": [
+            "I organised the training programme in the city centre.",
+            "I organized the training programme in the city center.",
+            "I organised the training program in the city center."
+          ],
+          "answer": "I organised the training programme in the city centre."
+        },
+        {
+          "id": "s2",
+          "type": "choice",
+          "prompt": "Какое предложение последовательно американское?",
+          "options": [
+            "I analyzed user behavior and traveled to clients.",
+            "I analysed user behavior and traveled to clients.",
+            "I analyzed user behaviour and travelled to clients."
+          ],
+          "answer": "I analyzed user behavior and traveled to clients."
+        },
+        {
+          "id": "s3",
+          "type": "choice",
+          "prompt": "Какая дата однозначна для всех?",
+          "options": [
+            "12 March 2024",
+            "03/12/2024",
+            "12/03/24"
+          ],
+          "answer": "12 March 2024"
+        },
+        {
+          "id": "s4",
+          "type": "choice",
+          "prompt": "Как правильно в британском?",
+          "options": [
+            "cancelled",
+            "canceled",
+            "cancelld"
+          ],
+          "answer": "cancelled"
+        },
+        {
+          "id": "s5",
+          "type": "dictation",
+          "text": "I organised events in the city centre.",
+          "hint": "Британский вариант"
+        },
+        {
+          "id": "s6",
+          "type": "dictation",
+          "text": "I analyzed customer behavior.",
+          "hint": "Американский вариант"
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-reading-career-advice",
+      "level": "B2",
+      "unit": 7,
+      "section": "reading",
+      "title": "Forget «follow your passion»",
+      "titleRu": "Забудьте про «следуй за мечтой»",
+      "situation": "Колонка карьерного консультанта",
+      "explanation": "Автор оспаривает популярный совет. Найдите: что он критикует, на что опирается, что предлагает взамен и какую оговорку делает. Обратите внимание на cleft-предложения: они выделяют ключевые мысли.",
+      "text": "If you've ever asked for career advice, you've almost certainly been told to «follow your passion». It sounds wonderful. It is also, in my experience as a career coach, one of the least useful pieces of advice you can give a twenty-two-year-old.\n\nThe problem is not that passion doesn't matter. It's that most young people don't yet have a clear passion that matches a real job — and being told to find one makes them anxious. They change direction every year, waiting for a feeling of certainty that never arrives. What they end up with is not a calling but a CV full of beginnings.\n\nResearch on job satisfaction suggests something less romantic. What makes people love their work tends to develop over time, rather than exist from the start. It comes from three things: becoming genuinely good at something, having a degree of control over how you work, and feeling that your work matters to someone. Passion, in other words, is more often the result of a good career than its cause.\n\nIt was one of my clients, a former accountant called Irina, who showed me this most clearly. She had chosen accounting because her parents insisted, and for the first few years she was bored. But she became very good at it, then specialised in helping small family businesses, and slowly realised she loved the moment when a stressed owner finally understood their own numbers. «I didn't find my passion,» she told me. «I built it.»\n\nThat said, I'm not suggesting you stay in a job you hate for decades. If after a few years you're still miserable, and you've developed real skills, those skills are transferable; a career switch from a position of strength is far easier than one from confusion.\n\nSo here's my alternative advice. Don't ask «What is my passion?» Ask «What could I become really good at, and who would value it?» The passion, quite often, will follow you.",
+      "exercises": [
+        {
+          "id": "r1",
+          "type": "choice",
+          "prompt": "Why is «follow your passion» unhelpful, according to the author?",
+          "options": [
+            "Most young people don't yet have a passion that matches a job.",
+            "Passion doesn't matter at all.",
+            "Employers don't care about passion."
+          ],
+          "answer": "Most young people don't yet have a passion that matches a job."
+        },
+        {
+          "id": "r2",
+          "type": "choice",
+          "prompt": "What does «a CV full of beginnings» mean?",
+          "options": [
+            "Many careers started and quickly abandoned",
+            "A very long CV",
+            "Only junior positions"
+          ],
+          "answer": "Many careers started and quickly abandoned"
+        },
+        {
+          "id": "r3",
+          "type": "choice",
+          "prompt": "Which of these is NOT one of the three sources of job satisfaction?",
+          "options": [
+            "A high salary",
+            "Becoming good at something",
+            "Control over how you work"
+          ],
+          "answer": "A high salary"
+        },
+        {
+          "id": "r4",
+          "type": "choice",
+          "prompt": "How did Irina come to love her work?",
+          "options": [
+            "She became very good at it and found people who valued it.",
+            "She switched to a new career.",
+            "Her parents convinced her."
+          ],
+          "answer": "She became very good at it and found people who valued it."
+        },
+        {
+          "id": "r5",
+          "type": "choice",
+          "prompt": "What reservation does the author make?",
+          "options": [
+            "Don't stay in a job you hate for decades.",
+            "Passion is completely useless.",
+            "Never change careers."
+          ],
+          "answer": "Don't stay in a job you hate for decades."
+        },
+        {
+          "id": "r6",
+          "type": "choice",
+          "prompt": "What question does the author suggest asking instead?",
+          "options": [
+            "What could I become really good at, and who would value it?",
+            "What pays the most?",
+            "What did I love as a child?"
+          ],
+          "answer": "What could I become really good at, and who would value it?"
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-listening-promotion",
+      "level": "B2",
+      "unit": 7,
+      "section": "listening",
+      "title": "A career conversation with your manager",
+      "titleRu": "Разговор с руководителем о карьере",
+      "situation": "Ежегодная встреча один на один: сотрудник хочет повышения",
+      "explanation": "Слушайте, чего хочет сотрудник, какие аргументы приводит, что отвечает руководитель и о чём договорились. Обратите внимание на cleft-предложения и контрастное ударение.",
+      "dialogue": [
+        {
+          "speaker": "Manager",
+          "text": "So, Dina, it's been a strong year. What would you like to talk about?"
+        },
+        {
+          "speaker": "Dina",
+          "text": "Thanks. To be direct, what I'd really like to discuss is the team lead position that's opening in spring."
+        },
+        {
+          "speaker": "Manager",
+          "text": "OK. What makes you feel you're ready for it?"
+        },
+        {
+          "speaker": "Dina",
+          "text": "Over the last year, I've taken on a lot of the responsibilities already. I've been mentoring the two new juniors, and it was me who organised the migration when Alex was on leave. We delivered it a week early."
+        },
+        {
+          "speaker": "Manager",
+          "text": "That's true, and it didn't go unnoticed. My only concern is that you haven't had much experience with difficult conversations — performance problems, conflicts in the team."
+        },
+        {
+          "speaker": "Dina",
+          "text": "That's fair. It's not technical skills I need to develop — it's that side. Is there a way I could get that experience before spring?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Here's what I'd suggest. There's a leadership course in January — the company will pay for it. And I'd like you to run the next two retrospectives yourself. If those go well, I'll recommend you for the role."
+        },
+        {
+          "speaker": "Dina",
+          "text": "That sounds great. Could we put that in writing, so we both know what we're aiming for?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Absolutely. I'll send you a summary today."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l1",
+          "type": "choice",
+          "prompt": "What does Dina want?",
+          "options": [
+            "The team lead position",
+            "A pay rise only",
+            "To move to another team"
+          ],
+          "answer": "The team lead position"
+        },
+        {
+          "id": "l2",
+          "type": "choice",
+          "prompt": "What did Dina organise?",
+          "options": [
+            "The migration",
+            "The leadership course",
+            "The retrospectives"
+          ],
+          "answer": "The migration"
+        },
+        {
+          "id": "l3",
+          "type": "choice",
+          "prompt": "What is the manager's concern?",
+          "options": [
+            "Lack of experience with difficult conversations",
+            "Weak technical skills",
+            "Missed deadlines"
+          ],
+          "answer": "Lack of experience with difficult conversations"
+        },
+        {
+          "id": "l4",
+          "type": "choice",
+          "prompt": "What will Dina do before spring?",
+          "options": [
+            "Take a leadership course and run two retrospectives",
+            "Mentor three more juniors",
+            "Lead a new migration"
+          ],
+          "answer": "Take a leadership course and run two retrospectives"
+        },
+        {
+          "id": "l5",
+          "type": "choice",
+          "prompt": "Why does Dina ask to put it in writing?",
+          "options": [
+            "So both know what they're aiming for",
+            "Because she doesn't trust the manager",
+            "For HR records only"
+          ],
+          "answer": "So both know what they're aiming for"
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-writing-cover-letter",
+      "level": "B2",
+      "unit": 7,
+      "section": "writing",
+      "title": "A cover letter that gets read",
+      "titleRu": "Сопроводительное письмо, которое прочитают",
+      "situation": "Вы откликаетесь на вакансию в международной компании",
+      "explanation": "Рекрутер тратит на письмо **меньше минуты**. Не пересказывайте резюме: покажите, **почему вы и почему именно они**.\n\n### Структура (200–250 слов, 4 абзаца)\n1. **Hook** — должность + почему эта компания конкретно: *I'm applying for the Senior Frontend Developer role. What drew me to [Company] is…*\n2. **Главное достижение** с цифрой, связанное с их задачами: *In my current role, I led… which reduced… by 40%.*\n3. **Почему подходите** — 2–3 навыка из вакансии, с доказательствами.\n4. **Закрытие** — уверенно, без мольбы: *I'd welcome the chance to discuss how I could help…*\n\n### Приёмы B2\n- Cleft для акцента: *What I'd bring to your team is…*\n- Глаголы действия: **led, built, reduced, launched, introduced, mentored**\n- Последовательный BrE или AmE.\n\n### Избегайте\n- *To whom it may concern* — найдите имя.\n- *I am a hard-working team player* — без доказательств это пустые слова.\n- *I hope you will consider me* — звучит неуверенно.",
+      "examples": [
+        "What drew me to your company is your focus on accessibility, which I care about deeply.",
+        "In my current role, I led the redesign of our checkout, which increased conversion by 18%.",
+        "I'd welcome the chance to discuss how my experience could help your team."
+      ],
+      "task": {
+        "prompt": "Напишите сопроводительное письмо (200–250 слов) на реальную или придуманную вакансию в вашей сфере. Четыре абзаца, минимум одно достижение с цифрой, конкретная причина интереса к компании.",
+        "checklist": [
+          "Обращение по имени, без «To whom it may concern»",
+          "Конкретная причина интереса к компании",
+          "Достижение с цифрой и глаголы действия",
+          "Минимум одно cleft-предложение",
+          "Последовательно BrE или AmE"
+        ],
+        "model": "Dear Ms Chen,\n\nI'm applying for the Senior Frontend Developer position at Lumen Health. What drew me to Lumen is your mission to make medical records understandable for patients; my grandmother spent years confused by her own test results, so this problem feels personal to me.\n\nIn my current role at a fintech company, I led the rebuild of our customer dashboard, which is used by over 300,000 people each month. By introducing a component library and strict accessibility standards, we reduced page load time by 45% and cut support tickets about the dashboard by a third.\n\nYour job description mentions three priorities: performance, accessibility and mentoring. I've worked on all three. I've optimised React applications with millions of users, I've organised accessibility audits with screen-reader users, and over the last two years I've mentored four junior developers, two of whom have since been promoted. What I'd bring to your team is not only technical experience but a habit of explaining complex things simply — which, I believe, is exactly what your product does for patients.\n\nI'd welcome the chance to discuss how I could help Lumen grow. Thank you for your time and consideration.\n\nYours sincerely,\nTimur Karimov"
+      },
+      "exercises": [
+        {
+          "id": "w1",
+          "type": "choice",
+          "prompt": "Какое начало сильнее?",
+          "options": [
+            "What drew me to Lumen is your mission to…",
+            "I am writing to apply for any position.",
+            "To whom it may concern, I am a hard worker."
+          ],
+          "answer": "What drew me to Lumen is your mission to…"
+        },
+        {
+          "id": "w2",
+          "type": "choice",
+          "prompt": "Какое предложение убедительнее?",
+          "options": [
+            "I reduced load time by 45%.",
+            "I am a hard-working team player.",
+            "I have many skills."
+          ],
+          "answer": "I reduced load time by 45%."
+        },
+        {
+          "id": "w3",
+          "type": "order",
+          "words": [
+            "the chance",
+            "I'd",
+            "welcome",
+            "to discuss",
+            "my experience"
+          ],
+          "answer": "I'd welcome the chance to discuss my experience",
+          "ru": "Буду рад возможности обсудить мой опыт"
+        },
+        {
+          "id": "w4",
+          "type": "choice",
+          "prompt": "Письмо начато «Dear Ms Chen». Чем закончить?",
+          "options": [
+            "Yours sincerely,",
+            "Yours faithfully,",
+            "Cheers,"
+          ],
+          "answer": "Yours sincerely,"
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-speaking-hire-me",
+      "level": "B2",
+      "unit": 7,
+      "section": "speaking",
+      "title": "Why should we hire you? Where do you see yourself in five years?",
+      "titleRu": "Почему стоит нанять вас? Где вы видите себя через пять лет?",
+      "situation": "Два классических вопроса финального собеседования",
+      "explanation": "### «Why should we hire you?» — формула 3×\n1. **Что вы умеете** — 2–3 навыка, нужных именно им.\n2. **Доказательство** — достижение с цифрой.\n3. **Чем вы отличаетесь** — то, что редко встречается у других кандидатов.\n- *What sets me apart is…* — Что меня отличает…\n\n### «Where do you see yourself in five years?»\nЧестно, но так, чтобы цель совпадала с компанией.\n- *I'd like to have grown into…* — Хотел бы вырасти до…\n- *Ideally, I'll have taken on…*\n- *What matters to me is less the title and more…*\n- ✗ «In your chair» / «Running my own startup» — звучит как угроза или как будто вы уйдёте.\n\n### Контрастное ударение — для акцента\n*I don't just WRITE code — I make sure it SOLVES the right problem.*",
+      "examples": [
+        "What sets me apart is that I've worked on both the product and the engineering side.",
+        "In five years, I'd like to have grown into a technical lead role.",
+        "What matters to me is less the title and more the impact."
+      ],
+      "task": {
+        "prompt": "Запишите ответы на два вопроса (в сумме около 2,5 минут): «Why should we hire you?» и «Where do you see yourself in five years?» для вакансии в вашей сфере.",
+        "checklist": [
+          "Формула: навыки → доказательство → отличие",
+          "Минимум два cleft: What sets me apart is… / What matters to me is…",
+          "Достижение с цифрой",
+          "Контрастное ударение хотя бы раз",
+          "Цель на 5 лет совпадает с ростом в компании"
+        ],
+        "seconds": 150,
+        "model": "Why should you hire me? First, because I've done this exact job before: for the last four years, I've built web applications for financial companies, where performance and security really matter. In my current role, I rebuilt our dashboard and cut load time almost in half. Second, I'm good at working across teams — I spend a lot of time with designers and product managers, not just other developers. But what really sets me apart is that I don't just WRITE code — I make sure it SOLVES the right problem. Twice last year, I convinced the team not to build a feature, because user interviews showed people didn't need it. That saved us months of work.\n\nAs for five years from now… what matters to me is less the title and more the impact. Ideally, I'd like to have grown into a technical lead role — someone who mentors other developers and helps shape the architecture. From what I've heard about your team, that kind of growth path really exists here, which is one of the reasons I applied."
+      },
+      "exercises": [
+        {
+          "id": "sp1",
+          "type": "order",
+          "words": [
+            "sets",
+            "What",
+            "me",
+            "apart",
+            "is",
+            "my experience"
+          ],
+          "answer": "What sets me apart is my experience",
+          "ru": "Меня отличает мой опыт"
+        },
+        {
+          "id": "sp2",
+          "type": "choice",
+          "prompt": "Какой ответ на «Where do you see yourself in five years?» лучше?",
+          "options": [
+            "I'd like to have grown into a lead role here.",
+            "In your chair.",
+            "Running my own startup, far away from here."
+          ],
+          "answer": "I'd like to have grown into a lead role here."
+        },
+        {
+          "id": "sp3",
+          "type": "choice",
+          "prompt": "What matters to me is less the title and more ___ impact.",
+          "options": [
+            "the",
+            "a",
+            "—"
+          ],
+          "answer": "the"
+        },
+        {
+          "id": "sp4",
+          "type": "choice",
+          "prompt": "I'd like to ___ into a team lead role.",
+          "options": [
+            "have grown",
+            "grow up",
+            "have growing"
+          ],
+          "answer": "have grown"
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "choice",
+      "prompt": "___ I need is more time.",
+      "options": [
+        "What",
+        "That",
+        "It"
+      ],
+      "answer": "What"
+    },
+    {
+      "id": "t2",
+      "type": "choice",
+      "prompt": "It was my teacher ___ inspired me.",
+      "options": [
+        "who",
+        "what",
+        "which who"
+      ],
+      "answer": "who"
+    },
+    {
+      "id": "t3",
+      "type": "choice",
+      "prompt": "The reason I left is ___ I wanted to grow.",
+      "options": [
+        "that",
+        "because",
+        "why"
+      ],
+      "answer": "that"
+    },
+    {
+      "id": "t4",
+      "type": "choice",
+      "prompt": "What I love is ___ new things.",
+      "options": [
+        "learning",
+        "to learning",
+        "learn"
+      ],
+      "answer": "learning"
+    },
+    {
+      "id": "t5",
+      "type": "choice",
+      "prompt": "Послужной список —…",
+      "options": [
+        "track record",
+        "record track",
+        "work list"
+      ],
+      "answer": "track record"
+    },
+    {
+      "id": "t6",
+      "type": "gap",
+      "prompt": "I'm ready to take ___ new responsibilities.",
+      "answer": "on"
+    },
+    {
+      "id": "t7",
+      "type": "choice",
+      "prompt": "Работа без перспектив —…",
+      "options": [
+        "a dead-end job",
+        "an end job",
+        "a stop job"
+      ],
+      "answer": "a dead-end job"
+    },
+    {
+      "id": "t8",
+      "type": "choice",
+      "prompt": "Какое предложение последовательно британское?",
+      "options": [
+        "I organised the programme.",
+        "I organized the programme.",
+        "I organised the program."
+      ],
+      "answer": "I organised the programme."
+    },
+    {
+      "id": "t9",
+      "type": "choice",
+      "prompt": "A: You're a designer? B: No, I'm a DEVELOPER. Куда ударение?",
+      "options": [
+        "developer",
+        "I'm",
+        "a"
+      ],
+      "answer": "developer"
+    },
+    {
+      "id": "t10",
+      "type": "dictation",
+      "text": "What I really enjoy is solving problems."
+    },
+    {
+      "id": "t11",
+      "type": "order",
+      "words": [
+        "the chance",
+        "I'd welcome",
+        "to discuss",
+        "the role"
+      ],
+      "answer": "I'd welcome the chance to discuss the role"
+    },
+    {
+      "id": "t12",
+      "type": "choice",
+      "prompt": "Начали письмо «Dear Mr Lee». Чем закончить?",
+      "options": [
+        "Yours sincerely",
+        "Yours faithfully",
+        "Love"
+      ],
+      "answer": "Yours sincerely"
+    }
+  ]
+}

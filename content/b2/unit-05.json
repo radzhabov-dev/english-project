@@ -1,0 +1,250 @@
+{
+  "level": "B2",
+  "unit": 5,
+  "title": "Cultural differences",
+  "titleRu": "Культурные различия",
+  "goal": "Обсуждать культурные различия корректно, без стереотипов: смягчать обобщения, сжато описывать ситуации и работать в международной команде.",
+  "lessons": [
+    {
+      "id": "b2-u05-grammar-hedging-participles",
+      "level": "B2",
+      "unit": 5,
+      "section": "grammar",
+      "title": "Hedging and participle clauses: Having lived abroad, I tend to…",
+      "titleRu": "Смягчение утверждений и причастные обороты",
+      "situation": "Вы говорите о чужой культуре и не хотите звучать категорично",
+      "explanation": "### Hedging — смягчение обобщений\nВ разговоре о культурах категоричность звучит как стереотип. Смягчители:\n- **tend to** + глагол: Germans **tend to** be direct. — склонны\n- **seem / appear to**: People here **seem to** value punctuality.\n- **generally / on the whole / by and large** — в целом\n- **may / might / can**: It **can** be seen as rude.\n- **somewhat / rather / fairly** — довольно\n- **It could be argued that… / In my experience…**\n- ✗ All Japanese are polite. → ✓ Japanese people **tend to** place great value on politeness.\n\n### Participle clauses — сжатые придаточные\nУбирают подлежащее и союз, если подлежащее то же самое. Типично для письменной речи B2.\n- **-ing** (одновременно, причина): **Not knowing** the custom, I shook her hand. = Because I didn't know…\n- **Having + V3** (раньше): **Having lived** in Japan, she understood the rules. = After she had lived…\n- **V3** (пассив): **Invited** to a Korean home, you should bring a gift. = If you are invited…\n\n⚠️ Подлежащее должно совпадать! ✗ **Arriving** in Tokyo, the weather was hot. — как будто погода приехала.",
+      "examples": [
+        "In my experience, people in Northern Europe tend to avoid small talk with strangers.",
+        "Having worked in three countries, I've learned not to judge too quickly.",
+        "Not wanting to offend anyone, I asked my colleague for advice.",
+        "Asked about their customs, most people simply say «it's normal»."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "Какое утверждение звучит корректнее?", "options": ["British people tend to apologise a lot.", "All British people apologise all the time.", "British people always apologise."], "answer": "British people tend to apologise a lot." },
+        { "id": "g2", "type": "choice", "prompt": "___ in Japan for five years, she speaks fluent Japanese.", "options": ["Having lived", "Lived", "Have lived"], "answer": "Having lived" },
+        { "id": "g3", "type": "choice", "prompt": "___ the language, I relied on gestures.", "options": ["Not knowing", "Not known", "No knowing"], "answer": "Not knowing" },
+        { "id": "g4", "type": "choice", "prompt": "___ to a dinner in Georgia, expect many toasts.", "options": ["Invited", "Inviting", "Having inviting"], "answer": "Invited" },
+        { "id": "g5", "type": "gap", "prompt": "People here ___ to value personal space. (склонны)", "answer": "tend" },
+        { "id": "g6", "type": "choice", "prompt": "Где ошибка?", "options": ["Walking into the office, the noise surprised me.", "Walking into the office, I was surprised by the noise.", "When I walked into the office, the noise surprised me."], "answer": "Walking into the office, the noise surprised me.", "explain": "Подлежащее «the noise» не могло войти в офис." },
+        { "id": "g7", "type": "order", "words": ["It", "be seen", "can", "as rude", "in some cultures"], "answer": "It can be seen as rude in some cultures", "ru": "В некоторых культурах это может считаться грубым" },
+        { "id": "g8", "type": "choice", "prompt": "By and ___, people were very welcoming.", "options": ["large", "big", "great"], "answer": "large" }
+      ]
+    },
+    {
+      "id": "b2-u05-vocabulary-culture",
+      "level": "B2",
+      "unit": 5,
+      "section": "vocabulary",
+      "title": "Etiquette, taboos and culture shock",
+      "titleRu": "Этикет, табу и культурный шок",
+      "situation": "Вы обсуждаете переезд, путешествия и работу с иностранцами",
+      "explanation": "### Понятия\n- **culture shock** — культурный шок\n- **etiquette** /ˈetɪket/ — этикет\n- **custom / tradition / norm**\n- **taboo** — табу\n- **stereotype**, **generalisation** — обобщение\n- **(cultural) background** — происхождение, среда\n\n### Как люди себя ведут\n- **direct / indirect** (communication)\n- **reserved** — сдержанный, **outgoing** — общительный\n- **formal / informal**, **hierarchical** — иерархичный\n- **punctual**, **(take something) for granted** — принимать как должное\n\n### Действия\n- **adapt to / adjust to** — адаптироваться\n- **fit in** — вписаться\n- **offend / cause offence** — обидеть\n- **misinterpret** — неправильно истолковать\n- **get the wrong idea** — неправильно понять\n- **feel out of place** — чувствовать себя не в своей тарелке\n- **put your foot in it** — сморозить, ляпнуть",
+      "examples": [
+        "Culture shock usually hits after the honeymoon period, around the third month.",
+        "In some countries, pointing at someone is considered a taboo.",
+        "I put my foot in it by asking about his salary.",
+        "It took me a year to fit in and adjust to the pace of life."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Ляпнуть что-то неуместное —…", "options": ["put your foot in it", "put your hand in it", "put your head on it"], "answer": "put your foot in it" },
+        { "id": "v2", "type": "choice", "prompt": "Сдержанный (о характере) —…", "options": ["reserved", "reversed", "reserving"], "answer": "reserved" },
+        { "id": "v3", "type": "gap", "prompt": "It took me months to fit ___ at my new school.", "answer": "in" },
+        { "id": "v4", "type": "gap", "prompt": "We often take our own customs ___ granted.", "answer": "for" },
+        { "id": "v5", "type": "choice", "prompt": "I didn't mean to cause ___.", "options": ["offence", "offend", "offensive"], "answer": "offence" },
+        { "id": "v6", "type": "choice", "prompt": "Чувствовать себя не в своей тарелке —…", "options": ["feel out of place", "feel out of plate", "feel no place"], "answer": "feel out of place" }
+      ],
+      "vocab": [
+        { "word": "culture shock", "ipa": "/ˈkʌltʃə ʃɒk/", "ru": "культурный шок", "level": "B2", "tags": ["culture"], "example": "Everyone experiences some culture shock." },
+        { "word": "etiquette", "ipa": "/ˈetɪket/", "ru": "этикет", "level": "B2", "tags": ["culture"], "example": "Business etiquette varies a lot." },
+        { "word": "taboo", "ipa": "/təˈbuː/", "ru": "табу", "level": "B2", "tags": ["culture"], "example": "Money is a taboo topic here." },
+        { "word": "stereotype", "ipa": "/ˈsteriətaɪp/", "ru": "стереотип", "level": "B2", "tags": ["culture"], "example": "That's just a stereotype." },
+        { "word": "background", "ipa": "/ˈbækɡraʊnd/", "ru": "происхождение, среда", "level": "B2", "tags": ["culture"], "example": "people from different backgrounds" },
+        { "word": "reserved", "ipa": "/rɪˈzɜːvd/", "ru": "сдержанный", "level": "B2", "tags": ["character"], "example": "Finns are often described as reserved." },
+        { "word": "outgoing", "ipa": "/ˌaʊtˈɡəʊɪŋ/", "ru": "общительный", "level": "B2", "tags": ["character"], "example": "She's very outgoing." },
+        { "word": "hierarchical", "ipa": "/ˌhaɪəˈrɑːkɪkəl/", "ru": "иерархичный", "level": "B2", "tags": ["work"], "example": "a very hierarchical company" },
+        { "word": "take for granted", "ipa": "/ˌteɪk fə ˈɡrɑːntɪd/", "ru": "принимать как должное", "level": "B2", "tags": ["culture"], "example": "Don't take your health for granted." },
+        { "word": "adapt", "ipa": "/əˈdæpt/", "ru": "адаптироваться", "level": "B2", "tags": ["culture"], "example": "Children adapt quickly." },
+        { "word": "fit in", "ipa": "/ˌfɪt ˈɪn/", "ru": "вписаться", "level": "B2", "tags": ["culture"], "example": "I never really fitted in there." },
+        { "word": "offend", "ipa": "/əˈfend/", "ru": "обидеть", "level": "B2", "tags": ["culture"], "example": "I hope I didn't offend you." },
+        { "word": "misinterpret", "ipa": "/ˌmɪsɪnˈtɜːprɪt/", "ru": "неправильно истолковать", "level": "B2", "tags": ["culture"], "example": "Silence is easy to misinterpret." },
+        { "word": "put your foot in it", "ipa": "/ˌpʊt jə ˈfʊt ɪn ɪt/", "ru": "ляпнуть неуместное", "level": "B2", "tags": ["idioms"], "example": "I really put my foot in it." },
+        { "word": "tend to", "ipa": "/ˈtend tə/", "ru": "иметь склонность", "level": "B2", "tags": ["grammar"], "example": "We tend to eat late." },
+        { "word": "by and large", "ipa": "/ˌbaɪ ənd ˈlɑːdʒ/", "ru": "в целом", "level": "B2", "tags": ["grammar"], "example": "By and large, it went well." }
+      ]
+    },
+    {
+      "id": "b2-u05-phonetics-lists",
+      "level": "B2",
+      "unit": 5,
+      "section": "phonetics",
+      "title": "Tea ↗, coffee ↗ and juice ↘: list intonation",
+      "titleRu": "Интонация перечислений",
+      "situation": "Вы перечисляете традиции, блюда или аргументы",
+      "explanation": "### Закрытый список — вниз в конце\nВсе пункты, кроме последнего, — **вверх ↗**; последний — **вниз ↘**. Это сигнал «я закончил».\n- We had **plov** ↗, **samsa** ↗ **and** **shashlik** ↘.\n\n### Открытый список — все вверх\nЕсли список можно продолжить, последний тоже **вверх ↗**:\n- We had plov ↗, samsa ↗, shashlik ↗… — и ещё много чего.\n- Часто с **and so on / and things like that**.\n\n### Вопрос-выбор vs. вопрос «да/нет»\n- Would you like **tea** ↗ or **coffee** ↘? — выбор из двух\n- Would you like tea or coffee ↗? — «Будете что-нибудь попить?» — ответ yes/no\n\n### Типичная ошибка\nРусскоязычные часто ставят понижение на каждом пункте — это звучит как раздражённая диктовка.",
+      "examples": [
+        "In Uzbekistan, guests are offered tea ↗, bread ↗ and sweets ↘.",
+        "We celebrate with music ↗, dancing ↗, fireworks ↗…",
+        "Would you like to sit inside ↗ or outside ↘?"
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "В закрытом списке последний пункт идёт…", "options": ["вниз ↘", "вверх ↗"], "answer": "вниз ↘" },
+        { "id": "p2", "type": "choice", "prompt": "Что значит подъём ↗ на последнем пункте?", "options": ["Список можно продолжить", "Список закончен", "Говорящий злится"], "answer": "Список можно продолжить" },
+        { "id": "p3", "type": "listen", "audio": "Would you like tea or coffee?", "prompt": "Что вы услышали?", "options": ["Would you like tea or coffee?", "Would you like tea and coffee?", "Do you like tea or coffee?"], "answer": "Would you like tea or coffee?" },
+        { "id": "p4", "type": "choice", "prompt": "«Tea ↗ or coffee ↘?» — это вопрос…", "options": ["выбора из двух", "да/нет", "риторический"], "answer": "выбора из двух" },
+        { "id": "p5", "type": "listen", "audio": "We had plov, samsa and shashlik.", "prompt": "Что вы услышали?", "options": ["We had plov, samsa and shashlik.", "We had plov and samsa in shashlik.", "We have plov, samsa, shashlik."], "answer": "We had plov, samsa and shashlik." },
+        { "id": "p6", "type": "choice", "prompt": "Какая фраза сигнализирует открытый список?", "options": ["and things like that", "and finally", "that's all"], "answer": "and things like that" }
+      ]
+    },
+    {
+      "id": "b2-u05-spelling-confusables",
+      "level": "B2",
+      "unit": 5,
+      "section": "spelling",
+      "title": "Principle or principal? Compliment or complement?",
+      "titleRu": "Слова-двойники, которые путают на письме",
+      "situation": "Вы пишете письмо или эссе, и проверка орфографии не находит ошибку",
+      "explanation": "Эти слова существуют оба, поэтому spellchecker их пропустит. Различайте по смыслу.\n\n- **principle** — принцип: It's against my **principles**.\n  **principal** — главный; директор школы: the **principal** reason\n- **compliment** — комплимент: She paid me a **compliment**.\n  **complement** — дополнять: The wine **complements** the food.\n- **stationary** — неподвижный (**a** — st**a**nding still)\n  **stationery** — канцелярия (**e** — **e**nvelopes)\n- **personal** — личный; **personnel** — персонал\n- **lose** — терять; **loose** — свободный\n- **accept** — принимать; **except** — кроме\n- **economic** — экономический; **economical** — экономный\n- **historic** — исторически важный; **historical** — относящийся к истории\n- **eminent** — выдающийся; **imminent** — неизбежный, надвигающийся",
+      "examples": [
+        "Respect for elders is a key principle in many Asian cultures.",
+        "In some cultures, compliments are politely rejected.",
+        "Everyone accepted the invitation except Mark."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "It's a matter of ___. (принцип)", "options": ["principle", "principal"], "answer": "principle" },
+        { "id": "s2", "type": "choice", "prompt": "Thank you for the ___!", "options": ["compliment", "complement"], "answer": "compliment" },
+        { "id": "s3", "type": "choice", "prompt": "Everyone came ___ Anna.", "options": ["except", "accept"], "answer": "except" },
+        { "id": "s4", "type": "choice", "prompt": "This car is very ___ — it uses little fuel.", "options": ["economical", "economic"], "answer": "economical" },
+        { "id": "s5", "type": "dictation", "text": "She paid me a compliment.", "hint": "Комплимент — с i" },
+        { "id": "s6", "type": "dictation", "text": "The principal reason is money.", "hint": "Главный — principal" }
+      ]
+    },
+    {
+      "id": "b2-u05-reading-direct",
+      "level": "B2",
+      "unit": 5,
+      "section": "reading",
+      "title": "«That's an interesting idea»: why direct and indirect cultures misunderstand each other",
+      "titleRu": "Прямые и непрямые культуры",
+      "situation": "Статья для международных команд",
+      "explanation": "Текст про межкультурную коммуникацию — очень полезен для работы в международной IT-команде. Обратите внимание, как автор смягчает обобщения (tend to, often, in many cases) и предостерегает от стереотипов.",
+      "text": "Imagine a meeting between a Dutch engineer and a British project manager. The Dutch engineer presents a plan. The British manager smiles and says, «That's a very interesting idea. Perhaps we could consider some other options as well.» Feeling encouraged, the engineer leaves the meeting and starts working on the plan. Two weeks later, he is shocked to discover that the manager had, in fact, rejected it.\n\nThis scenario, which researchers of cross-cultural communication describe again and again, illustrates one of the most important differences between cultures: how directly people express disagreement and criticism. In so-called low-context cultures — the Netherlands, Germany and Israel are often given as examples — people tend to say exactly what they mean. Criticism is seen as useful information, not as a personal attack. In high-context cultures, which include much of East Asia but also, surprisingly, Britain, meaning is often carried by what is not said: tone, hesitation, and small «downgrading» words such as «perhaps» or «slightly».\n\nNeither style is better. Having worked in both environments, many professionals describe direct feedback as efficient but occasionally brutal, and indirect feedback as polite but sometimes impossible to decode. The real problems arise when people assume that their own style is the normal one. A Russian developer, accustomed to fairly direct criticism, may be seen by American colleagues as rude; the same developer may find American feedback, full of praise before the «but», confusing and even insincere.\n\nSo what can international teams do? Experts suggest three things. First, talk about it openly: agree as a team how feedback will be given. Second, when in doubt, ask: «Just to check — are you saying we shouldn't go ahead?» Third, remember that these patterns are tendencies, not rules. Not every German is blunt, and not every Japanese colleague avoids disagreement. Treating individuals as walking stereotypes is, after all, a misunderstanding of its own.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "What did the British manager actually mean?", "options": ["He rejected the plan.", "He liked the plan.", "He wanted more time."], "answer": "He rejected the plan." },
+        { "id": "r2", "type": "choice", "prompt": "In low-context cultures, criticism is seen as…", "options": ["useful information", "a personal attack", "a sign of respect for hierarchy"], "answer": "useful information" },
+        { "id": "r3", "type": "choice", "prompt": "Which surprising example of a high-context culture is given?", "options": ["Britain", "Germany", "Israel"], "answer": "Britain" },
+        { "id": "r4", "type": "choice", "prompt": "When do the real problems arise?", "options": ["When people assume their own style is normal", "When people speak different languages", "When teams work remotely"], "answer": "When people assume their own style is normal" },
+        { "id": "r5", "type": "choice", "prompt": "How might American colleagues see a Russian developer's direct criticism?", "options": ["As rude", "As efficient", "As insincere"], "answer": "As rude" },
+        { "id": "r6", "type": "choice", "prompt": "What is the author's final warning?", "options": ["Patterns are tendencies, not rules.", "Always use direct feedback.", "Avoid international teams."], "answer": "Patterns are tendencies, not rules." }
+      ]
+    },
+    {
+      "id": "b2-u05-listening-expats",
+      "level": "B2",
+      "unit": 5,
+      "section": "listening",
+      "title": "Expats compare notes",
+      "titleRu": "Экспаты делятся опытом",
+      "situation": "Трое людей, живущих за границей, обсуждают культурный шок",
+      "explanation": "Слушайте, где живёт каждый, что его удивило и как он адаптировался. Обратите внимание на интонацию перечислений и смягчающие выражения.",
+      "dialogue": [
+        { "speaker": "Host", "text": "So, what surprised you most when you moved? Aziz, you went to Germany." },
+        { "speaker": "Aziz", "text": "Honestly, Sundays. Shops, supermarkets, even some pharmacies — everything's closed. The first Sunday I had nothing in the fridge, and I literally ate crackers all day." },
+        { "speaker": "Host", "text": "Ha! Mei, you moved from Shanghai to Melbourne." },
+        { "speaker": "Mei", "text": "For me it was how informal people are. My manager wears shorts and flip-flops, and everyone calls the CEO by her first name. Having worked in a very hierarchical company in China, I found it hard not to say «Mrs Thompson» for months." },
+        { "speaker": "Host", "text": "And Olga, you're in Japan." },
+        { "speaker": "Olga", "text": "Silence. In meetings, people sometimes don't speak for ten or fifteen seconds. At first I thought they were bored or angry, so I kept talking to fill the gap. I really put my foot in it a few times — apparently I was interrupting people who were thinking." },
+        { "speaker": "Host", "text": "How did you all adapt?" },
+        { "speaker": "Olga", "text": "I learned to count to ten before I speak. It works in Russian too, actually." },
+        { "speaker": "Aziz", "text": "I do my shopping on Saturdays and I've started to love quiet Sundays — walks, reading, cooking." },
+        { "speaker": "Mei", "text": "And I bought flip-flops. Not for the office, though. Not yet." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What surprised Aziz in Germany?", "options": ["Shops are closed on Sundays.", "People eat crackers.", "Pharmacies are expensive."], "answer": "Shops are closed on Sundays." },
+        { "id": "l2", "type": "choice", "prompt": "What was difficult for Mei?", "options": ["Calling the CEO by her first name", "Wearing flip-flops", "The hot weather"], "answer": "Calling the CEO by her first name" },
+        { "id": "l3", "type": "choice", "prompt": "How did Olga first interpret the silence?", "options": ["She thought people were bored or angry.", "She thought it was polite.", "She thought the meeting had ended."], "answer": "She thought people were bored or angry." },
+        { "id": "l4", "type": "choice", "prompt": "How does Olga adapt now?", "options": ["She counts to ten before speaking.", "She stays silent in meetings.", "She speaks Russian."], "answer": "She counts to ten before speaking." },
+        { "id": "l5", "type": "listen", "audio": "I really put my foot in it a few times.", "prompt": "Что значит фраза?", "options": ["Я несколько раз ляпнула что-то не то.", "Я несколько раз наступила кому-то на ногу.", "Я несколько раз опоздала."], "answer": "Я несколько раз ляпнула что-то не то." }
+      ]
+    },
+    {
+      "id": "b2-u05-writing-guide",
+      "level": "B2",
+      "unit": 5,
+      "section": "writing",
+      "title": "A guide for newcomers: do's and don'ts",
+      "titleRu": "Памятка для новичков: что можно и нельзя",
+      "situation": "Вы пишете памятку для иностранных коллег, которые приезжают в ваш город или компанию",
+      "explanation": "### Жанр: guide / informal article\nДружелюбный, полезный, с конкретикой. Помогает читателю избежать неловкости.\n\n### Структура (230–270 слов)\n1. **Вступление**: кому и зачем: *If you've just arrived in…, here are a few things that might help you fit in.*\n2. **Тематические блоки** с подзаголовками: Greetings, Food, At work, Small talk\n3. **Конкретные советы** с причинами и hedging\n4. **Заключение**: тёплое, с ободрением\n\n### Обязательно\n- **Hedging**: *People tend to… / It's generally considered polite to…*\n- **Participle clauses**: *Invited to someone's home, …*\n- **Объяснение причин**, а не просто правила: *…because it's seen as a sign of respect.*\n- **Не стереотипы**: *Not everyone does this, but…*",
+      "examples": [
+        "If you've just moved to Kazan, here are a few tips that will help you feel at home.",
+        "Invited to someone's home, you'll almost certainly be asked to take off your shoes.",
+        "People tend to be reserved with strangers, but once you get to know them, they're incredibly warm."
+      ],
+      "task": {
+        "prompt": "Напишите памятку (230–270 слов) для иностранного коллеги, который переезжает в ваш город или страну: приветствия, гости и еда, работа, темы для разговора. Объясните причины, избегайте стереотипов.",
+        "checklist": [
+          "Подзаголовки по темам",
+          "Минимум четыре смягчителя: tend to, generally, can be seen as…",
+          "Минимум два participle clauses",
+          "Каждое правило — с причиной",
+          "Слова-двойники без ошибок: principle / principal, accept / except"
+        ],
+        "model": "Welcome to Tashkent: A Survival Guide for Newcomers\n\nIf you've just arrived in Tashkent, congratulations — you've chosen one of the most hospitable cities in Central Asia. Here are a few tips that will help you fit in quickly.\n\nGreetings\nMen generally greet each other with a handshake, often placing their left hand on their heart as a sign of respect. Not knowing this, many foreigners worry they've done something wrong when someone doesn't offer a hand to a woman. Don't take it personally — simply follow her lead.\n\nGuests and food\nInvited to someone's home, you'll be offered tea, bread and sweets the moment you sit down. It's generally considered polite to accept at least a little, even if you're not hungry, because refusing food can be seen as refusing friendship. And never put bread upside down on the table: bread is treated almost as sacred.\n\nAt work\nCompanies tend to be fairly hierarchical, so it's a good idea to address older colleagues formally until they suggest otherwise. That said, the atmosphere is usually warm, and you'll probably be invited to a colleague's wedding within a month — with several hundred other guests.\n\nSmall talk\nPeople love talking about family, food and football. Questions about salary or politics, on the other hand, can be seen as too personal, at least at first.\n\nAbove all, relax. Having lived here for years, I can promise you that people forgive almost any mistake if you show genuine interest. Learn to say «rahmat» (thank you), and you'll make friends everywhere."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Какой совет корректнее?", "options": ["It's generally considered polite to bring a small gift.", "You must always bring a gift, everyone does.", "Gifts are obligatory for all guests."], "answer": "It's generally considered polite to bring a small gift." },
+        { "id": "w2", "type": "order", "words": ["to", "Invited", "a wedding", ",", "you'll", "dance all night"], "answer": "Invited to a wedding , you'll dance all night", "ru": "Если вас пригласят на свадьбу, будете танцевать всю ночь" },
+        { "id": "w3", "type": "choice", "prompt": "Что лучше добавить к правилу?", "options": ["Причину: because it's seen as…", "Восклицательный знак", "Слово always"], "answer": "Причину: because it's seen as…" },
+        { "id": "w4", "type": "gap", "prompt": "Refusing food can be ___ as rude. (воспринято)", "answer": "seen" }
+      ]
+    },
+    {
+      "id": "b2-u05-speaking-misunderstanding",
+      "level": "B2",
+      "unit": 5,
+      "section": "speaking",
+      "title": "Describe a cultural misunderstanding",
+      "titleRu": "Расскажите о культурном недопонимании",
+      "situation": "Вопрос на собеседовании в международную компанию: «Have you worked with people from other cultures?»",
+      "explanation": "### Структура ответа\n1. Контекст: *When I was working with a team in…*\n2. Недопонимание: *I assumed that… / It turned out that…*\n3. Причина — культурная, без обвинений: *In their culture, … tends to…*\n4. Как разобрались: *So I asked… / We agreed to…*\n5. Вывод: *Since then, I always… / It taught me not to assume…*\n\n### Фразы B2\n- **I took it the wrong way.** — Я понял это неправильно.\n- **It was a classic case of…**\n- **Looking back, I can see why…**\n- **What I didn't realise at the time was that…**\n- **Lost in translation** — потерялось при переводе",
+      "examples": [
+        "What I didn't realise at the time was that «quite good» in British English often means «not very good».",
+        "Looking back, I can see why my direct comments upset them.",
+        "It taught me not to assume that silence means agreement."
+      ],
+      "task": {
+        "prompt": "Запишите рассказ (около 2 минут) о культурном недопонимании — своём или знакомого — в работе, учёбе или путешествии. Объясните причину без стереотипов и сделайте вывод.",
+        "checklist": [
+          "Пять частей рассказа",
+          "Минимум три смягчителя: tend to, in my experience, generally",
+          "Минимум один participle clause: Having worked… / Not knowing…",
+          "Интонация перечислений, если перечисляете",
+          "Вывод: It taught me…"
+        ],
+        "seconds": 120,
+        "model": "A couple of years ago, I was working on a project with a team in India. In our first video call, I explained the deadline and asked if it was realistic. Everyone said «Yes, no problem». Two weeks later, they were far behind, and I was really frustrated.\n\nWhat I didn't realise at the time was that in many workplaces there, people tend to avoid saying «no» directly to a client or a manager, especially in a group call. Saying it openly could be seen as disrespectful or as admitting failure. So «yes» sometimes meant «we'll try».\n\nNot wanting to repeat the mistake, I changed how I asked questions. Instead of «Is this possible?», I started asking «What could stop us from finishing on time?» and I talked to the team lead one-to-one. Suddenly I got honest answers — and problems came up much earlier.\n\nLooking back, I can see why my questions were the problem, not their answers. It taught me not to assume that my way of communicating is the default. Having worked with several international teams since then, I always agree on how we'll give feedback at the very start."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["didn't", "What I", "realise", "was that", "silence meant «no»"], "answer": "What I didn't realise was that silence meant «no»", "ru": "Чего я не понимал — что молчание значило «нет»" },
+        { "id": "sp2", "type": "choice", "prompt": "«Я воспринял это неправильно» —…", "options": ["I took it the wrong way.", "I took the wrong road.", "I understood it bad way."], "answer": "I took it the wrong way." },
+        { "id": "sp3", "type": "choice", "prompt": "Какой вывод звучит зрело?", "options": ["It taught me not to assume my way is the default.", "They were just lazy.", "That culture is difficult."], "answer": "It taught me not to assume my way is the default." },
+        { "id": "sp4", "type": "choice", "prompt": "___ several international teams, I always agree on feedback rules first.", "options": ["Having led", "Led", "Have led"], "answer": "Having led" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "Какое утверждение корректнее?", "options": ["People in big cities tend to be in a hurry.", "All people in big cities are rude.", "City people always hurry."], "answer": "People in big cities tend to be in a hurry." },
+    { "id": "t2", "type": "choice", "prompt": "___ in Spain for years, he eats dinner at 10 p.m.", "options": ["Having lived", "Lived", "To live"], "answer": "Having lived" },
+    { "id": "t3", "type": "choice", "prompt": "___ the rules, I made a terrible mistake.", "options": ["Not knowing", "Not known", "No know"], "answer": "Not knowing" },
+    { "id": "t4", "type": "choice", "prompt": "Где ошибка?", "options": ["Arriving at the airport, my phone died.", "Arriving at the airport, I realised my phone had died.", "When I arrived at the airport, my phone died."], "answer": "Arriving at the airport, my phone died." },
+    { "id": "t5", "type": "choice", "prompt": "Ляпнуть что-то неуместное —…", "options": ["put your foot in it", "put your hand in it", "put your nose in it"], "answer": "put your foot in it" },
+    { "id": "t6", "type": "gap", "prompt": "It took me a year to fit ___.", "answer": "in" },
+    { "id": "t7", "type": "choice", "prompt": "Сдержанный —…", "options": ["reserved", "reversed", "reserving"], "answer": "reserved" },
+    { "id": "t8", "type": "choice", "prompt": "«Tea ↗ or coffee ↘?» — это вопрос…", "options": ["выбора из двух", "да/нет"], "answer": "выбора из двух" },
+    { "id": "t9", "type": "choice", "prompt": "Thank you for the ___!", "options": ["compliment", "complement"], "answer": "compliment" },
+    { "id": "t10", "type": "dictation", "text": "People here tend to be quite reserved." },
+    { "id": "t11", "type": "order", "words": ["can", "It", "be seen", "as rude"], "answer": "It can be seen as rude" },
+    { "id": "t12", "type": "choice", "prompt": "It's against my ___.", "options": ["principles", "principals"], "answer": "principles" }
+  ]
+}

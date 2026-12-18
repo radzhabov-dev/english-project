@@ -1,0 +1,255 @@
+{
+  "level": "A2",
+  "unit": 8,
+  "title": "Holidays and traditions",
+  "titleRu": "Праздники и традиции",
+  "goal": "Рассказать о праздниках и традициях своей страны, поздравить, пригласить и объяснить, что будет, если…",
+  "lessons": [
+    {
+      "id": "a2-u08-grammar-first-conditional",
+      "level": "A2",
+      "unit": 8,
+      "section": "grammar",
+      "title": "First conditional: If it rains, we'll stay at home",
+      "titleRu": "Первое условное: if + Present, will",
+      "situation": "Вы планируете праздник и обсуждаете, что будет, если что-то пойдёт не так",
+      "explanation": "**First conditional** — реальное условие в будущем: «Если…, то…».\n\n### Форма\n**If + Present Simple, … will + глагол**\n- **If** it **rains**, we**'ll** celebrate at home.\n- We'**ll** celebrate at home **if** it **rains**. (части можно менять местами; запятая нужна, только когда if в начале)\n\n### Главная ошибка русскоязычных\nВ части с **if** — **не** ставим will, хотя по-русски «если пойдёт дождь» звучит как будущее:\n- ✗ If it **will rain**…\n- ✓ If it **rains**…\n\n### То же правило после when, as soon as, before, after, until\n- **When** we **arrive**, I'**ll** call you.\n- I'll wait **until** you **come**.\n- **As soon as** the guests **leave**, we'll clean up.\n\n### Вместо will можно might / can / should\n- If you **come** early, you **can** help me cook.\n- If it's cold, you **should** take a jacket.",
+      "examples": [
+        "If you come to Dushanbe in March, you'll see Navruz celebrations.",
+        "If we don't hurry, we'll be late for the party.",
+        "I'll text you as soon as I get there.",
+        "If you visit a Japanese home, you should take off your shoes."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "If it ___ tomorrow, we'll have the party inside.", "options": ["rains", "will rain", "rained"], "answer": "rains", "explain": "После if — Present Simple." },
+        { "id": "g2", "type": "choice", "prompt": "If you come early, I ___ show you the old town.", "options": ["'ll", "am", "would"], "answer": "'ll" },
+        { "id": "g3", "type": "gap", "prompt": "If we ___ hurry, we'll miss the fireworks. (don't / won't)", "answer": "don't" },
+        { "id": "g4", "type": "choice", "prompt": "I'll call you when I ___ home.", "options": ["get", "will get", "got"], "answer": "get" },
+        { "id": "g5", "type": "choice", "prompt": "Где ошибка?", "options": ["If you will come, we will be happy.", "If you come, we will be happy.", "We will be happy if you come."], "answer": "If you will come, we will be happy." },
+        { "id": "g6", "type": "gap", "prompt": "As soon as the guests ___, we'll start dinner. (arrive)", "answer": "arrive" },
+        { "id": "g7", "type": "order", "words": ["If", "you", "late", "are", ",", "call me"], "answer": "If you are late , call me", "ru": "Если опоздаешь — позвони мне" },
+        { "id": "g8", "type": "choice", "prompt": "What will you do if you ___ the job?", "options": ["get", "will get", "would get"], "answer": "get" }
+      ]
+    },
+    {
+      "id": "a2-u08-vocabulary-celebrations",
+      "level": "A2",
+      "unit": 8,
+      "section": "vocabulary",
+      "title": "Celebrate, decorate, give presents",
+      "titleRu": "Праздники, поздравления и традиции",
+      "situation": "Вы рассказываете иностранцу о праздниках своей страны",
+      "explanation": "### Глаголы\n- **celebrate** — праздновать, **decorate** — украшать\n- **give / get presents (gifts)** — дарить / получать подарки\n- **wrap a present** — завернуть подарок\n- **invite** — приглашать, **host** — принимать гостей\n- **wish** someone a happy… — поздравлять\n\n### Слова праздника\n- **national holiday / public holiday** — государственный праздник (выходной)\n- **tradition / custom** — традиция / обычай, **traditional dish** — традиционное блюдо\n- **fireworks** — фейерверк, **parade** — парад, **festival**\n- **guest / host**, **toast** — тост\n\n### Поздравления\n- **Happy birthday! / Happy New Year! / Merry Christmas!**\n- **Congratulations!** — Поздравляю! (с успехом, свадьбой, рождением ребёнка)\n- **Best wishes! / All the best!** — Всего наилучшего!\n- **Cheers!** — Будем! (тост)",
+      "examples": [
+        "In Tajikistan we celebrate Navruz on 21 March. It's a national holiday.",
+        "People decorate their houses and cook sumalak.",
+        "Congratulations on your wedding! All the best!",
+        "It's a tradition to give children money in red envelopes."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Друг сдал экзамен. Что сказать?", "options": ["Congratulations!", "Happy exam!", "Merry Christmas!"], "answer": "Congratulations!" },
+        { "id": "v2", "type": "gap", "prompt": "We ___ the house with lights before New Year. (украшаем)", "answer": "decorate" },
+        { "id": "v3", "type": "choice", "prompt": "Выходной день для всей страны — это…", "options": ["a public holiday", "a day off work", "a free festival"], "answer": "a public holiday" },
+        { "id": "v4", "type": "gap", "prompt": "How do you ___ your birthday? (празднуешь)", "answer": "celebrate" },
+        { "id": "v5", "type": "choice", "prompt": "Слово, которое говорят, поднимая бокал:", "options": ["Cheers!", "Thanks!", "Bless you!"], "answer": "Cheers!" },
+        { "id": "v6", "type": "choice", "prompt": "Обычай — это…", "options": ["custom", "costume", "customer"], "answer": "custom" }
+      ],
+      "vocab": [
+        { "word": "celebrate", "ipa": "/ˈseləbreɪt/", "ru": "праздновать", "level": "A2", "tags": ["holidays"], "example": "How do you celebrate New Year?" },
+        { "word": "decorate", "ipa": "/ˈdekəreɪt/", "ru": "украшать", "level": "A2", "tags": ["holidays"], "example": "We decorate the tree together." },
+        { "word": "present", "ipa": "/ˈprezənt/", "ru": "подарок", "level": "A2", "tags": ["holidays"], "example": "Thank you for the present!" },
+        { "word": "wrap", "ipa": "/ræp/", "ru": "заворачивать", "level": "A2", "tags": ["holidays"], "example": "Can you wrap it, please?" },
+        { "word": "invite", "ipa": "/ɪnˈvaɪt/", "ru": "приглашать", "level": "A2", "tags": ["holidays"], "example": "We invited forty guests." },
+        { "word": "public holiday", "ipa": "/ˌpʌblɪk ˈhɒlədeɪ/", "ru": "государственный праздник", "level": "A2", "tags": ["holidays"], "example": "Monday is a public holiday." },
+        { "word": "tradition", "ipa": "/trəˈdɪʃən/", "ru": "традиция", "level": "A2", "tags": ["holidays"], "example": "It's an old family tradition." },
+        { "word": "custom", "ipa": "/ˈkʌstəm/", "ru": "обычай", "level": "A2", "tags": ["holidays"], "example": "It's a local custom." },
+        { "word": "fireworks", "ipa": "/ˈfaɪəwɜːks/", "ru": "фейерверк", "level": "A2", "tags": ["holidays"], "example": "We watched the fireworks at midnight." },
+        { "word": "festival", "ipa": "/ˈfestɪvəl/", "ru": "фестиваль, праздник", "level": "A2", "tags": ["holidays"], "example": "There's a music festival in July." },
+        { "word": "congratulations", "ipa": "/kənˌɡrætʃuˈleɪʃənz/", "ru": "поздравляю", "level": "A2", "tags": ["wishes"], "example": "Congratulations on your new job!" },
+        { "word": "wish", "ipa": "/wɪʃ/", "ru": "желать; пожелание", "level": "A2", "tags": ["wishes"], "example": "Best wishes for the New Year!" },
+        { "word": "host", "ipa": "/həʊst/", "ru": "хозяин (праздника); принимать гостей", "level": "A2", "tags": ["holidays"], "example": "Who's hosting the party this year?" },
+        { "word": "toast", "ipa": "/təʊst/", "ru": "тост", "level": "A2", "tags": ["holidays"], "example": "Let's make a toast to the bride and groom!" },
+        { "word": "as soon as", "ipa": "/əz ˈsuːn əz/", "ru": "как только", "level": "A2", "tags": ["grammar"], "example": "Call me as soon as you arrive." },
+        { "word": "unless", "ipa": "/ənˈles/", "ru": "если не", "level": "A2", "tags": ["grammar"], "example": "We'll go unless it rains." }
+      ]
+    },
+    {
+      "id": "a2-u08-phonetics-dates",
+      "level": "A2",
+      "unit": 8,
+      "section": "phonetics",
+      "title": "The fifth of May: saying dates",
+      "titleRu": "Как произносить даты",
+      "situation": "Вы называете дату праздника или день рождения",
+      "explanation": "### Порядковые числа с th\n- fif**th** /fɪfθ/, six**th** /sɪksθ/, eigh**th** /eɪtθ/, twelf**th** /twelfθ/\n- Звук **θ** в конце: язык между зубами, даже после согласных. Сочетание «-кс-θ» в **sixth** трудное — говорите медленно.\n- first, second, third — особые формы.\n\n### Как читать даты\n- Пишем 5 May или May 5\n- Брит.: **the fifth of May**; амер.: **May fifth**\n- Годы — парами: 1995 — **nineteen ninety-five**; 2008 — **two thousand and eight**; 2025 — **twenty twenty-five**\n\n### Ударение\n- the **FIFTH** of **MAY** — ударение на числе и месяце, the и of — слабые /ðə/, /əv/.",
+      "examples": [
+        "My birthday is on the twelfth of August.",
+        "Navruz is on the twenty-first of March.",
+        "I was born in nineteen ninety-six."
+      ],
+      "minimalPairs": [
+        { "a": "five", "b": "fifth", "ipaA": "/faɪv/", "ipaB": "/fɪfθ/" },
+        { "a": "six", "b": "sixth", "ipaA": "/sɪks/", "ipaB": "/sɪksθ/" },
+        { "a": "tent", "b": "tenth", "ipaA": "/tent/", "ipaB": "/tenθ/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "listen", "audio": "the twelfth of August", "prompt": "Какая дата?", "options": ["12 August", "20 August", "2 August"], "answer": "12 August" },
+        { "id": "p2", "type": "listen", "audio": "the third of March", "prompt": "Какая дата?", "options": ["3 March", "30 March", "13 March"], "answer": "3 March" },
+        { "id": "p3", "type": "listen", "audio": "nineteen ninety-five", "prompt": "Какой год?", "options": ["1995", "1959", "1905"], "answer": "1995" },
+        { "id": "p4", "type": "choice", "prompt": "Как британцы читают 21/03?", "options": ["the twenty-first of March", "twenty-one March", "March the twenty-one"], "answer": "the twenty-first of March" },
+        { "id": "p5", "type": "choice", "prompt": "Как читается 2008?", "options": ["two thousand and eight", "twenty eight", "two zero zero eight"], "answer": "two thousand and eight" },
+        { "id": "p6", "type": "listen", "audio": "sixth", "prompt": "Какое слово вы услышали?", "options": ["six", "sixth"], "answer": "sixth" }
+      ]
+    },
+    {
+      "id": "a2-u08-spelling-capitals-dates",
+      "level": "A2",
+      "unit": 8,
+      "section": "spelling",
+      "title": "New Year's Eve, 1st, 2nd: capitals and ordinals",
+      "titleRu": "Заглавные буквы в праздниках и сокращения дат",
+      "situation": "Вы пишете приглашение на праздник",
+      "explanation": "### Названия праздников — с большой буквы\n- **New Year's Eve** — канун Нового года, **Christmas, Easter, Ramadan, Navruz, Independence Day, Mother's Day**\n- А просто «праздник»: a **holiday**, a **festival** — с маленькой.\n\n### Месяцы и дни — тоже с большой\n- on **Friday**, in **December**. Времена года — с маленькой: in **winter**.\n\n### Сокращения порядковых\n- 1**st**, 2**nd**, 3**rd**, 4**th**… 21**st**, 22**nd**, 23**rd**, но 11**th**, 12**th**, 13**th**\n\n### Апостроф в праздниках\n- New Year**'s** Day, Mother**'s** Day, Valentine**'s** Day — день кого-то, нужен 's.",
+      "examples": [
+        "We're having a party on New Year's Eve.",
+        "Mother's Day is in March in our country.",
+        "The festival starts on 22nd June."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно?", "options": ["New Year's Eve", "new year's eve", "New Years Eve"], "answer": "New Year's Eve" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["22nd", "22th", "22st"], "answer": "22nd" },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["12th", "12nd", "12st"], "answer": "12th" },
+        { "id": "s4", "type": "choice", "prompt": "Как правильно?", "options": ["in winter", "in Winter", "In Winter"], "answer": "in winter" },
+        { "id": "s5", "type": "dictation", "text": "We celebrate Navruz in March.", "hint": "Праздник и месяц — с большой" },
+        { "id": "s6", "type": "dictation", "text": "Happy New Year to you and your family!", "hint": "Каждое слово праздника — с большой" }
+      ]
+    },
+    {
+      "id": "a2-u08-reading-navruz",
+      "level": "A2",
+      "unit": 8,
+      "section": "reading",
+      "title": "Navruz: the first day of spring",
+      "titleRu": "Навруз — первый день весны",
+      "situation": "Статья для иностранцев о празднике в Центральной Азии",
+      "explanation": "Текст о традициях — много новых слов, но их значение понятно из контекста. Не останавливайтесь на каждом: сначала дочитайте до конца, потом ответьте на вопросы.",
+      "text": "Navruz means «new day», and for millions of people in Iran, Central Asia, Azerbaijan and Afghanistan, it is the most important holiday of the year. It is celebrated on 21 March, the spring equinox, when day and night are the same length. The holiday is more than 3,000 years old.\n\nPreparation starts weeks before. Families clean their homes from top to bottom — people believe that if you start the new year in a clean house, the year will be lucky. They also buy new clothes and visit relatives to make peace after old arguments.\n\nThe most famous Navruz dish is sumalak. Women cook it from wheat in a huge pot for about 24 hours, and they take turns stirring it all night. While they're stirring, they sing songs and make wishes. Children love this part, because they can stay up late. There are also many other traditional dishes, like plov and samsa.\n\nOn the day of Navruz, there are concerts, horse races and games in every town. People wear traditional clothes and visit friends and neighbours. If you visit a family during Navruz, they will definitely invite you to the table — and they won't let you leave until you've tried everything!",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "What does «Navruz» mean?", "options": ["New day", "Spring festival", "Happy year"], "answer": "New day" },
+        { "id": "r2", "type": "choice", "prompt": "Why do families clean their homes?", "options": ["They believe the year will be lucky.", "Guests check the house.", "It's the end of winter."], "answer": "They believe the year will be lucky." },
+        { "id": "r3", "type": "gap", "prompt": "Sumalak is cooked for about ___ hours.", "answer": ["24", "twenty-four"] },
+        { "id": "r4", "type": "choice", "prompt": "Why do children love cooking sumalak?", "options": ["They can stay up late.", "They can eat it first.", "They get presents."], "answer": "They can stay up late." },
+        { "id": "r5", "type": "choice", "prompt": "What happens on the day of Navruz?", "options": ["Concerts, horse races and games", "Only family dinners", "Fireworks at midnight"], "answer": "Concerts, horse races and games" },
+        { "id": "r6", "type": "choice", "prompt": "The holiday is about 300 years old. True or false?", "options": ["True", "False"], "answer": "False", "explain": "«more than 3,000 years old»." }
+      ]
+    },
+    {
+      "id": "a2-u08-listening-wedding",
+      "level": "A2",
+      "unit": 8,
+      "section": "listening",
+      "title": "A wedding invitation",
+      "titleRu": "Приглашение на свадьбу",
+      "situation": "Друг приглашает коллегу-иностранца на свадьбу и объясняет традиции",
+      "explanation": "Слушайте условия: что будет, если… Обратите внимание на советы о том, что делать и чего не делать на празднике.",
+      "dialogue": [
+        { "speaker": "Firuz", "text": "James, my sister is getting married next month. Would you like to come?" },
+        { "speaker": "James", "text": "Really? I'd love to! But I've never been to a Tajik wedding. What should I expect?" },
+        { "speaker": "Firuz", "text": "A lot of people — maybe three hundred — and a lot of food. If you come hungry, you'll be happy!" },
+        { "speaker": "James", "text": "Ha! What should I wear?" },
+        { "speaker": "Firuz", "text": "A suit is fine. If you want, my mum will lend you a traditional hat." },
+        { "speaker": "James", "text": "And presents? What do people usually give?" },
+        { "speaker": "Firuz", "text": "Most people give money in an envelope. Don't worry about the amount." },
+        { "speaker": "James", "text": "OK. Will there be dancing?" },
+        { "speaker": "Firuz", "text": "All night! And if you don't dance, my aunts will pull you onto the dance floor. So be ready." },
+        { "speaker": "James", "text": "I'll practise this weekend, then. Thanks for inviting me!" }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "Who is getting married?", "options": ["Firuz's sister", "Firuz", "James's friend"], "answer": "Firuz's sister" },
+        { "id": "l2", "type": "choice", "prompt": "How many guests will there be?", "options": ["About 300", "About 30", "About 3,000"], "answer": "About 300" },
+        { "id": "l3", "type": "choice", "prompt": "What do most people give?", "options": ["Money in an envelope", "Flowers", "Something for the kitchen"], "answer": "Money in an envelope" },
+        { "id": "l4", "type": "choice", "prompt": "What will happen if James doesn't dance?", "options": ["Firuz's aunts will pull him onto the dance floor.", "Nobody will notice.", "He will have to leave."], "answer": "Firuz's aunts will pull him onto the dance floor." },
+        { "id": "l5", "type": "listen", "audio": "If you come hungry, you'll be happy!", "prompt": "Что сказал Фируз?", "options": ["Приходи голодным — будешь доволен!", "Если проголодаешься, поешь дома.", "Будет мало еды."], "answer": "Приходи голодным — будешь доволен!" }
+      ]
+    },
+    {
+      "id": "a2-u08-writing-invitation",
+      "level": "A2",
+      "unit": 8,
+      "section": "writing",
+      "title": "Invitation and thank-you note",
+      "titleRu": "Приглашение и благодарность",
+      "situation": "Вы зовёте друзей на праздник, а после — благодарите хозяев",
+      "explanation": "### Приглашение\n- Что и когда: **We're having a party to celebrate… on Saturday 14th June at 7 p.m.**\n- Где и как добраться.\n- Что принести / дресс-код: **Please bring… / Dress code: …**\n- Условие: **If it rains, we'll move inside.**\n- **Please let me know if you can come by…** — Дай знать до…\n\n### Благодарность после праздника\n- **Thank you so much for inviting me to…**\n- **I really enjoyed… / The food was amazing.**\n- **I hope to see you again soon.**",
+      "examples": [
+        "We're having a barbecue to celebrate our new flat on Saturday 14th June at 6 p.m.",
+        "If it rains, we'll move inside, so come anyway!",
+        "Thank you so much for inviting me to your Navruz dinner. I've never eaten so much!"
+      ],
+      "task": {
+        "prompt": "Напишите 1) приглашение на праздник (60–80 слов): повод, дата, время, место, что взять, условие с if; 2) короткую благодарность хозяевам после праздника (30–40 слов).",
+        "checklist": [
+          "Повод, дата, время и место",
+          "Хотя бы одно first conditional без will после if",
+          "Названия праздников и даты с правильными заглавными",
+          "Просьба ответить: let me know",
+          "В благодарности — что понравилось"
+        ],
+        "model": "Hi everyone!\n\nWe're having a party to celebrate Navruz at our place on Saturday 22nd March at 5 p.m. My mum is cooking sumalak and plov, so come hungry! Our address is 12 Rudaki Avenue, flat 7. If the weather is good, we'll eat in the garden. You don't have to bring anything, but if you want, bring some music. Please let me know if you can come by Wednesday.\n\nDear Aunt Malika,\n\nThank you so much for the wonderful dinner! The sumalak was the best I've ever tried. I hope to see you again soon.\n\nLove,\nMadina"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как попросить ответить на приглашение?", "options": ["Please let me know if you can come.", "Answer me now.", "You come or not?"], "answer": "Please let me know if you can come." },
+        { "id": "w2", "type": "gap", "prompt": "Thank you so much for ___ me. (invite)", "answer": "inviting" },
+        { "id": "w3", "type": "order", "words": ["having", "We're", "a party", "on Saturday"], "answer": "We're having a party on Saturday", "ru": "В субботу у нас вечеринка" },
+        { "id": "w4", "type": "choice", "prompt": "If it ___, we'll eat inside.", "options": ["rains", "will rain", "rain"], "answer": "rains" }
+      ]
+    },
+    {
+      "id": "a2-u08-speaking-traditions",
+      "level": "A2",
+      "unit": 8,
+      "section": "speaking",
+      "title": "Explain a tradition: the A2 final talk",
+      "titleRu": "Расскажите о традиции — итог A2",
+      "situation": "Иностранный коллега спрашивает о праздниках вашей страны",
+      "explanation": "Итог уровня A2 — **рассказать историю и о планах**. В этом рассказе соберите всё: Past Simple, Present Perfect, будущее и условные.\n\n### План\n1. Какой праздник, когда: **The most important holiday in my country is…**\n2. Что делают: **People usually… / It's a tradition to…**\n3. Ваше воспоминание: **Last year I…** (Past Simple)\n4. Опыт: **I've never… / I've always…** (Present Perfect)\n5. Планы: **This year I'm going to…**\n6. Совет гостю: **If you come in…, you'll…**",
+      "examples": [
+        "The most important holiday in my country is Navruz.",
+        "It's a tradition to visit older relatives first.",
+        "If you come in March, you'll see the celebrations."
+      ],
+      "task": {
+        "prompt": "Итоговая запись уровня A2 (90–120 секунд): расскажите о главном празднике вашей страны или семьи — когда, традиции, ваше воспоминание, планы на этот год и совет гостю.",
+        "checklist": [
+          "Past Simple в воспоминании",
+          "Present Perfect: I've never / I've always",
+          "going to для планов",
+          "First conditional без will после if",
+          "Даты произнесены правильно: the twenty-first of March"
+        ],
+        "seconds": 120,
+        "model": "The most important holiday in my country is Navruz. We celebrate it on the twenty-first of March, the first day of spring. Before the holiday, people clean their houses and buy new clothes. It's a tradition to cook sumalak all night. Last year I helped my grandmother — we stirred it until four in the morning and sang songs. I've never been so tired and so happy at the same time! This year I'm going to celebrate in Moscow with friends, and I'm going to cook plov for everyone. If you come to Tajikistan in March, you'll see concerts and horse races in every town. And if you visit a family, they'll feed you until you can't move!"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["a tradition", "It's", "to", "visit", "relatives"], "answer": "It's a tradition to visit relatives", "ru": "Принято навещать родственников" },
+        { "id": "sp2", "type": "choice", "prompt": "Коллега выиграл конкурс. Что сказать?", "options": ["Congratulations! Well done!", "Happy winning!", "Cheers to you!"], "answer": "Congratulations! Well done!" },
+        { "id": "sp3", "type": "order", "words": ["you", "If", "come", "in March", ",", "you'll", "see", "it"], "answer": "If you come in March , you'll see it", "ru": "Если приедешь в марте, увидишь это" },
+        { "id": "sp4", "type": "choice", "prompt": "Как сказать «Самый важный праздник…»?", "options": ["The most important holiday is…", "The more important holiday is…", "The importantest holiday is…"], "answer": "The most important holiday is…" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "If it ___ sunny, we'll go to the beach.", "options": ["is", "will be", "was"], "answer": "is" },
+    { "id": "t2", "type": "choice", "prompt": "If you don't hurry, you ___ the bus.", "options": ["'ll miss", "miss", "missed"], "answer": "'ll miss" },
+    { "id": "t3", "type": "choice", "prompt": "I'll call you as soon as I ___.", "options": ["land", "will land", "landed"], "answer": "land" },
+    { "id": "t4", "type": "gap", "prompt": "We'll go for a walk ___ it rains. (если не)", "answer": "unless" },
+    { "id": "t5", "type": "gap", "prompt": "How do you ___ New Year in your family? (праздновать)", "answer": "celebrate" },
+    { "id": "t6", "type": "choice", "prompt": "Ваша подруга вышла замуж. Что сказать?", "options": ["Congratulations!", "Happy wedding day to me!", "Cheers!"], "answer": "Congratulations!" },
+    { "id": "t7", "type": "listen", "audio": "the fifth of May", "prompt": "Какая дата?", "options": ["5 May", "15 May", "50 May"], "answer": "5 May" },
+    { "id": "t8", "type": "choice", "prompt": "Как правильно?", "options": ["Mother's Day", "mother's day", "Mothers day"], "answer": "Mother's Day" },
+    { "id": "t9", "type": "choice", "prompt": "Как правильно?", "options": ["21st", "21th", "21nd"], "answer": "21st" },
+    { "id": "t10", "type": "dictation", "text": "If it rains, we'll stay at home." },
+    { "id": "t11", "type": "order", "words": ["you", "know", "Let", "me", "if", "can come"], "answer": "Let me know if you can come" },
+    { "id": "t12", "type": "choice", "prompt": "Обычай — это…", "options": ["custom", "costume", "customer"], "answer": "custom" }
+  ]
+}

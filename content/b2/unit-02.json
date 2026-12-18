@@ -1,0 +1,250 @@
+{
+  "level": "B2",
+  "unit": 2,
+  "title": "City life vs country life",
+  "titleRu": "Город или деревня",
+  "goal": "Сравнивать образ жизни в городе и за его пределами, выражать сожаления и желания, аргументированно отстаивать свой выбор места для жизни.",
+  "lessons": [
+    {
+      "id": "b2-u02-grammar-wish",
+      "level": "B2",
+      "unit": 2,
+      "section": "grammar",
+      "title": "I wish I lived closer. If only I hadn't sold the house",
+      "titleRu": "wish / if only: сожаления и желания",
+      "situation": "Вы жалеете о переезде или мечтаете жить в другом месте",
+      "explanation": "**wish** и **if only** выражают желание, чтобы реальность была другой. Время после них **сдвигается назад**, как в условных.\n\n### Настоящее: wish + Past Simple\n- I **wish** I **lived** by the sea. — Жаль, что я не живу у моря.\n- I **wish** the city **weren't** so noisy.\n- I **wish** I **could** work from the countryside. — could = мог бы\n\n### Прошлое: wish + Past Perfect\n- I **wish** I **hadn't sold** my grandfather's house. — Жаль, что продал.\n- **If only** we **had moved** earlier! — Если бы только мы переехали раньше!\n\n### Раздражение: wish + would\nО чужом поведении, которое хочется изменить:\n- I **wish** my neighbours **would** turn the music down.\n- I **wish** it **would** stop raining.\n- ⚠️ Не про себя: ✗ I wish I would… → ✓ I wish I could…\n\n### If only — сильнее и эмоциональнее\n- **If only** I had more space!\n\n### Близкие конструкции\n- **I'd rather** you **didn't** smoke here. — Я бы предпочёл, чтобы ты не курил.\n- **It's (high) time** we **moved** somewhere quieter. — Давно пора переехать.",
+      "examples": [
+        "I wish I didn't have to commute for two hours every day.",
+        "If only we had bought a flat before prices went up!",
+        "I wish the council would do something about the traffic.",
+        "It's high time we moved somewhere with a garden."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "I wish I ___ a garden. (сейчас его нет)", "options": ["had", "have", "would have"], "answer": "had" },
+        { "id": "g2", "type": "choice", "prompt": "I wish I ___ that flat. It was perfect. (не купил в прошлом)", "options": ["had bought", "bought", "would buy"], "answer": "had bought" },
+        { "id": "g3", "type": "choice", "prompt": "I wish my neighbour ___ his car alarm.", "options": ["would fix", "fixed already", "fixes"], "answer": "would fix" },
+        { "id": "g4", "type": "choice", "prompt": "I wish I ___ drive. Living in a village without a car is hard.", "options": ["could", "would", "can"], "answer": "could" },
+        { "id": "g5", "type": "gap", "prompt": "If only we ___ (not / move) to the suburbs!", "answer": ["hadn't moved", "had not moved"] },
+        { "id": "g6", "type": "choice", "prompt": "It's high time we ___ a decision.", "options": ["made", "make", "will make"], "answer": "made" },
+        { "id": "g7", "type": "choice", "prompt": "Где ошибка?", "options": ["I wish I would live in Paris.", "I wish I lived in Paris.", "I wish I could live in Paris."], "answer": "I wish I would live in Paris." },
+        { "id": "g8", "type": "order", "words": ["the city", "I wish", "so", "weren't", "crowded"], "answer": "I wish the city weren't so crowded", "ru": "Жаль, что в городе так многолюдно" }
+      ]
+    },
+    {
+      "id": "b2-u02-vocabulary-urban-rural",
+      "level": "B2",
+      "unit": 2,
+      "section": "vocabulary",
+      "title": "Commute, amenities and a sense of community",
+      "titleRu": "Городская и сельская жизнь",
+      "situation": "Вы обсуждаете, где лучше жить",
+      "explanation": "### Город\n- **urban** — городской, **the suburbs** — пригород, **outskirts** — окраина\n- **commute** — ездить на работу; поездка\n- **amenities** — инфраструктура (магазины, кафе, спортзалы)\n- **overcrowded** — перенаселённый, **pollution**, **traffic jam**\n- **the cost of living** — стоимость жизни\n- **vibrant** — оживлённый, яркий\n- **anonymous** — безликий, анонимный\n\n### Деревня\n- **rural** — сельский, **the countryside**\n- **remote** — отдалённый, **isolated** — изолированный\n- **peace and quiet** — покой и тишина\n- **close-knit community** — сплочённое сообщество\n- **a sense of community** — чувство общности\n- **infrastructure** — инфраструктура (дороги, связь)\n\n### Глаголы\n- **relocate** — переехать (часто по работе)\n- **settle** — обосноваться\n- **downsize** — переехать в меньшее жильё\n- **get away from it all** — сбежать от суеты",
+      "examples": [
+        "We moved to the outskirts because the cost of living in the centre was too high.",
+        "I love the peace and quiet, but the village is quite isolated in winter.",
+        "It's a close-knit community: everyone knows everyone.",
+        "My commute used to take an hour and a half each way."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Магазины, спортзалы, кафе рядом — это…", "options": ["amenities", "facilities only", "amenties"], "answer": "amenities" },
+        { "id": "v2", "type": "choice", "prompt": "Сельский — это…", "options": ["rural", "urban", "royal"], "answer": "rural" },
+        { "id": "v3", "type": "gap", "prompt": "It's a close-___ community: neighbours help each other.", "answer": "knit" },
+        { "id": "v4", "type": "choice", "prompt": "The ___ of living in London is extremely high.", "options": ["cost", "price", "value"], "answer": "cost" },
+        { "id": "v5", "type": "gap", "prompt": "We wanted to get away from it ___.", "answer": "all" },
+        { "id": "v6", "type": "choice", "prompt": "After the children left, they ___ to a small flat.", "options": ["downsized", "downloaded", "downgraded"], "answer": "downsized" }
+      ],
+      "vocab": [
+        { "word": "urban", "ipa": "/ˈɜːbən/", "ru": "городской", "level": "B2", "tags": ["city"], "example": "Urban areas are growing fast." },
+        { "word": "rural", "ipa": "/ˈrʊərəl/", "ru": "сельский", "level": "B2", "tags": ["country"], "example": "She grew up in a rural area." },
+        { "word": "suburbs", "ipa": "/ˈsʌbɜːbz/", "ru": "пригород", "level": "B2", "tags": ["city"], "example": "They live in the suburbs." },
+        { "word": "outskirts", "ipa": "/ˈaʊtskɜːts/", "ru": "окраина", "level": "B2", "tags": ["city"], "example": "on the outskirts of Moscow" },
+        { "word": "commute", "ipa": "/kəˈmjuːt/", "ru": "ездить на работу; поездка", "level": "B2", "tags": ["city"], "example": "My commute takes forty minutes." },
+        { "word": "amenities", "ipa": "/əˈmiːnətiz/", "ru": "инфраструктура, удобства", "level": "B2", "tags": ["city"], "example": "The area has excellent amenities." },
+        { "word": "overcrowded", "ipa": "/ˌəʊvəˈkraʊdɪd/", "ru": "переполненный", "level": "B2", "tags": ["city"], "example": "The metro is overcrowded at 8 a.m." },
+        { "word": "cost of living", "ipa": "/ˌkɒst əv ˈlɪvɪŋ/", "ru": "стоимость жизни", "level": "B2", "tags": ["city"], "example": "The cost of living keeps rising." },
+        { "word": "vibrant", "ipa": "/ˈvaɪbrənt/", "ru": "оживлённый, яркий", "level": "B2", "tags": ["city"], "example": "It's a vibrant, multicultural city." },
+        { "word": "remote", "ipa": "/rɪˈməʊt/", "ru": "отдалённый", "level": "B2", "tags": ["country"], "example": "a remote mountain village" },
+        { "word": "isolated", "ipa": "/ˈaɪsəleɪtɪd/", "ru": "изолированный", "level": "B2", "tags": ["country"], "example": "Older people can feel isolated." },
+        { "word": "peace and quiet", "ipa": "/ˌpiːs ənd ˈkwaɪət/", "ru": "покой и тишина", "level": "B2", "tags": ["country"], "example": "I need some peace and quiet." },
+        { "word": "close-knit", "ipa": "/ˌkləʊs ˈnɪt/", "ru": "сплочённый", "level": "B2", "tags": ["country"], "example": "a close-knit family" },
+        { "word": "relocate", "ipa": "/ˌriːləʊˈkeɪt/", "ru": "переезжать (по работе)", "level": "B2", "tags": ["moving"], "example": "The company relocated to Dubai." },
+        { "word": "downsize", "ipa": "/ˈdaʊnsaɪz/", "ru": "переехать в меньшее жильё; сокращать", "level": "B2", "tags": ["moving"], "example": "They downsized after retiring." },
+        { "word": "it's high time", "ipa": "/ɪts ˌhaɪ ˈtaɪm/", "ru": "давно пора", "level": "B2", "tags": ["grammar"], "example": "It's high time you found a flat." }
+      ]
+    },
+    {
+      "id": "b2-u02-phonetics-rhythm",
+      "level": "B2",
+      "unit": 2,
+      "section": "phonetics",
+      "title": "Stress-timed rhythm: the BEATS of English",
+      "titleRu": "Ритм английской речи",
+      "situation": "Вы говорите грамотно, но «по-русски» — каждый слог одинаково",
+      "explanation": "Английский — язык с **тактовым ритмом**: ударные слоги идут примерно через **равные промежутки**, а безударные сжимаются между ними, сколько бы их ни было.\n\n### Эксперимент\nЭти фразы произносятся **примерно за одно и то же время**, потому что в каждой 3 ударения:\n- **CATS** **CHASE** **MICE**.\n- The **CATS** will **CHASE** the **MICE**.\n- The **CATS** have been **CHASing** the **MICE**.\n\n### Что ударное\n- **Смысловые слова**: существительные, основные глаголы, прилагательные, наречия, отрицания (can't, don't).\n- **Служебные — безударные**: артикли, предлоги, местоимения, вспомогательные глаголы.\n\n### Как тренировать\n1. Отстукивайте ритм рукой только на ударных.\n2. Безударные слоги «проглатывайте» в паузы между ударами.\n3. Повторяйте за записью с тем же ритмом (shadowing).",
+      "examples": [
+        "I WISH I could LIVE in the COUNtry.",
+        "The TRAFfic in the CENtre is TERrible.",
+        "We MOVED to the SUBurbs a YEAR ago."
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Какие слова ударные в «I wish I lived by the sea»?", "options": ["wish, lived, sea", "I, by, the", "I, wish, I"], "answer": "wish, lived, sea" },
+        { "id": "p2", "type": "choice", "prompt": "Почему «Cats chase mice» и «The cats will chase the mice» звучат примерно одинаково долго?", "options": ["В обеих три ударения", "В обеих одинаково слов", "Это случайность"], "answer": "В обеих три ударения" },
+        { "id": "p3", "type": "listen", "audio": "The traffic in the centre is terrible.", "prompt": "Что вы услышали?", "options": ["The traffic in the centre is terrible.", "The traffic is the centre of trouble.", "Traffic in centre is terrible."], "answer": "The traffic in the centre is terrible." },
+        { "id": "p4", "type": "choice", "prompt": "Какое слово обычно безударное?", "options": ["the", "city", "noisy"], "answer": "the" },
+        { "id": "p5", "type": "listen", "audio": "We moved to the suburbs a year ago.", "prompt": "Что вы услышали?", "options": ["We moved to the suburbs a year ago.", "We moved the suburbs year ago.", "We'll move to the suburbs in a year."], "answer": "We moved to the suburbs a year ago." },
+        { "id": "p6", "type": "choice", "prompt": "Отрицание can't обычно…", "options": ["ударное", "безударное"], "answer": "ударное" }
+      ]
+    },
+    {
+      "id": "b2-u02-spelling-apostrophes",
+      "level": "B2",
+      "unit": 2,
+      "section": "spelling",
+      "title": "The residents' park, the city's history: apostrophes",
+      "titleRu": "Апостроф: принадлежность и сокращения",
+      "situation": "Вы пишете статью о городе и путаетесь с 's / s'",
+      "explanation": "### Один владелец → 's\n- the **city's** history, my **neighbour's** dog, **James's** car (или James')\n\n### Несколько владельцев на -s → только '\n- the **residents'** park — парк жителей\n- my **parents'** house — дом родителей\n\n### Множественное число не на -s → 's\n- **children's** playground, **people's** opinions, **women's** rights\n\n### Время и расстояние\n- a **week's** holiday, two **weeks'** notice, an **hour's** drive\n\n### Апостроф НЕ нужен\n- В обычном множественном: ✗ cheap apple's → ✓ cheap apples\n- В годах и аббревиатурах во множественном: the **1990s**, **CVs**\n- В притяжательных местоимениях: **its, yours, theirs, ours**\n\n### Совместное или раздельное владение\n- **Anna and Tom's** flat — их общая квартира\n- **Anna's and Tom's** flats — у каждого своя",
+      "examples": [
+        "The village's only shop closed last year.",
+        "It's an hour's drive from the city.",
+        "The residents' association meets on Mondays.",
+        "Property prices rose sharply in the 2010s."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Парк, принадлежащий жителям (многим):", "options": ["the residents' park", "the resident's park", "the residents park"], "answer": "the residents' park" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["the children's playground", "the childrens' playground", "the childrens playground"], "answer": "the children's playground" },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["It's an hour's drive.", "It's an hours drive.", "It's an hours' drive."], "answer": "It's an hour's drive." },
+        { "id": "s4", "type": "choice", "prompt": "Как правильно?", "options": ["in the 1990s", "in the 1990's", "in the 1990s'"], "answer": "in the 1990s" },
+        { "id": "s5", "type": "dictation", "text": "My parents' house is a day's drive away.", "hint": "Родители — много; день — один" },
+        { "id": "s6", "type": "dictation", "text": "The city's population doubled in the 1980s.", "hint": "Один город; годы — без апострофа" }
+      ]
+    },
+    {
+      "id": "b2-u02-reading-remote-work",
+      "level": "B2",
+      "unit": 2,
+      "section": "reading",
+      "title": "The great escape: is remote work emptying our cities?",
+      "titleRu": "Великое бегство: удалёнка опустошает города?",
+      "situation": "Аналитическая статья в журнале",
+      "explanation": "Статья балансирует между двумя позициями. Найдите аргументы каждой стороны и вывод автора. Обратите внимание на слова-сигналы: yet, whereas, nevertheless, that said.",
+      "text": "When offices closed in 2020, many predicted the end of the big city. Why pay enormous rents to live in a tiny flat, the argument went, when you could work from a farmhouse with a view of the mountains? Estate agents in rural areas reported record interest, and newspapers were full of stories about young professionals swapping overcrowded metros for village life.\n\nA few years on, the picture is more complicated. Some people did leave, and many of them are happy. Marta, a software engineer who relocated from a capital city to a small coastal town, says she wishes she had done it ten years earlier. «My commute used to be ninety minutes. Now it's thirty seconds. I know my neighbours' names, and my kids play outside.»\n\nYet for every Marta, there's someone who moved back. Isolation, poor internet and the lack of amenities turned out to be harder to live with than expected. «I loved the peace and quiet for about six months,» admits Daniel, who returned to the city after a year in the countryside. «Then I realised I hadn't had a spontaneous conversation with anyone for weeks. If only someone had warned me how lonely it would be.»\n\nMoreover, the much-predicted collapse of cities never happened. Most large cities lost residents briefly and then grew again, whereas many rural communities found themselves dealing with rising house prices that local people could no longer afford.\n\nThat said, something has genuinely changed. The idea that ambitious people must live where the jobs are has been seriously weakened. The real winners may be neither big cities nor remote villages but medium-sized towns within an hour's train ride of a major city: affordable, close-knit and well connected. For a growing number of people, the question is no longer «city or country?» but «how often do I actually need to be there?»",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "What did many people predict in 2020?", "options": ["The end of big cities", "A rise in city rents", "The end of remote work"], "answer": "The end of big cities" },
+        { "id": "r2", "type": "choice", "prompt": "How does Marta feel about her move?", "options": ["She wishes she had moved earlier.", "She regrets it.", "She plans to move back."], "answer": "She wishes she had moved earlier." },
+        { "id": "r3", "type": "choice", "prompt": "Why did Daniel return to the city?", "options": ["He felt lonely and isolated.", "He lost his job.", "House prices were too high."], "answer": "He felt lonely and isolated." },
+        { "id": "r4", "type": "choice", "prompt": "What problem did some rural communities face?", "options": ["Locals couldn't afford rising house prices.", "Too many shops closed.", "Their population fell."], "answer": "Locals couldn't afford rising house prices." },
+        { "id": "r5", "type": "choice", "prompt": "Who may be the real winners, according to the author?", "options": ["Medium-sized towns near major cities", "Remote villages", "Capital cities"], "answer": "Medium-sized towns near major cities" },
+        { "id": "r6", "type": "choice", "prompt": "What is the author's overall view?", "options": ["The situation is more complicated than predicted.", "Cities are dying.", "Remote work was a temporary trend."], "answer": "The situation is more complicated than predicted." }
+      ]
+    },
+    {
+      "id": "b2-u02-listening-podcast",
+      "level": "B2",
+      "unit": 2,
+      "section": "listening",
+      "title": "Should we move out of the city?",
+      "titleRu": "Переезжать ли из города?",
+      "situation": "Пара обсуждает переезд — со всеми за и против",
+      "explanation": "Это спор двух близких людей. Обратите внимание, как они выражают сожаление (wish, if only), раздражение (wish… would) и как ищут компромисс.",
+      "dialogue": [
+        { "speaker": "Lena", "text": "I saw a house for sale in Zvenigorod yesterday. Three bedrooms, a garden, and it costs less than our two-room flat." },
+        { "speaker": "Pavel", "text": "Zvenigorod? That's an hour and a half from my office. I'd spend three hours a day on the train." },
+        { "speaker": "Lena", "text": "But you only go in twice a week now. And honestly, I wish we didn't have to live on top of a motorway. I haven't had a proper night's sleep for months." },
+        { "speaker": "Pavel", "text": "I know, I know. I wish the neighbours upstairs would stop dragging furniture around at midnight, too. But what about the kids' school? And your friends are all here." },
+        { "speaker": "Lena", "text": "Friends can visit. And the school there actually has better reviews than ours. If only we'd looked at this two years ago, when prices were lower." },
+        { "speaker": "Pavel", "text": "OK, here's my worry. We'd need a second car, and the nearest hospital is forty minutes away. What if one of the kids gets sick at night?" },
+        { "speaker": "Lena", "text": "That's fair. What if we rented there for six months first? If we hate it, we come back. No big decision." },
+        { "speaker": "Pavel", "text": "A trial period… Actually, that makes sense. It's high time we stopped just complaining about the noise." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "What is Lena's main complaint about the flat?", "options": ["Noise and lack of sleep", "It's too far from work", "It's too expensive"], "answer": "Noise and lack of sleep" },
+        { "id": "l2", "type": "choice", "prompt": "How often does Pavel go to the office?", "options": ["Twice a week", "Every day", "Once a month"], "answer": "Twice a week" },
+        { "id": "l3", "type": "choice", "prompt": "What does Lena regret?", "options": ["Not looking two years ago when prices were lower", "Buying their current flat", "Changing schools"], "answer": "Not looking two years ago when prices were lower" },
+        { "id": "l4", "type": "choice", "prompt": "What is Pavel's biggest worry?", "options": ["The hospital is far away.", "The house is too small.", "There are no shops."], "answer": "The hospital is far away." },
+        { "id": "l5", "type": "choice", "prompt": "What compromise do they reach?", "options": ["Rent there for six months first", "Buy the house immediately", "Stay where they are"], "answer": "Rent there for six months first" }
+      ]
+    },
+    {
+      "id": "b2-u02-writing-for-against",
+      "level": "B2",
+      "unit": 2,
+      "section": "writing",
+      "title": "A discursive essay: is city life overrated?",
+      "titleRu": "Эссе-рассуждение: переоценена ли жизнь в городе?",
+      "situation": "Эссе уровня B2 для экзамена или учебного курса",
+      "explanation": "### Отличие от эссе B1\nНа B2 важны **нюансы** и **уступки**: вы признаёте силу аргументов оппонента, прежде чем возразить.\n\n### Структура (250–280 слов)\n1. **Введение**: контекст + перефразированный вопрос, без мнения или с осторожным намёком.\n2. **Аргументы одной стороны** с примерами.\n3. **Аргументы другой стороны**.\n4. **Вывод**: взвешенная позиция.\n\n### Связки B2\n- **Admittedly, … / Granted, …** — Нельзя не признать…\n- **Nevertheless / Nonetheless** — Тем не менее\n- **Whereas / While** — тогда как\n- **That said, …** — Вместе с тем…\n- **On balance, …** — В целом, взвесив всё…\n- **It could be argued that…** — Можно утверждать, что…\n\n### Безличные конструкции — признак B2\n- **It is often claimed that…**\n- **There is no doubt that…**\n- **This is not to say that…** — Это не значит, что…",
+      "examples": [
+        "It is often claimed that cities offer more opportunities than any other place.",
+        "Admittedly, rural areas lack the amenities that city dwellers take for granted.",
+        "That said, the cost of living in major cities has become unsustainable for many.",
+        "On balance, the answer depends largely on one's stage of life."
+      ],
+      "task": {
+        "prompt": "Напишите эссе-рассуждение (250–280 слов): «Life in a big city is overrated. Discuss.» Представьте обе стороны и взвешенный вывод.",
+        "checklist": [
+          "Введение с перефразированием темы",
+          "Обе стороны, с уступкой: Admittedly… Nevertheless…",
+          "Минимум три безличные конструкции: It is often claimed…",
+          "Хотя бы одна wish / if only или It's high time",
+          "Апострофы в притяжательных без ошибок"
+        ],
+        "model": "Over half of the world's population now lives in cities, and the figure is rising every year. However, as housing becomes less affordable and remote work more common, a growing number of people are questioning whether the benefits of urban life still outweigh its costs.\n\nThere is no doubt that cities offer advantages that are hard to find elsewhere. The concentration of companies means more jobs and higher salaries, while universities, hospitals and cultural venues are all within easy reach. Admittedly, the countryside can be peaceful, but for a young professional building a career, a vibrant city provides opportunities and contacts that no village can match.\n\nNevertheless, these benefits come at a high price. In many capitals, rent swallows half of an average salary, and residents spend hours each week commuting on overcrowded transport. Pollution and noise affect both physical and mental health. It could also be argued that city life is surprisingly lonely: people live surrounded by thousands of others yet barely know their neighbours' names. Many city dwellers say they wish they had more time and space for their families.\n\nThis is not to say that rural life is an ideal alternative. Remote areas often lack reliable internet, public transport and healthcare, which makes them unsuitable for many families and older people.\n\nOn balance, I would argue that city life is overrated only for those whose stage of life no longer requires it. For ambitious graduates, cities remain essential. For others, it may be high time to consider smaller towns, which increasingly combine the best of both worlds."
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Какая связка вводит уступку?", "options": ["Admittedly,", "Therefore,", "Firstly,"], "answer": "Admittedly," },
+        { "id": "w2", "type": "choice", "prompt": "Какая конструкция звучит академичнее?", "options": ["It is often claimed that…", "Everybody knows that…", "I think that maybe…"], "answer": "It is often claimed that…" },
+        { "id": "w3", "type": "order", "words": ["balance", "On", ",", "the advantages", "outweigh", "the disadvantages"], "answer": "On balance , the advantages outweigh the disadvantages", "ru": "В целом преимущества перевешивают недостатки" },
+        { "id": "w4", "type": "gap", "prompt": "This is not to ___ that rural life is perfect. (сказать)", "answer": "say" }
+      ]
+    },
+    {
+      "id": "b2-u02-speaking-argue",
+      "level": "B2",
+      "unit": 2,
+      "section": "speaking",
+      "title": "Defend your choice: where would you rather live?",
+      "titleRu": "Отстоять свой выбор: где бы вы хотели жить?",
+      "situation": "Дискуссия: собеседник не согласен с вашим выбором",
+      "explanation": "### Сформулировать позицию\n- **Personally, I'd much rather live in…**\n- **For me, the deciding factor is…** — Для меня решающий фактор…\n\n### Признать и возразить\n- **I take your point, but…** — Понимаю вашу мысль, но…\n- **That's true to some extent, however…** — Отчасти это так, однако…\n- **I see where you're coming from, but…**\n\n### Привести довод\n- **The thing is, …** — Дело в том, что…\n- **What people often forget is that…**\n- **Let me give you an example.**\n\n### Желания и сожаления\n- **I wish I'd known that before I moved.**\n- **If only I could combine the two!**",
+      "examples": [
+        "Personally, I'd much rather live in a small town near a big city.",
+        "I take your point about the noise, but the thing is, the opportunities are here.",
+        "What people often forget is how isolated villages can be in winter."
+      ],
+      "task": {
+        "prompt": "Запишите ответ (около 2 минут) в формате дискуссии: «Some people say everyone would be happier living outside big cities. Do you agree?» Сформулируйте позицию, признайте один контраргумент и опровергните его, приведите пример из своей жизни.",
+        "checklist": [
+          "Чёткая позиция в начале",
+          "Уступка + возражение: I take your point, but…",
+          "Хотя бы одна wish / if only",
+          "Тактовый ритм: ударные слова выделены, служебные — сжаты",
+          "Личный пример"
+        ],
+        "seconds": 120,
+        "model": "Personally, I don't agree, at least not for everyone. For me, the deciding factor is what stage of life you're at. I take the point that cities are stressful — the traffic, the noise, the prices. I grew up in a small town, and I sometimes wish I could go back to that peace and quiet. But the thing is, when I was twenty, there was simply nothing to do there professionally. If I'd stayed, I wouldn't have found my first job in IT, and I wouldn't have met most of my closest friends. What people often forget is that villages can be very isolating, especially if you're young and single. That said, I can imagine moving to a smaller town in ten years, when I have kids and can work remotely. So, in my opinion, it's not about city or country — it's about the right place at the right time."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["your", "I", "take", "point", ", but", "I disagree"], "answer": "I take your point , but I disagree", "ru": "Понимаю вашу мысль, но не согласен" },
+        { "id": "sp2", "type": "choice", "prompt": "«Решающий фактор для меня —…»", "options": ["For me, the deciding factor is…", "For me, the deciding point makes…", "The decision factory is…"], "answer": "For me, the deciding factor is…" },
+        { "id": "sp3", "type": "choice", "prompt": "I'd much rather ___ near the sea.", "options": ["live", "to live", "living"], "answer": "live" },
+        { "id": "sp4", "type": "choice", "prompt": "«Дело в том, что…» —…", "options": ["The thing is, …", "The case is in, …", "The deal is that…"], "answer": "The thing is, …" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "I wish I ___ closer to my office.", "options": ["lived", "live", "would live"], "answer": "lived" },
+    { "id": "t2", "type": "choice", "prompt": "If only I ___ that house when it was cheap!", "options": ["had bought", "bought", "would buy"], "answer": "had bought" },
+    { "id": "t3", "type": "choice", "prompt": "I wish the neighbours ___ so loud.", "options": ["wouldn't be", "aren't", "won't be"], "answer": "wouldn't be" },
+    { "id": "t4", "type": "choice", "prompt": "It's high time we ___ somewhere quieter.", "options": ["moved", "move", "will move"], "answer": "moved" },
+    { "id": "t5", "type": "choice", "prompt": "Сельский — это…", "options": ["rural", "urban", "royal"], "answer": "rural" },
+    { "id": "t6", "type": "gap", "prompt": "The area has excellent ___: shops, gyms and parks. (инфраструктура)", "answer": "amenities" },
+    { "id": "t7", "type": "gap", "prompt": "It's a close-___ community.", "answer": "knit" },
+    { "id": "t8", "type": "choice", "prompt": "Как правильно?", "options": ["my parents' flat", "my parent's' flat", "my parents flat"], "answer": "my parents' flat" },
+    { "id": "t9", "type": "choice", "prompt": "Как правильно?", "options": ["It's a two hours' drive.", "It's two hours' drive.", "It's two hour's drive."], "answer": "It's two hours' drive." },
+    { "id": "t10", "type": "dictation", "text": "I wish I had moved here earlier." },
+    { "id": "t11", "type": "order", "words": ["your point", "I take", ", but", "it's too expensive"], "answer": "I take your point , but it's too expensive" },
+    { "id": "t12", "type": "choice", "prompt": "Какая связка вводит уступку?", "options": ["Admittedly,", "Consequently,", "Firstly,"], "answer": "Admittedly," }
+  ]
+}

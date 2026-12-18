@@ -1,0 +1,251 @@
+{
+  "level": "B1",
+  "unit": 4,
+  "title": "Films, books and music",
+  "titleRu": "Кино, книги и музыка",
+  "goal": "Рассказать о фильме, книге или альбоме: о чём он, кем создан, что понравилось; написать короткую рецензию и порекомендовать.",
+  "lessons": [
+    {
+      "id": "b1-u04-grammar-passive",
+      "level": "B1",
+      "unit": 4,
+      "section": "grammar",
+      "title": "The passive: It was directed by…",
+      "titleRu": "Пассивный залог",
+      "situation": "Вы рассказываете, кем и когда был снят фильм или написана книга",
+      "explanation": "**Пассив** нужен, когда важнее **что сделано**, а не **кто** сделал: результат, объект, факт.\n\n### Форма: be + третья форма глагола (V3)\n- Present Simple: The series **is watched** by millions.\n- Past Simple: The film **was directed** by a young Korean woman.\n- Present Perfect: The book **has been translated** into 40 languages.\n- Future: The new album **will be released** in May.\n- Modal: Tickets **can be bought** online.\n- Continuous: A sequel **is being made**.\n\n### by — когда исполнитель важен\n- *Hamlet* was written **by** Shakespeare.\n- Если исполнитель очевиден или неважен — без by: The song **was recorded** in 1998.\n\n### Типичные ошибки\n- ✗ The film **was** direct**ed** — проверьте, что V3 правильная: written, sung, shot, made, seen, given.\n- ✗ It **made** in China → ✓ It **was made** in China.\n- ✗ The book **is consisting** of… — глаголы состояния не идут в пассив (consist, have, belong).",
+      "examples": [
+        "The film was shot in Iceland and was released in 2023.",
+        "Her novels have been translated into more than 30 languages.",
+        "This song is played on the radio every day.",
+        "The concert will be broadcast live."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "The book ___ in 1925.", "options": ["was published", "published", "has published"], "answer": "was published" },
+        { "id": "g2", "type": "gap", "prompt": "The film was ___ by Christopher Nolan. (direct)", "answer": "directed" },
+        { "id": "g3", "type": "choice", "prompt": "The song ___ by millions of people since it came out.", "options": ["has been downloaded", "was downloading", "has downloaded"], "answer": "has been downloaded" },
+        { "id": "g4", "type": "choice", "prompt": "The new season ___ next spring.", "options": ["will be released", "will release", "is releasing"], "answer": "will be released" },
+        { "id": "g5", "type": "gap", "prompt": "*War and Peace* was ___ by Tolstoy. (write)", "answer": "written" },
+        { "id": "g6", "type": "choice", "prompt": "Где ошибка?", "options": ["This phone made in Korea.", "This phone was made in Korea.", "These phones are made in Korea."], "answer": "This phone made in Korea." },
+        { "id": "g7", "type": "order", "words": ["was", "The film", "shot", "in", "New Zealand"], "answer": "The film was shot in New Zealand", "ru": "Фильм снимали в Новой Зеландии" },
+        { "id": "g8", "type": "choice", "prompt": "A sequel ___ right now.", "options": ["is being made", "is making", "is been made"], "answer": "is being made" }
+      ]
+    },
+    {
+      "id": "b1-u04-vocabulary-entertainment",
+      "level": "B1",
+      "unit": 4,
+      "section": "vocabulary",
+      "title": "Plot, cast and soundtrack",
+      "titleRu": "Сюжет, актёры и саундтрек",
+      "situation": "Вы обсуждаете с друзьями, что посмотреть или почитать",
+      "explanation": "### Кино и сериалы\n- **plot** — сюжет, **ending** — концовка, **twist** — неожиданный поворот\n- **cast** — актёрский состав, **main character** — главный герой\n- **director**, **scene**, **special effects**, **subtitles** — субтитры\n- **sequel** — продолжение, **series / season / episode**\n- **be set in** — действие происходит в: It's **set in** 1920s Paris.\n- **spoiler** — спойлер\n\n### Книги\n- **novel** — роман, **author**, **chapter** — глава, **page-turner** — книга, от которой не оторваться\n- **based on a true story** — основано на реальных событиях\n\n### Музыка\n- **album**, **track**, **lyrics** — слова песни, **soundtrack**\n- **release** — выпускать, **band** — группа, **gig** — концерт (разг.)\n\n### Оценки\n- **gripping** — захватывающий, **moving** — трогательный\n- **predictable** — предсказуемый, **overrated** — переоценённый\n- **highly recommended**",
+      "examples": [
+        "The plot is a bit predictable, but the cast is amazing.",
+        "It's set in Tokyo and based on a true story.",
+        "No spoilers, please! I haven't seen the last episode.",
+        "I couldn't put it down — it's a real page-turner."
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Все актёры фильма — это…", "options": ["the cast", "the crew", "the plot"], "answer": "the cast" },
+        { "id": "v2", "type": "gap", "prompt": "The film is ___ in Rome in the 1950s. (действие происходит)", "answer": "set" },
+        { "id": "v3", "type": "choice", "prompt": "Слова песни — это…", "options": ["lyrics", "letters", "texts"], "answer": "lyrics" },
+        { "id": "v4", "type": "choice", "prompt": "I knew how it would end after ten minutes. It was so ___.", "options": ["predictable", "gripping", "moving"], "answer": "predictable" },
+        { "id": "v5", "type": "gap", "prompt": "Is the film based ___ a true story?", "answer": "on" },
+        { "id": "v6", "type": "choice", "prompt": "Everyone loves it, but I think it's ___.", "options": ["overrated", "overcooked", "overbooked"], "answer": "overrated" }
+      ],
+      "vocab": [
+        { "word": "plot", "ipa": "/plɒt/", "ru": "сюжет", "level": "B1", "tags": ["films"], "example": "The plot is very complicated." },
+        { "word": "ending", "ipa": "/ˈendɪŋ/", "ru": "концовка", "level": "B1", "tags": ["films"], "example": "I didn't expect that ending." },
+        { "word": "twist", "ipa": "/twɪst/", "ru": "неожиданный поворот", "level": "B1", "tags": ["films"], "example": "There's a great twist at the end." },
+        { "word": "cast", "ipa": "/kɑːst/", "ru": "актёрский состав", "level": "B1", "tags": ["films"], "example": "The cast is excellent." },
+        { "word": "be set in", "ipa": "/bi ˈset ɪn/", "ru": "происходить (о действии)", "level": "B1", "tags": ["films", "books"], "example": "The story is set in Istanbul." },
+        { "word": "sequel", "ipa": "/ˈsiːkwəl/", "ru": "продолжение", "level": "B1", "tags": ["films"], "example": "The sequel is better than the original." },
+        { "word": "subtitles", "ipa": "/ˈsʌbtaɪtəlz/", "ru": "субтитры", "level": "B1", "tags": ["films"], "example": "I watch films with English subtitles." },
+        { "word": "novel", "ipa": "/ˈnɒvəl/", "ru": "роман", "level": "B1", "tags": ["books"], "example": "Her first novel was a bestseller." },
+        { "word": "chapter", "ipa": "/ˈtʃæptə/", "ru": "глава", "level": "B1", "tags": ["books"], "example": "I read a chapter every night." },
+        { "word": "page-turner", "ipa": "/ˈpeɪdʒ ˌtɜːnə/", "ru": "захватывающая книга", "level": "B1", "tags": ["books"], "example": "It's a real page-turner." },
+        { "word": "lyrics", "ipa": "/ˈlɪrɪks/", "ru": "слова песни", "level": "B1", "tags": ["music"], "example": "I don't understand the lyrics." },
+        { "word": "release", "ipa": "/rɪˈliːs/", "ru": "выпускать; релиз", "level": "B1", "tags": ["music", "films"], "example": "The album was released last week." },
+        { "word": "gripping", "ipa": "/ˈɡrɪpɪŋ/", "ru": "захватывающий", "level": "B1", "tags": ["opinions"], "example": "It's a gripping thriller." },
+        { "word": "moving", "ipa": "/ˈmuːvɪŋ/", "ru": "трогательный", "level": "B1", "tags": ["opinions"], "example": "The ending is really moving." },
+        { "word": "predictable", "ipa": "/prɪˈdɪktəbəl/", "ru": "предсказуемый", "level": "B1", "tags": ["opinions"], "example": "The story was too predictable." },
+        { "word": "overrated", "ipa": "/ˌəʊvəˈreɪtɪd/", "ru": "переоценённый", "level": "B1", "tags": ["opinions"], "example": "In my opinion, it's overrated." }
+      ]
+    },
+    {
+      "id": "b1-u04-phonetics-intonation",
+      "level": "B1",
+      "unit": 4,
+      "section": "phonetics",
+      "title": "Have you seen it? ↗ What did you think? ↘",
+      "titleRu": "Интонация вопросов: общие и специальные",
+      "situation": "Вы расспрашиваете друга о фильме",
+      "explanation": "Интонация показывает, какой это вопрос, и звучит ли он дружелюбно.\n\n### Yes/No-вопросы — тон вверх ↗\n- Have you **seen** it? ↗\n- Did you **like** it? ↗\n- Is it **good**? ↗\n\n### Wh-вопросы — тон вниз ↘\n- What's it a**bout**? ↘\n- Who's **in** it? ↘\n- What did you **think** of it? ↘\n\n### Wh-вопрос вверх ↗ = переспрос, удивление\n- You watched it **where**? ↗ — Где-где ты его смотрел?\n\n### Главная ошибка\nРусскоязычные часто произносят wh-вопросы с подъёмом в начале и резким падением — это звучит как допрос. Сделайте плавный спуск на последнем ударном слове.\n\n### Альтернативный вопрос\nDo you prefer **books** ↗ or **films**? ↘ — вверх на первом варианте, вниз на последнем.",
+      "examples": [
+        "Have you read the book? ↗",
+        "What's it about? ↘",
+        "Do you want to watch a comedy ↗ or a thriller? ↘"
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Куда идёт тон в «Have you seen it?»", "options": ["Вверх ↗", "Вниз ↘"], "answer": "Вверх ↗" },
+        { "id": "p2", "type": "choice", "prompt": "Куда идёт тон в «What's it about?»", "options": ["Вниз ↘", "Вверх ↗"], "answer": "Вниз ↘" },
+        { "id": "p3", "type": "listen", "audio": "Did you like the ending?", "prompt": "Что вы услышали?", "options": ["Did you like the ending?", "Do you like the ending?", "Didn't you like the ending?"], "answer": "Did you like the ending?" },
+        { "id": "p4", "type": "listen", "audio": "Who's in it?", "prompt": "Что спрашивают?", "options": ["Кто там играет?", "Чей это фильм?", "Где это было?"], "answer": "Кто там играет?" },
+        { "id": "p5", "type": "choice", "prompt": "Что значит wh-вопрос с подъёмом «You watched it where? ↗»?", "options": ["Удивление, переспрос", "Обычный вопрос", "Приказ"], "answer": "Удивление, переспрос" },
+        { "id": "p6", "type": "choice", "prompt": "В «Books or films?» тон…", "options": ["вверх на books, вниз на films", "вниз на обоих", "вверх на обоих"], "answer": "вверх на books, вниз на films" }
+      ]
+    },
+    {
+      "id": "b1-u04-spelling-hyphens",
+      "level": "B1",
+      "unit": 4,
+      "section": "spelling",
+      "title": "A well-known actor, a two-hour film: hyphens",
+      "titleRu": "Дефис в составных прилагательных",
+      "situation": "Вы пишете рецензию и описываете фильм составными прилагательными",
+      "explanation": "### Составное прилагательное ПЕРЕД существительным — с дефисом\n- a **well-known** actor, a **best-selling** novel\n- a **two-hour** film — **hour** без s! (как «двухчасовой»)\n- a **ten-year-old** girl, a **five-star** hotel\n- a **long-awaited** sequel — долгожданное продолжение\n- a **world-famous** band, a **thought-provoking** film — заставляющий задуматься\n\n### ПОСЛЕ глагола — обычно без дефиса\n- The actor is **well known**.\n- The film lasts **two hours**. — здесь уже s.\n- She's **ten years old**.\n\n### Наречия на -ly — без дефиса\n- a **highly recommended** book, a **beautifully written** novel",
+      "examples": [
+        "It's a thought-provoking, beautifully written novel.",
+        "The long-awaited sequel is finally out.",
+        "It's a three-hour film, but it doesn't feel long."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно?", "options": ["a two-hour film", "a two-hours film", "a two hours film"], "answer": "a two-hour film" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["a well-known singer", "a well known singer", "a wellknown singer"], "answer": "a well-known singer" },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["She is ten years old.", "She is ten-years-old.", "She is ten-year-old."], "answer": "She is ten years old." },
+        { "id": "s4", "type": "choice", "prompt": "Как правильно?", "options": ["a highly recommended book", "a highly-recommended book", "a high-recommended book"], "answer": "a highly recommended book" },
+        { "id": "s5", "type": "dictation", "text": "It's a best-selling novel by a world-famous author.", "hint": "Два составных прилагательных с дефисом" },
+        { "id": "s6", "type": "dictation", "text": "We watched a three-hour film.", "hint": "hour без s" }
+      ]
+    },
+    {
+      "id": "b1-u04-reading-review",
+      "level": "B1",
+      "unit": 4,
+      "section": "reading",
+      "title": "Review: The Last Lighthouse",
+      "titleRu": "Рецензия на фильм",
+      "situation": "Кинорецензия в онлайн-журнале",
+      "explanation": "Рецензия обычно состоит из четырёх частей: факты (кто, где, когда), сюжет без спойлеров, оценка сильных и слабых сторон, вывод. Найдите в тексте каждую часть.",
+      "text": "THE LAST LIGHTHOUSE ★★★★☆\n\nDirected by first-time filmmaker Ana Ribeiro, The Last Lighthouse was shot on a tiny island off the coast of Portugal, and you can feel the wind and salt in every scene. The film is based on a short story by the Portuguese writer Miguel Torres and stars the little-known actor João Neves in the main role.\n\nThe plot is simple. In 1962, an old lighthouse keeper learns that his lighthouse will be replaced by an automatic light. He has three months left on the island, and he is not alone: a teenage boy has been sent from the mainland to help him. At first the two can't stand each other. Slowly, without many words, they become something like family.\n\nThe strongest thing about the film is its cinematography. Many scenes were filmed at sunrise, and some shots look like paintings. Neves is outstanding: he says very little, but his face tells the whole story. The soundtrack, which was recorded by a local choir, is haunting.\n\nThe film isn't perfect, though. The middle section is slow, and some viewers may find the two-hour running time too long. The ending is moving but a little predictable.\n\nStill, this is a beautifully made, thought-provoking film about change and loneliness. Highly recommended — but see it on the big screen.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Where was the film shot?", "options": ["On an island off Portugal", "In a studio in Lisbon", "On the Spanish coast"], "answer": "On an island off Portugal" },
+        { "id": "r2", "type": "choice", "prompt": "What is the film based on?", "options": ["A short story", "A true story", "A famous novel"], "answer": "A short story" },
+        { "id": "r3", "type": "choice", "prompt": "Why does the keeper have to leave?", "options": ["The lighthouse will be replaced by an automatic light.", "He is too old to work.", "The island will be sold."], "answer": "The lighthouse will be replaced by an automatic light." },
+        { "id": "r4", "type": "choice", "prompt": "What does the reviewer like most?", "options": ["The cinematography", "The dialogue", "The special effects"], "answer": "The cinematography" },
+        { "id": "r5", "type": "choice", "prompt": "Who recorded the soundtrack?", "options": ["A local choir", "A famous band", "The director"], "answer": "A local choir" },
+        { "id": "r6", "type": "choice", "prompt": "Which is a weakness mentioned?", "options": ["The middle section is slow.", "The acting is bad.", "The soundtrack is too loud."], "answer": "The middle section is slow." }
+      ]
+    },
+    {
+      "id": "b1-u04-listening-what-to-watch",
+      "level": "B1",
+      "unit": 4,
+      "section": "listening",
+      "title": "What shall we watch tonight?",
+      "titleRu": "Что посмотрим вечером?",
+      "situation": "Пара выбирает фильм на вечер",
+      "explanation": "Слушайте, какие варианты предлагают, почему от них отказываются и что выбирают в итоге. Обратите внимание на интонацию вопросов.",
+      "dialogue": [
+        { "speaker": "Nina", "text": "So, what shall we watch tonight? Have you got any ideas?" },
+        { "speaker": "Omar", "text": "What about that new space film? It's been nominated for three Oscars." },
+        { "speaker": "Nina", "text": "Hmm, isn't it almost three hours long? I've got an early meeting tomorrow." },
+        { "speaker": "Omar", "text": "Fair enough. How about a series, then? There's a Korean thriller everyone's talking about." },
+        { "speaker": "Nina", "text": "Is it scary? You know I can't sleep after horror films." },
+        { "speaker": "Omar", "text": "It's not horror, it's more of a mystery. Each episode is only forty minutes." },
+        { "speaker": "Nina", "text": "Is it dubbed, or does it have subtitles?" },
+        { "speaker": "Omar", "text": "Subtitles. But you said you wanted to practise reading in English!" },
+        { "speaker": "Nina", "text": "True. OK, let's watch the first episode. If it's good, we'll watch another one." },
+        { "speaker": "Omar", "text": "Deal. I'll make popcorn." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "Why doesn't Nina want the space film?", "options": ["It's too long and she has an early meeting.", "She has already seen it.", "She hates science fiction."], "answer": "It's too long and she has an early meeting." },
+        { "id": "l2", "type": "gap", "prompt": "The space film has been nominated for ___ Oscars.", "answer": ["three", "3"] },
+        { "id": "l3", "type": "choice", "prompt": "What kind of series is the Korean one?", "options": ["A mystery thriller", "A horror series", "A comedy"], "answer": "A mystery thriller" },
+        { "id": "l4", "type": "choice", "prompt": "How long is each episode?", "options": ["Forty minutes", "An hour", "Twenty minutes"], "answer": "Forty minutes" },
+        { "id": "l5", "type": "listen", "audio": "Is it dubbed, or does it have subtitles?", "prompt": "Что спрашивает Нина?", "options": ["Он дублирован или с субтитрами?", "Он длинный или короткий?", "Он новый или старый?"], "answer": "Он дублирован или с субтитрами?" }
+      ]
+    },
+    {
+      "id": "b1-u04-writing-review",
+      "level": "B1",
+      "unit": 4,
+      "section": "writing",
+      "title": "Write a review",
+      "titleRu": "Напишите рецензию",
+      "situation": "Сайт просит читателей написать рецензию на фильм, книгу или альбом",
+      "explanation": "### Структура (150–200 слов)\n1. **Факты** (пассив!): *Directed by…, it was released in…, it is set in…*\n2. **Сюжет без спойлеров** (Present Simple): *The story follows… / It's about…*\n3. **Плюсы**: *The best thing about it is… / The acting is outstanding.*\n4. **Минусы**: *My only criticism is… / However, …*\n5. **Вывод + рекомендация**: *Overall, … I'd recommend it to anyone who…*\n\n### Слова для рецензии\n- **outstanding, gripping, moving, thought-provoking, beautifully shot**\n- **slow, predictable, overrated, disappointing**\n- **Overall** — В целом, **If you like…, you'll love…**",
+      "examples": [
+        "Directed by Greta Gerwig, the film was released in 2019.",
+        "The story follows four sisters growing up after the American Civil War.",
+        "My only criticism is that it's a bit too long.",
+        "If you like historical dramas, you'll love it."
+      ],
+      "task": {
+        "prompt": "Напишите рецензию (150–200 слов) на фильм, сериал, книгу или альбом, который вы недавно посмотрели, прочитали или послушали. Используйте структуру из пяти частей.",
+        "checklist": [
+          "Факты в пассиве: was directed / was released / is set in",
+          "Сюжет без спойлеров в Present Simple",
+          "Есть и плюсы, и минусы",
+          "Составные прилагательные с дефисом: a two-hour film, well-known",
+          "Вывод с рекомендацией: I'd recommend it to…"
+        ],
+        "model": "Severance — Season 1 ★★★★★\n\nCreated by Dan Erickson and partly directed by Ben Stiller, Severance was released on Apple TV+ in 2022. It is set in a strange, cold office building where nothing seems normal.\n\nThe story follows Mark, an employee whose memory has been «severed»: at work, he remembers nothing about his life outside, and at home, he knows nothing about his job. When a colleague disappears, Mark and his team start asking questions.\n\nThe best thing about the series is its atmosphere. Every scene is beautifully shot, and the office looks both funny and frightening. The cast is outstanding, especially Adam Scott and the well-known actor John Turturro. Each episode ends with a twist, so it's hard to stop watching.\n\nMy only criticism is that the first two episodes are a bit slow, and some viewers may give up too early.\n\nOverall, it's a gripping, thought-provoking series about work and identity. If you like mysteries, you'll love it. I'd recommend it to anyone who has ever felt bored in an office!"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как начать рецензию с факта?", "options": ["Directed by Nolan, the film was released in 2010.", "Nolan directing the film 2010.", "The film directed Nolan in 2010."], "answer": "Directed by Nolan, the film was released in 2010." },
+        { "id": "w2", "type": "gap", "prompt": "My only ___ is that it's too long. (критика)", "answer": "criticism" },
+        { "id": "w3", "type": "order", "words": ["recommend", "I'd", "it", "to", "anyone"], "answer": "I'd recommend it to anyone", "ru": "Я бы порекомендовал его всем" },
+        { "id": "w4", "type": "choice", "prompt": "«В целом» в выводе — это…", "options": ["Overall", "At all", "In general all"], "answer": "Overall" }
+      ]
+    },
+    {
+      "id": "b1-u04-speaking-recommend",
+      "level": "B1",
+      "unit": 4,
+      "section": "speaking",
+      "title": "Recommend something you loved",
+      "titleRu": "Порекомендуйте то, что вам понравилось",
+      "situation": "Коллега спрашивает: «Seen anything good lately?»",
+      "explanation": "### Как рекомендовать в разговоре\n- **Have you seen / read / heard…?** ↗\n- **It's about… / It's set in…**\n- **What I loved about it was…**\n- **You'd love it, because you like…**\n- **It's not for everyone, but…**\n\n### Как не спойлерить\n- **I don't want to give too much away, but…** — Не хочу раскрывать слишком много…\n- **Something happens halfway through that changes everything.**\n\n### Как отреагировать на чужую рекомендацию\n- **Sounds good! I'll check it out.** — Звучит интересно, посмотрю.\n- **I've heard of it, but I haven't seen it yet.**\n- **I tried it, but it wasn't really my thing.** — Это не моё.",
+      "examples": [
+        "Have you seen Dune? You'd love it — the music is incredible.",
+        "I don't want to give too much away, but the ending is amazing.",
+        "I tried it, but it wasn't really my thing."
+      ],
+      "task": {
+        "prompt": "Запишите рекомендацию (около 2 минут): расскажите о фильме, сериале, книге или альбоме, который вам понравился — что это, кем создано, о чём (без спойлеров), что понравилось, кому подойдёт. Начните с вопроса к слушателю.",
+        "checklist": [
+          "Начали с yes/no-вопроса с тоном вверх ↗",
+          "Минимум два пассива: was made / was written / is set in",
+          "Не раскрыли концовку: I don't want to give too much away",
+          "Сказали, кому подойдёт: You'd love it if…",
+          "Минимум три слова-оценки из урока"
+        ],
+        "seconds": 120,
+        "model": "Have you read The Martian? It's a science-fiction novel by Andy Weir, and it was made into a film with Matt Damon. It's about an astronaut who is left alone on Mars after an accident. Everyone thinks he's dead, so he has to survive with very little food until somebody comes for him. What I loved about it was the humour — the main character is incredibly funny, even when things are terrible. It's also full of real science, but it's explained in a simple way. I don't want to give too much away, but there's a moment in the middle when everything goes wrong, and I couldn't put the book down. It's not for everyone — some parts are quite technical — but if you like problem solving, you'd love it. It's a real page-turner."
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["want", "I", "don't", "to", "give", "too much away"], "answer": "I don't want to give too much away", "ru": "Не хочу рассказывать слишком много" },
+        { "id": "sp2", "type": "choice", "prompt": "Как вежливо сказать, что не понравилось?", "options": ["It wasn't really my thing.", "It was rubbish.", "I hate it very much."], "answer": "It wasn't really my thing." },
+        { "id": "sp3", "type": "order", "words": ["check", "I'll", "it", "out"], "answer": "I'll check it out", "ru": "Обязательно посмотрю" },
+        { "id": "sp4", "type": "choice", "prompt": "You'd love it ___ you like comedies.", "options": ["if", "when", "that"], "answer": "if" }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "The film ___ in 2019.", "options": ["was released", "released", "has released"], "answer": "was released" },
+    { "id": "t2", "type": "gap", "prompt": "The novel was ___ by a young Nigerian author. (write)", "answer": "written" },
+    { "id": "t3", "type": "choice", "prompt": "The series ___ into 20 languages so far.", "options": ["has been translated", "has translated", "was translating"], "answer": "has been translated" },
+    { "id": "t4", "type": "choice", "prompt": "Where is the film ___? — In Berlin.", "options": ["set", "sat", "seated"], "answer": "set" },
+    { "id": "t5", "type": "choice", "prompt": "Все актёры фильма — это…", "options": ["the cast", "the crew", "the plot"], "answer": "the cast" },
+    { "id": "t6", "type": "choice", "prompt": "I knew the ending from the start. It was so ___.", "options": ["predictable", "gripping", "moving"], "answer": "predictable" },
+    { "id": "t7", "type": "choice", "prompt": "Куда идёт тон в «What's it about?»", "options": ["Вниз ↘", "Вверх ↗"], "answer": "Вниз ↘" },
+    { "id": "t8", "type": "choice", "prompt": "Как правильно?", "options": ["a two-hour film", "a two-hours film", "a two hours film"], "answer": "a two-hour film" },
+    { "id": "t9", "type": "listen", "audio": "Have you read the book?", "prompt": "Что вы услышали?", "options": ["Have you read the book?", "Have you got the book?", "Have you booked it?"], "answer": "Have you read the book?" },
+    { "id": "t10", "type": "dictation", "text": "The film was shot in Iceland." },
+    { "id": "t11", "type": "order", "words": ["it", "I'd", "recommend", "to everyone"], "answer": "I'd recommend it to everyone" },
+    { "id": "t12", "type": "choice", "prompt": "A sequel ___ at the moment.", "options": ["is being filmed", "is filming", "is been filmed"], "answer": "is being filmed" }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "level": "A2",
+  "unit": 3,
+  "title": "Hotel and booking",
+  "titleRu": "Отель и бронирование",
+  "goal": "Забронировать номер, заселиться, пожаловаться на проблему в номере и рассказать, где вы уже бывали.",
+  "lessons": [
+    {
+      "id": "a2-u03-grammar-present-perfect-ever",
+      "level": "A2",
+      "unit": 3,
+      "section": "grammar",
+      "title": "Present Perfect: Have you ever been to Istanbul?",
+      "titleRu": "Present Perfect: опыт — ever / never",
+      "situation": "Разговор с соседом по хостелу о путешествиях",
+      "explanation": "**Present Perfect** говорит об **опыте**: было ли это когда-нибудь в жизни. **Когда** именно — не важно и не называется.\n\n### Форма: have / has + 3-я форма глагола\n- I **have** (I've) **been** to Turkey.\n- She **has** (she's) **stayed** in this hotel before.\n- 3-я форма: правильные — с -ed (visited); неправильные — по таблице: be → **been**, see → **seen**, eat → **eaten**, try → **tried**, fly → **flown**.\n\n### Ever и never\n- **Have** you **ever** been to Japan? — Ты когда-нибудь бывал в Японии?\n- I've **never** tried sushi. — никогда (без not!)\n- Ответ: Yes, I have. / No, I haven't.\n\n### been или gone?\n- She's **been** to Paris. — была и вернулась.\n- She's **gone** to Paris. — уехала и сейчас там.\n\n### Когда назвали время — Past Simple\n- I've been to Rome. **I went there in 2019.** Не «I've been there in 2019».",
+      "examples": [
+        "Have you ever stayed in a hostel? — Yes, I have. I stayed in one in Prague last year.",
+        "I've never been to Europe.",
+        "My parents have travelled a lot.",
+        "Where's Tom? — He's gone to the reception."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "___ you ever been to Kazakhstan?", "options": ["Have", "Did", "Are"], "answer": "Have" },
+        { "id": "g2", "type": "gap", "prompt": "I've never ___ Thai food. (try)", "answer": "tried" },
+        { "id": "g3", "type": "gap", "prompt": "She ___ been to London three times. (иметь)", "answer": ["has", "'s"] },
+        { "id": "g4", "type": "choice", "prompt": "Have you ever seen the sea? — No, I ___.", "options": ["haven't", "didn't", "don't"], "answer": "haven't" },
+        { "id": "g5", "type": "choice", "prompt": "I ___ to Rome in 2019.", "options": ["went", "have been", "have gone"], "answer": "went", "explain": "Есть точное время (2019) — Past Simple." },
+        { "id": "g6", "type": "choice", "prompt": "Anna isn't here. She's ___ to the shop.", "options": ["gone", "been", "went"], "answer": "gone" },
+        { "id": "g7", "type": "order", "words": ["ever", "Have", "flown", "you", "business class", "?"], "answer": "Have you ever flown business class ?", "ru": "Ты когда-нибудь летал бизнес-классом?" },
+        { "id": "g8", "type": "choice", "prompt": "Где ошибка?", "options": ["I haven't never been there.", "I've never been there.", "I haven't been there."], "answer": "I haven't never been there.", "explain": "Двойное отрицание: never уже означает «не»." }
+      ]
+    },
+    {
+      "id": "a2-u03-vocabulary-hotel",
+      "level": "A2",
+      "unit": 3,
+      "section": "vocabulary",
+      "title": "Rooms, reception and requests",
+      "titleRu": "Отель: номер, ресепшен, просьбы",
+      "situation": "Вы бронируете и заселяетесь",
+      "explanation": "### Номер\n- **single room** — одноместный, **double room** — с одной большой кроватью, **twin room** — с двумя кроватями\n- **with a view of the sea** — с видом на море, **en-suite** — с ванной в номере\n- **breakfast included** — завтрак включён\n\n### Бронирование\n- **make a reservation / book a room** — забронировать\n- **check in / check out** — заселиться / выселиться\n- **reception** — ресепшен, **receptionist** — администратор\n- **key card** — ключ-карта, **deposit** — залог\n\n### Вежливые просьбы\n- **Could I have** a late check-out? — Можно мне…?\n- **Could you** call a taxi, please? — Не могли бы вы…?\n- **Would it be possible to** change rooms? — Можно ли…?\n- **I'd like to** book a room for two nights.",
+      "examples": [
+        "I'd like to book a double room for three nights, please.",
+        "Is breakfast included?",
+        "What time is check-out?",
+        "Could you give me a room with a view, please?"
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "Номер с двумя отдельными кроватями — это…", "options": ["a twin room", "a double room", "a single room"], "answer": "a twin room" },
+        { "id": "v2", "type": "gap", "prompt": "Is breakfast ___? (включён)", "answer": "included" },
+        { "id": "v3", "type": "choice", "prompt": "Освободить номер в день отъезда — это…", "options": ["check out", "check in", "book"], "answer": "check out" },
+        { "id": "v4", "type": "choice", "prompt": "Самая вежливая просьба:", "options": ["Could you call a taxi for me, please?", "Call a taxi.", "I want taxi."], "answer": "Could you call a taxi for me, please?" },
+        { "id": "v5", "type": "gap", "prompt": "I'd like to make a ___ for two nights. (бронь)", "answer": "reservation" },
+        { "id": "v6", "type": "choice", "prompt": "Номер с собственной ванной — это…", "options": ["en-suite", "shared", "twin"], "answer": "en-suite" }
+      ],
+      "vocab": [
+        { "word": "reservation", "ipa": "/ˌrezəˈveɪʃən/", "ru": "бронь", "level": "A2", "tags": ["hotel"], "example": "I have a reservation for tonight." },
+        { "word": "reception", "ipa": "/rɪˈsepʃən/", "ru": "ресепшен, стойка регистрации", "level": "A2", "tags": ["hotel"], "example": "Leave the key at reception." },
+        { "word": "double room", "ipa": "/ˌdʌbəl ˈruːm/", "ru": "номер с двуспальной кроватью", "level": "A2", "tags": ["hotel"], "example": "A double room for two nights." },
+        { "word": "twin room", "ipa": "/ˌtwɪn ˈruːm/", "ru": "номер с двумя кроватями", "level": "A2", "tags": ["hotel"], "example": "We'd like a twin room." },
+        { "word": "check out", "ipa": "/ˌtʃek ˈaʊt/", "ru": "выселиться из отеля", "level": "A2", "tags": ["hotel"], "example": "Check-out is at noon." },
+        { "word": "included", "ipa": "/ɪnˈkluːdɪd/", "ru": "включённый", "level": "A2", "tags": ["hotel"], "example": "Is Wi-Fi included?" },
+        { "word": "available", "ipa": "/əˈveɪləbəl/", "ru": "доступный, свободный", "level": "A2", "tags": ["hotel"], "example": "Are there any rooms available?" },
+        { "word": "view", "ipa": "/vjuː/", "ru": "вид", "level": "A2", "tags": ["hotel"], "example": "The room has a sea view." },
+        { "word": "towel", "ipa": "/ˈtaʊəl/", "ru": "полотенце", "level": "A2", "tags": ["hotel"], "example": "Could I have an extra towel?" },
+        { "word": "air conditioning", "ipa": "/ˈeə kənˌdɪʃənɪŋ/", "ru": "кондиционер", "level": "A2", "tags": ["hotel"], "example": "The air conditioning doesn't work." },
+        { "word": "noisy", "ipa": "/ˈnɔɪzi/", "ru": "шумный", "level": "A2", "tags": ["hotel"], "example": "My room is very noisy." },
+        { "word": "deposit", "ipa": "/dɪˈpɒzɪt/", "ru": "залог, предоплата", "level": "A2", "tags": ["hotel"], "example": "We need a deposit of fifty euros." },
+        { "word": "guest", "ipa": "/ɡest/", "ru": "гость", "level": "A2", "tags": ["hotel"], "example": "The pool is for guests only." },
+        { "word": "stay", "ipa": "/steɪ/", "ru": "останавливаться; пребывание", "level": "A2", "tags": ["hotel"], "example": "Enjoy your stay!" },
+        { "word": "ever", "ipa": "/ˈevə/", "ru": "когда-либо", "level": "A2", "tags": ["grammar"], "example": "Have you ever been to Japan?" },
+        { "word": "abroad", "ipa": "/əˈbrɔːd/", "ru": "за границей, за границу", "level": "A2", "tags": ["travel"], "example": "I've never lived abroad." }
+      ]
+    },
+    {
+      "id": "a2-u03-phonetics-weak-forms",
+      "level": "A2",
+      "unit": 3,
+      "section": "phonetics",
+      "title": "Weak forms: a room for two, to the sea",
+      "titleRu": "Слабые формы: to, for, of, can, have",
+      "situation": "Вы слушаете администратора и не узнаёте знакомые слова",
+      "explanation": "Короткие служебные слова в быстрой речи почти исчезают: гласная превращается в безударный звук **/ə/** («шва»). Если ждать полного звучания, их не услышишь.\n\n### Сильная и слабая форма\n- **to**: /tuː/ → **/tə/** — I want **to** book… → «ай вонтэ бук»\n- **for**: /fɔː/ → **/fə/** — a room **for** two → «э рум фэ ту»\n- **of**: /ɒv/ → **/əv/** — a cup **of** tea → «э кап эв ти»\n- **can**: /kæn/ → **/kən/** — I **can** help → «ай кн хэлп»\n- **have**: /hæv/ → **/əv/** — Where **have** you been? → «уэр эв ю бин»\n- **and**: /ænd/ → **/ən/** — fish **and** chips → «фиш эн чипс»\n\n### Сильная форма — в конце фразы и под ударением\n- Who's it **for**? /fɔː/ — Yes, I **have**. /hæv/",
+      "examples": [
+        "I'd like to book a room for two nights.",
+        "Could I have a cup of tea, please?",
+        "Where have you been?"
+      ],
+      "exercises": [
+        { "id": "p1", "type": "choice", "prompt": "Как звучит «for» во фразе «a room for two»?", "options": ["/fə/", "/fɔː/"], "answer": "/fə/" },
+        { "id": "p2", "type": "choice", "prompt": "Где «for» звучит в сильной форме?", "options": ["Who's this present for?", "It's for you.", "Thanks for coming."], "answer": "Who's this present for?" },
+        { "id": "p3", "type": "listen", "audio": "I'd like to book a room for two nights.", "prompt": "На сколько ночей бронь?", "options": ["Two", "Four", "Three"], "answer": "Two", "explain": "for /fə/ легко принять за four." },
+        { "id": "p4", "type": "listen", "audio": "A cup of tea and a glass of water.", "prompt": "Что заказали?", "options": ["Tea and water", "Coffee and water", "Tea and juice"], "answer": "Tea and water" },
+        { "id": "p5", "type": "listen", "audio": "Where have you been?", "prompt": "Что вы услышали?", "options": ["Where have you been?", "Where are you been?", "Where you been?"], "answer": "Where have you been?" },
+        { "id": "p6", "type": "choice", "prompt": "Какой звук получается в слабых формах?", "options": ["/ə/ — шва", "/iː/", "/æ/"], "answer": "/ə/ — шва" }
+      ]
+    },
+    {
+      "id": "a2-u03-spelling-tricky-words",
+      "level": "A2",
+      "unit": 3,
+      "section": "spelling",
+      "title": "Accommodation, necessary, receipt",
+      "titleRu": "Слова, в которых часто ошибаются",
+      "situation": "Вы пишете письмо в отель, и автокорректора нет",
+      "explanation": "Несколько слов из темы путешествий, в которых ошибаются даже носители.\n\n### Двойные буквы\n- a**cc**o**mm**odation — две c и две m\n- ne**c**e**ss**ary — одна c, две s\n- a**dd**ress — две d, две s\n- di**ff**erent, to**m**o**rr**ow — одна m, две r\n\n### Немые буквы\n- recei**p**t — p не читается\n- **w**rite, **k**now, i**s**land, ni**gh**t\n\n### ei или ie?\nПравило: **i before e, except after c**:\n- fr**ie**nd, bel**ie**ve, p**ie**ce\n- rec**ei**ve, rec**ei**pt, c**ei**ling\n\n### Окончание -ful\n- one **l**: beauti**ful**, help**ful**, wonder**ful**",
+      "examples": [
+        "The accommodation was beautiful and the staff were very helpful.",
+        "Is it necessary to pay a deposit?",
+        "Could you send me the receipt tomorrow?"
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "Как правильно?", "options": ["accommodation", "accomodation", "acommodation"], "answer": "accommodation" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["necessary", "neccessary", "necesary"], "answer": "necessary" },
+        { "id": "s3", "type": "choice", "prompt": "Как правильно?", "options": ["receipt", "reciept", "receit"], "answer": "receipt" },
+        { "id": "s4", "type": "choice", "prompt": "Как правильно?", "options": ["tomorrow", "tommorow", "tomorow"], "answer": "tomorrow" },
+        { "id": "s5", "type": "dictation", "text": "The staff were very helpful.", "hint": "helpful — одна l" },
+        { "id": "s6", "type": "dictation", "text": "What is your address?", "hint": "Две d и две s" }
+      ]
+    },
+    {
+      "id": "a2-u03-reading-reviews",
+      "level": "A2",
+      "unit": 3,
+      "section": "reading",
+      "title": "Guest reviews",
+      "titleRu": "Отзывы об отеле",
+      "situation": "Вы выбираете отель и читаете отзывы",
+      "explanation": "Три отзыва об одном и том же отеле. Сравните их: что всем понравилось, а на что жалуются. Ищите прилагательные — они показывают отношение автора.",
+      "text": "HOTEL SEASIDE — Guest reviews\n\n★★★★★ «Perfect for families» — Leyla, Baku\nWe stayed here for a week with our two kids and loved it. The rooms are big and clean, and our room had a beautiful view of the sea. Breakfast is included and there's a huge choice. The staff were very helpful — they even found a doctor when our son was ill. We've stayed in many hotels, but this was one of the best.\n\n★★★☆☆ «Nice place, noisy nights» — Peter, Hamburg\nThe location is excellent: the beach is two minutes away. But my room was above the bar, and the music didn't stop until 1 a.m. I asked to change rooms, but the hotel was full. If you're a light sleeper, ask for a room on the other side. Wi-Fi only worked in the lobby.\n\n★★★★☆ «Good value» — Mi-rae, Seoul\nNot cheap, but good value for money. The pool is great and they have free bikes for guests. The only problem: check-in is at 3 p.m. and we arrived at 10 a.m. after a night flight. Luckily, they let us leave our luggage at reception and use the pool while we were waiting.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "Which guest had a problem with noise?", "options": ["Peter", "Leyla", "Mi-rae"], "answer": "Peter" },
+        { "id": "r2", "type": "choice", "prompt": "Why did the staff help Leyla?", "options": ["Her son was ill.", "She lost her luggage.", "Her room was noisy."], "answer": "Her son was ill." },
+        { "id": "r3", "type": "choice", "prompt": "Why couldn't Peter change rooms?", "options": ["The hotel was full.", "It was too expensive.", "The receptionist wasn't there."], "answer": "The hotel was full." },
+        { "id": "r4", "type": "choice", "prompt": "Where did Wi-Fi work, according to Peter?", "options": ["Only in the lobby", "Everywhere", "Only by the pool"], "answer": "Only in the lobby" },
+        { "id": "r5", "type": "choice", "prompt": "What does «good value for money» mean?", "options": ["Цена соответствует качеству", "Очень дёшево", "Много денег"], "answer": "Цена соответствует качеству" },
+        { "id": "r6", "type": "gap", "prompt": "Check-in at the hotel is at ___ p.m.", "answer": ["3", "three"] }
+      ]
+    },
+    {
+      "id": "a2-u03-listening-check-in",
+      "level": "A2",
+      "unit": 3,
+      "section": "listening",
+      "title": "Checking in",
+      "titleRu": "Заселение в отель",
+      "situation": "Гость приехал в отель и узнаёт детали",
+      "explanation": "Слушайте практическую информацию: номер комнаты, этаж, время завтрака, пароль от Wi-Fi. Это то, что нужно запомнить на ресепшене.",
+      "dialogue": [
+        { "speaker": "Receptionist", "text": "Good evening. How can I help you?" },
+        { "speaker": "Guest", "text": "Hi, I have a reservation. The name's Karimov." },
+        { "speaker": "Receptionist", "text": "Let me check… Yes, a double room for three nights. Could I see your passport, please?" },
+        { "speaker": "Guest", "text": "Here you are. Is breakfast included?" },
+        { "speaker": "Receptionist", "text": "Yes, it is. It's served from seven to ten in the restaurant on the ground floor." },
+        { "speaker": "Guest", "text": "Great. And what's the Wi-Fi password?" },
+        { "speaker": "Receptionist", "text": "It's on your key card: «seaside», all small letters. Your room is 412, on the fourth floor. The lift is on your right." },
+        { "speaker": "Guest", "text": "Thank you. Oh, and could I have a late check-out on Sunday?" },
+        { "speaker": "Receptionist", "text": "Check-out is at eleven, but you can stay until one for an extra fifteen euros." },
+        { "speaker": "Guest", "text": "That's fine. Thanks a lot." }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "How long is the guest staying?", "options": ["Three nights", "Two nights", "One week"], "answer": "Three nights" },
+        { "id": "l2", "type": "choice", "prompt": "When is breakfast?", "options": ["7–10", "7–11", "8–10"], "answer": "7–10" },
+        { "id": "l3", "type": "gap", "prompt": "The room number is ___.", "answer": "412" },
+        { "id": "l4", "type": "choice", "prompt": "How much is a late check-out?", "options": ["€15", "€50", "It's free."], "answer": "€15" },
+        { "id": "l5", "type": "listen", "audio": "The lift is on your right.", "prompt": "Где лифт?", "options": ["Справа", "Слева", "Прямо"], "answer": "Справа" }
+      ]
+    },
+    {
+      "id": "a2-u03-writing-booking",
+      "level": "A2",
+      "unit": 3,
+      "section": "writing",
+      "title": "A booking email without mistakes",
+      "titleRu": "Письмо в отель",
+      "situation": "Вы бронируете номер напрямую и задаёте вопросы",
+      "explanation": "Письмо в отель — полуформальное: вежливо, но без канцелярита.\n\n### Структура\n1. **Dear Sir or Madam,** (если имени нет) или **Dear Ms Brown,**\n2. Цель: **I would like to book… from 12 to 15 June.**\n3. Детали: тип номера, количество гостей.\n4. Вопросы: **Could you tell me if…? / Is it possible to…?**\n5. **I look forward to hearing from you.** — Жду ответа.\n6. **Kind regards,** + имя и фамилия\n\n### Не пишите\n- «Hi!» и смайлики\n- **I want** — грубовато; лучше **I would like**\n- Даты цифрами без месяца: 12/06 в США — это 6 декабря! Пишите **12 June**.",
+      "examples": [
+        "Dear Sir or Madam, I would like to book a twin room from 12 to 15 June.",
+        "Could you tell me if parking is included?",
+        "I look forward to hearing from you. Kind regards, Timur Karimov"
+      ],
+      "task": {
+        "prompt": "Напишите письмо в отель (80–100 слов): забронируйте номер на определённые даты и задайте два вопроса (завтрак, парковка, трансфер, поздний заезд и т. п.).",
+        "checklist": [
+          "Обращение Dear… и подпись Kind regards",
+          "I would like вместо I want",
+          "Даты со словом месяца",
+          "Два вопроса с Could you tell me… / Is it possible…",
+          "Нет ошибок в accommodation, necessary, receipt"
+        ],
+        "model": "Dear Sir or Madam,\n\nI would like to book a double room for two adults from 12 to 15 June (three nights). If possible, we would prefer a quiet room with a sea view.\n\nCould you tell me if breakfast is included in the price? Our flight arrives at 11 p.m., so is it possible to check in late?\n\nI look forward to hearing from you.\n\nKind regards,\nTimur Karimov"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как начать письмо, если имя неизвестно?", "options": ["Dear Sir or Madam,", "Hi hotel!", "Hello friend,"], "answer": "Dear Sir or Madam," },
+        { "id": "w2", "type": "gap", "prompt": "I look forward to ___ from you.", "answer": "hearing" },
+        { "id": "w3", "type": "order", "words": ["like", "I", "would", "to", "book", "a room"], "answer": "I would like to book a room", "ru": "Я бы хотел забронировать номер" },
+        { "id": "w4", "type": "choice", "prompt": "Как лучше написать дату?", "options": ["12 June", "12/06", "06.12"], "answer": "12 June" }
+      ]
+    },
+    {
+      "id": "a2-u03-speaking-problem",
+      "level": "A2",
+      "unit": 3,
+      "section": "speaking",
+      "title": "Complain politely at reception",
+      "titleRu": "Вежливая жалоба на ресепшене",
+      "situation": "В номере что-то не работает, и вы идёте на ресепшен",
+      "explanation": "Жалоба по-английски звучит мягко: сначала извинитесь, потом опишите проблему, потом попросите.\n\n### Схема\n1. **I'm sorry to bother you, but…** — Простите за беспокойство, но…\n2. Проблема: **the air conditioning isn't working / the shower is cold / my room is very noisy**\n3. Просьба: **Could you send someone to fix it? / Would it be possible to change rooms?**\n4. Благодарность: **Thank you, I really appreciate it.**\n\n### Мягкие слова\n**a bit** — немного, **I'm afraid** — боюсь, что…: *I'm afraid the room is a bit noisy.*",
+      "examples": [
+        "I'm sorry to bother you, but the Wi-Fi isn't working in my room.",
+        "I'm afraid there are no towels in the bathroom.",
+        "Would it be possible to change rooms?"
+      ],
+      "task": {
+        "prompt": "Запишите две части (до 90 секунд): 1) вежливая жалоба на ресепшене на две проблемы в номере; 2) рассказ собеседнику, в каких странах или городах вы были и где никогда не были (Have you ever…?).",
+        "checklist": [
+          "Начал(а) с I'm sorry to bother you, but…",
+          "Использовал(а) Could you / Would it be possible",
+          "Есть I've been / I've never been",
+          "Если назвали год — Past Simple",
+          "for и to в слабой форме"
+        ],
+        "seconds": 90,
+        "model": "Good evening. I'm sorry to bother you, but I'm in room 412 and I'm afraid the air conditioning isn't working. It's really hot. Also, there are no towels in the bathroom. Could you send someone to look at it? Or would it be possible to change rooms? Thank you, I really appreciate it.\n\nI've been to quite a lot of places. I've been to Turkey twice — the first time was in 2018 — and I've been to Georgia. But I've never been to Europe. Have you ever been to Italy?"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["sorry", "I'm", "to", "you", "bother"], "answer": "I'm sorry to bother you", "ru": "Простите за беспокойство" },
+        { "id": "sp2", "type": "choice", "prompt": "Как мягко сказать о проблеме?", "options": ["I'm afraid the shower is cold.", "Your shower is terrible.", "Shower bad."], "answer": "I'm afraid the shower is cold." },
+        { "id": "sp3", "type": "order", "words": ["possible", "it", "Would", "be", "to", "change", "rooms", "?"], "answer": "Would it be possible to change rooms ?", "ru": "Можно ли поменять номер?" },
+        { "id": "sp4", "type": "choice", "prompt": "Как поблагодарить за помощь?", "options": ["I really appreciate it.", "It's your job.", "OK, good."], "answer": "I really appreciate it." }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "Have you ever ___ to Egypt?", "options": ["been", "gone", "went"], "answer": "been" },
+    { "id": "t2", "type": "gap", "prompt": "I've ___ eaten sushi. (никогда)", "answer": "never" },
+    { "id": "t3", "type": "choice", "prompt": "We ___ to Paris last spring.", "options": ["went", "have been", "have gone"], "answer": "went" },
+    { "id": "t4", "type": "choice", "prompt": "Has she ever flown? — No, she ___.", "options": ["hasn't", "didn't", "isn't"], "answer": "hasn't" },
+    { "id": "t5", "type": "choice", "prompt": "Номер с одной большой кроватью — это…", "options": ["a double room", "a twin room", "a single room"], "answer": "a double room" },
+    { "id": "t6", "type": "gap", "prompt": "What time is check-___? I'm leaving tomorrow.", "answer": "out" },
+    { "id": "t7", "type": "choice", "prompt": "Как правильно?", "options": ["accommodation", "accomodation", "acomodation"], "answer": "accommodation" },
+    { "id": "t8", "type": "listen", "audio": "A room for two, please.", "prompt": "На сколько человек номер?", "options": ["Two", "Four", "One"], "answer": "Two" },
+    { "id": "t9", "type": "order", "words": ["included", "Is", "breakfast", "?"], "answer": "Is breakfast included ?" },
+    { "id": "t10", "type": "dictation", "text": "Have you ever stayed in a hostel?" },
+    { "id": "t11", "type": "choice", "prompt": "Как вежливо закончить письмо в отель?", "options": ["Kind regards,", "Bye!", "See ya,"], "answer": "Kind regards," },
+    { "id": "t12", "type": "gap", "prompt": "I'm sorry to ___ you, but my room is very noisy.", "answer": "bother" }
+  ]
+}

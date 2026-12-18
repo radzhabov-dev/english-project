@@ -1,0 +1,972 @@
+{
+  "level": "B1",
+  "unit": 6,
+  "title": "Technology in our lives",
+  "titleRu": "Технологии в нашей жизни",
+  "goal": "Обсудить, как технологии меняют жизнь, порассуждать о воображаемых ситуациях («Что бы ты сделал, если…») и аргументировать мнение.",
+  "lessons": [
+    {
+      "id": "b1-u06-grammar-second-conditional",
+      "level": "B1",
+      "unit": 6,
+      "section": "grammar",
+      "title": "Second conditional: If I didn't have a phone, I'd read more",
+      "titleRu": "Второе условное: нереальное настоящее",
+      "situation": "Вы фантазируете о жизни без смартфона",
+      "explanation": "**Second conditional** — воображаемая, маловероятная или нереальная ситуация **сейчас или в будущем**. По-русски: «Если бы…, то бы…».\n\n### Форма\n**If + Past Simple, … would + глагол**\n- If I **had** more time, I**'d learn** to code. — но времени нет\n- If I **didn't have** a smartphone, I**'d read** more books.\n- What **would** you **do** if you **lost** your phone?\n\nПрошедшее время здесь **не про прошлое** — оно показывает нереальность.\n\n### were для всех лиц (в формальной речи)\n- If I **were** you, I'd turn off notifications. — На твоём месте…\n- If it **were** cheaper, I'd buy it. (в разговоре допустимо и was)\n\n### First или Second?\n- If it **rains**, I**'ll** stay home. — реально возможно\n- If I **won** the lottery, I**'d** travel the world. — маловероятно\n\n### could / might вместо would\n- If I spoke Chinese, I **could** work in Shanghai. — смог бы\n- If you tried it, you **might** like it. — может быть, понравилось бы",
+      "examples": [
+        "If I didn't check my phone every five minutes, I'd be much more productive.",
+        "What would you do if the internet stopped working for a week?",
+        "If I were you, I'd delete that app.",
+        "If robots did all the housework, we could spend more time with our families."
+      ],
+      "exercises": [
+        {
+          "id": "g1",
+          "type": "choice",
+          "prompt": "If I ___ a million dollars, I'd start my own company.",
+          "options": [
+            "had",
+            "have",
+            "would have"
+          ],
+          "answer": "had"
+        },
+        {
+          "id": "g2",
+          "type": "choice",
+          "prompt": "If she knew the password, she ___ us.",
+          "options": [
+            "would tell",
+            "will tell",
+            "tells"
+          ],
+          "answer": "would tell"
+        },
+        {
+          "id": "g3",
+          "type": "choice",
+          "prompt": "If I ___ you, I'd buy a laptop, not a tablet.",
+          "options": [
+            "were",
+            "am",
+            "would be"
+          ],
+          "answer": "were"
+        },
+        {
+          "id": "g4",
+          "type": "gap",
+          "prompt": "What ___ you do if you lost your phone?",
+          "answer": "would"
+        },
+        {
+          "id": "g5",
+          "type": "choice",
+          "prompt": "Какая ситуация маловероятна?",
+          "options": [
+            "If I met Elon Musk, I'd ask him about Mars.",
+            "If I finish early, I'll call you.",
+            "If it rains, we'll stay in."
+          ],
+          "answer": "If I met Elon Musk, I'd ask him about Mars."
+        },
+        {
+          "id": "g6",
+          "type": "choice",
+          "prompt": "Где ошибка?",
+          "options": [
+            "If I would have time, I would learn Python.",
+            "If I had time, I would learn Python.",
+            "I would learn Python if I had time."
+          ],
+          "answer": "If I would have time, I would learn Python.",
+          "explain": "После if — Past Simple, не would."
+        },
+        {
+          "id": "g7",
+          "type": "order",
+          "words": [
+            "I",
+            "If",
+            "spoke",
+            "Japanese",
+            ",",
+            "I could",
+            "work in Tokyo"
+          ],
+          "answer": "If I spoke Japanese , I could work in Tokyo",
+          "ru": "Если бы я говорил по-японски, я мог бы работать в Токио"
+        },
+        {
+          "id": "g8",
+          "type": "gap",
+          "prompt": "If we ___ (not / have) the internet, life would be very different.",
+          "answer": "didn't have"
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-vocabulary-tech",
+      "level": "B1",
+      "unit": 6,
+      "section": "vocabulary",
+      "title": "Screen time, notifications and privacy",
+      "titleRu": "Гаджеты, приложения и цифровая жизнь",
+      "situation": "Вы обсуждаете, как технологии влияют на людей",
+      "explanation": "### Устройства и действия\n- **device** — устройство, **gadget** — гаджет\n- **download / upload**, **install / uninstall**, **update** — обновить\n- **charge** — заряжать, **battery runs out** — батарея садится\n- **back up** — сделать резервную копию\n- **log in / log out**, **sign up** — зарегистрироваться\n\n### Цифровая жизнь\n- **screen time** — время у экрана\n- **notifications** — уведомления, **turn off** — выключить\n- **be addicted to** — зависеть от\n- **social media** — соцсети (неисчисл.: social media **is**…)\n- **privacy** — конфиденциальность, **personal data**\n- **hack / hacker**, **password**, **scam** — мошенничество\n- **fake news**, **algorithm**, **artificial intelligence (AI)**\n\n### Мнение о технологиях\n- **time-saving / time-consuming** — экономящий / отнимающий время\n- **user-friendly** — удобный\n- **out of date / up to date** — устаревший / актуальный",
+      "examples": [
+        "My screen time is over five hours a day — I need to turn off notifications.",
+        "Always back up your photos before you update your phone.",
+        "I'm worried about privacy: these apps collect so much personal data.",
+        "The new version is much more user-friendly."
+      ],
+      "exercises": [
+        {
+          "id": "v1",
+          "type": "choice",
+          "prompt": "Сделать резервную копию — это…",
+          "options": [
+            "back up",
+            "back off",
+            "set up"
+          ],
+          "answer": "back up"
+        },
+        {
+          "id": "v2",
+          "type": "gap",
+          "prompt": "I've turned ___ all notifications. Now I can focus.",
+          "answer": "off"
+        },
+        {
+          "id": "v3",
+          "type": "choice",
+          "prompt": "Social media ___ changed the way we communicate.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": "has"
+        },
+        {
+          "id": "v4",
+          "type": "choice",
+          "prompt": "Удобный для пользователя —…",
+          "options": [
+            "user-friendly",
+            "friendly-used",
+            "easy-user"
+          ],
+          "answer": "user-friendly"
+        },
+        {
+          "id": "v5",
+          "type": "gap",
+          "prompt": "He's addicted ___ video games.",
+          "answer": "to"
+        },
+        {
+          "id": "v6",
+          "type": "choice",
+          "prompt": "Обман с целью украсть деньги — это…",
+          "options": [
+            "a scam",
+            "a spam",
+            "a hack"
+          ],
+          "answer": "a scam"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "device",
+          "ipa": "/dɪˈvaɪs/",
+          "ru": "устройство",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "How many devices do you use?"
+        },
+        {
+          "word": "update",
+          "ipa": "/ʌpˈdeɪt/",
+          "ru": "обновлять",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "Update the app to the latest version."
+        },
+        {
+          "word": "back up",
+          "ipa": "/ˌbæk ˈʌp/",
+          "ru": "сделать резервную копию",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "Back up your files every week."
+        },
+        {
+          "word": "charge",
+          "ipa": "/tʃɑːdʒ/",
+          "ru": "заряжать",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "I forgot to charge my phone."
+        },
+        {
+          "word": "sign up",
+          "ipa": "/ˌsaɪn ˈʌp/",
+          "ru": "зарегистрироваться",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "Sign up with your email."
+        },
+        {
+          "word": "screen time",
+          "ipa": "/ˈskriːn taɪm/",
+          "ru": "время у экрана",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "Kids' screen time should be limited."
+        },
+        {
+          "word": "notification",
+          "ipa": "/ˌnəʊtɪfɪˈkeɪʃən/",
+          "ru": "уведомление",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "I get hundreds of notifications a day."
+        },
+        {
+          "word": "addicted",
+          "ipa": "/əˈdɪktɪd/",
+          "ru": "зависимый",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "Are you addicted to your phone?"
+        },
+        {
+          "word": "social media",
+          "ipa": "/ˌsəʊʃəl ˈmiːdiə/",
+          "ru": "соцсети",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "I'm not on social media."
+        },
+        {
+          "word": "privacy",
+          "ipa": "/ˈprɪvəsi/",
+          "ru": "конфиденциальность, личное пространство",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "Check your privacy settings."
+        },
+        {
+          "word": "personal data",
+          "ipa": "/ˌpɜːsənəl ˈdeɪtə/",
+          "ru": "персональные данные",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "They sell your personal data."
+        },
+        {
+          "word": "scam",
+          "ipa": "/skæm/",
+          "ru": "мошенничество",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "That email is a scam."
+        },
+        {
+          "word": "user-friendly",
+          "ipa": "/ˌjuːzə ˈfrendli/",
+          "ru": "удобный",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "The interface is very user-friendly."
+        },
+        {
+          "word": "time-consuming",
+          "ipa": "/ˈtaɪm kənˌsjuːmɪŋ/",
+          "ru": "отнимающий много времени",
+          "level": "B1",
+          "tags": [
+            "opinions"
+          ],
+          "example": "Checking emails is time-consuming."
+        },
+        {
+          "word": "out of date",
+          "ipa": "/ˌaʊt əv ˈdeɪt/",
+          "ru": "устаревший",
+          "level": "B1",
+          "tags": [
+            "opinions"
+          ],
+          "example": "My laptop is completely out of date."
+        },
+        {
+          "word": "artificial intelligence",
+          "ipa": "/ˌɑːtɪfɪʃəl ɪnˈtelɪdʒəns/",
+          "ru": "искусственный интеллект",
+          "level": "B1",
+          "tags": [
+            "technology"
+          ],
+          "example": "Artificial intelligence is changing many jobs."
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-phonetics-d-contraction",
+      "level": "B1",
+      "unit": 6,
+      "section": "phonetics",
+      "title": "I'd, you'd, we'd: hearing would",
+      "titleRu": "Как услышать сокращение 'd",
+      "situation": "В быстрой речи would почти не слышно",
+      "explanation": "**would** в утверждениях почти всегда сокращается до **'d** — одного звука /d/.\n\n### Произношение\n- I'd /aɪd/, you'd /juːd/, he'd /hiːd/, she'd /ʃiːd/, we'd /wiːd/, they'd /ðeɪd/\n- it'd /ˈɪtəd/ — здесь появляется гласный\n\n### Проблема: 'd перед согласной почти исчезает\n- I'**d** buy → «айбай»: d сливается с b.\n- I'**d** like → «айлайк»: проглатывается.\n- Поэтому **I like** и **I'd like** звучат очень похоже. Ищите подсказки в контексте: if, wish, would you…?\n\n### 'd = would или had?\n- I'**d** go — после 'd глагол в первой форме → **would**\n- I'**d** gone — после 'd третья форма → **had**\n\n### Ударение\nВ отрицании would становится сильным: I **wouldn't** /ˈwʊdənt/ do that.",
+      "examples": [
+        "If I had time, I'd learn to code.",
+        "I'd like a new laptop.",
+        "She'd never use that app."
+      ],
+      "minimalPairs": [
+        {
+          "a": "I like",
+          "b": "I'd like",
+          "ipaA": "/aɪ laɪk/",
+          "ipaB": "/aɪd laɪk/"
+        },
+        {
+          "a": "we go",
+          "b": "we'd go",
+          "ipaA": "/wiː ɡəʊ/",
+          "ipaB": "/wiːd ɡəʊ/"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "p1",
+          "type": "listen",
+          "audio": "I'd like a new phone.",
+          "prompt": "Что вы услышали?",
+          "options": [
+            "I'd like a new phone.",
+            "I like a new phone.",
+            "I liked a new phone."
+          ],
+          "answer": "I'd like a new phone."
+        },
+        {
+          "id": "p2",
+          "type": "listen",
+          "audio": "We'd go if we had time.",
+          "prompt": "Что вы услышали?",
+          "options": [
+            "We'd go if we had time.",
+            "We go if we have time.",
+            "We'll go if we have time."
+          ],
+          "answer": "We'd go if we had time."
+        },
+        {
+          "id": "p3",
+          "type": "choice",
+          "prompt": "Что значит 'd в «She'd already left»?",
+          "options": [
+            "had",
+            "would"
+          ],
+          "answer": "had",
+          "explain": "После 'd третья форма left — значит had."
+        },
+        {
+          "id": "p4",
+          "type": "choice",
+          "prompt": "Что значит 'd в «She'd help you»?",
+          "options": [
+            "would",
+            "had"
+          ],
+          "answer": "would"
+        },
+        {
+          "id": "p5",
+          "type": "listen",
+          "audio": "I wouldn't do that.",
+          "prompt": "Что вы услышали?",
+          "options": [
+            "I wouldn't do that.",
+            "I won't do that.",
+            "I didn't do that."
+          ],
+          "answer": "I wouldn't do that."
+        },
+        {
+          "id": "p6",
+          "type": "choice",
+          "prompt": "Как звучит «it'd»?",
+          "options": [
+            "/ˈɪtəd/",
+            "/ɪtd/",
+            "/ɪt wʊd/"
+          ],
+          "answer": "/ˈɪtəd/"
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-spelling-advice-advise",
+      "level": "B1",
+      "unit": 6,
+      "section": "spelling",
+      "title": "Advice or advise? Practice or practise?",
+      "titleRu": "Существительное с c, глагол с s",
+      "situation": "Вы пишете совет и путаете похожие слова",
+      "explanation": "В британском английском некоторые пары различаются одной буквой: **c — существительное**, **s — глагол**.\n\n### advice / advise\n- **advice** /ədˈvaɪs/ — совет (сущ., **неисчисляемое**!): Can you give me some **advice**? ✗ an advice, ✗ advices\n- **advise** /ədˈvaɪz/ — советовать (глагол): I **advise** you to wait.\n- Звучат по-разному: c = /s/, s = /z/.\n\n### practice / practise (брит.)\n- **practice** — практика (сущ.): It takes a lot of **practice**.\n- **practise** — практиковаться (глагол): I **practise** every day.\n- В американском — **practice** в обоих случаях.\n\n### licence / license (брит.)\n- driving **licence** (сущ.) / to **license** (глагол)\n\n### Подсказка\nВ слове **ice** есть **c** — и ice тоже существительное.",
+      "examples": [
+        "My teacher gave me some good advice.",
+        "I'd advise you to back up your files.",
+        "I practise coding every evening — practice makes perfect."
+      ],
+      "exercises": [
+        {
+          "id": "s1",
+          "type": "choice",
+          "prompt": "Can I give you some ___?",
+          "options": [
+            "advice",
+            "advise",
+            "advices"
+          ],
+          "answer": "advice"
+        },
+        {
+          "id": "s2",
+          "type": "choice",
+          "prompt": "I'd ___ you to change your password.",
+          "options": [
+            "advise",
+            "advice"
+          ],
+          "answer": "advise"
+        },
+        {
+          "id": "s3",
+          "type": "choice",
+          "prompt": "Где ошибка?",
+          "options": [
+            "She gave me an advice.",
+            "She gave me some advice.",
+            "She gave me a piece of advice."
+          ],
+          "answer": "She gave me an advice."
+        },
+        {
+          "id": "s4",
+          "type": "choice",
+          "prompt": "I need more ___ before the exam. (сущ.)",
+          "options": [
+            "practice",
+            "practise"
+          ],
+          "answer": "practice"
+        },
+        {
+          "id": "s5",
+          "type": "dictation",
+          "text": "Thanks for the advice.",
+          "hint": "Существительное — с c"
+        },
+        {
+          "id": "s6",
+          "type": "dictation",
+          "text": "I practise speaking every day.",
+          "hint": "Британский глагол — с s"
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-reading-digital-detox",
+      "level": "B1",
+      "unit": 6,
+      "section": "reading",
+      "title": "A month without a smartphone",
+      "titleRu": "Месяц без смартфона",
+      "situation": "Личная колонка журналиста",
+      "explanation": "Это личный опыт с выводами. Отмечайте, что автору далось трудно, что неожиданно понравилось и что он решил в итоге. Ответы на вопросы о мнении часто стоят в конце абзаца.",
+      "text": "Last March, my editor asked me a question that changed my month: «Could you live without your smartphone for thirty days?» I laughed. Of course I could. I'm a grown-up. Then I checked my screen time: six hours and twelve minutes a day.\n\nI swapped my phone for a basic model that could only call and send texts. The first week was awful. I reached for my pocket every few minutes, like a smoker looking for cigarettes. I couldn't use maps, so I got lost twice on the way to meetings. I couldn't pay by phone, so I had to find an ATM — something I hadn't done for years.\n\nIn the second week, something strange happened: I got bored. Properly bored, the way I used to be as a child. And while I was bored on the bus, I started noticing things — people's faces, old buildings, a café I'd walked past a hundred times. I read two novels. I called my grandmother instead of sending her a message, and we talked for an hour.\n\nBy the end of the month, I was sleeping better and I felt calmer. But I also realised how much modern life depends on smartphones. Banking, tickets, even my child's school chat — everything is in an app.\n\nSo did I go back? Yes. But I've made some changes. I've deleted social media from my phone and turned off all notifications except calls. If I hadn't done the experiment, I'd never have noticed how much of my life I was giving away. My screen time is now under two hours.",
+      "exercises": [
+        {
+          "id": "r1",
+          "type": "choice",
+          "prompt": "What was the writer's screen time before the experiment?",
+          "options": [
+            "Over six hours a day",
+            "About two hours a day",
+            "Thirty minutes a day"
+          ],
+          "answer": "Over six hours a day"
+        },
+        {
+          "id": "r2",
+          "type": "choice",
+          "prompt": "What could the basic phone do?",
+          "options": [
+            "Only call and send texts",
+            "Call and use maps",
+            "Pay and send texts"
+          ],
+          "answer": "Only call and send texts"
+        },
+        {
+          "id": "r3",
+          "type": "choice",
+          "prompt": "What happened in the second week?",
+          "options": [
+            "He got bored and started noticing things.",
+            "He bought a new smartphone.",
+            "He stopped going to meetings."
+          ],
+          "answer": "He got bored and started noticing things."
+        },
+        {
+          "id": "r4",
+          "type": "choice",
+          "prompt": "What did he do instead of messaging his grandmother?",
+          "options": [
+            "He called her.",
+            "He visited her.",
+            "He wrote her a letter."
+          ],
+          "answer": "He called her."
+        },
+        {
+          "id": "r5",
+          "type": "choice",
+          "prompt": "What did he realise at the end?",
+          "options": [
+            "Modern life depends a lot on smartphones.",
+            "Smartphones are useless.",
+            "He doesn't need a phone at all."
+          ],
+          "answer": "Modern life depends a lot on smartphones."
+        },
+        {
+          "id": "r6",
+          "type": "choice",
+          "prompt": "Which change has he made?",
+          "options": [
+            "He deleted social media from his phone.",
+            "He went back to the basic phone.",
+            "He stopped using banking apps."
+          ],
+          "answer": "He deleted social media from his phone."
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-listening-debate",
+      "level": "B1",
+      "unit": 6,
+      "section": "listening",
+      "title": "Would you let AI choose for you?",
+      "titleRu": "Доверили бы вы выбор ИИ?",
+      "situation": "Двое коллег спорят об искусственном интеллекте за обедом",
+      "explanation": "Это спор с разными позициями. Отмечайте аргументы каждого и обращайте внимание на 'd — его легко пропустить.",
+      "dialogue": [
+        {
+          "speaker": "Kate",
+          "text": "I read that some people now use AI to plan their whole day — meals, workouts, even what to say on dates."
+        },
+        {
+          "speaker": "Amir",
+          "text": "Honestly, I'd love that. If an app planned my meals, I'd save at least an hour a day."
+        },
+        {
+          "speaker": "Kate",
+          "text": "Really? I wouldn't trust it. If an algorithm decided everything, I'd feel like a robot."
+        },
+        {
+          "speaker": "Amir",
+          "text": "But we already let algorithms choose our music and films. What's the difference?"
+        },
+        {
+          "speaker": "Kate",
+          "text": "That's exactly my point. Have you noticed that you only listen to the same kind of music now? Algorithms keep you in a bubble."
+        },
+        {
+          "speaker": "Amir",
+          "text": "Fair point. But for boring things, like shopping lists or replying to simple emails, it's really time-saving."
+        },
+        {
+          "speaker": "Kate",
+          "text": "OK, for boring things, maybe. But I'd never let it write a message to my mum."
+        },
+        {
+          "speaker": "Amir",
+          "text": "Ha! She'd notice immediately. It'd be far too polite."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l1",
+          "type": "choice",
+          "prompt": "What would Amir like AI to do?",
+          "options": [
+            "Plan his meals",
+            "Choose his clothes",
+            "Write to his mother"
+          ],
+          "answer": "Plan his meals"
+        },
+        {
+          "id": "l2",
+          "type": "choice",
+          "prompt": "Why doesn't Kate trust AI planning?",
+          "options": [
+            "She'd feel like a robot.",
+            "It's too expensive.",
+            "It makes mistakes."
+          ],
+          "answer": "She'd feel like a robot."
+        },
+        {
+          "id": "l3",
+          "type": "choice",
+          "prompt": "What problem with algorithms does Kate mention?",
+          "options": [
+            "They keep you in a bubble.",
+            "They steal data.",
+            "They are slow."
+          ],
+          "answer": "They keep you in a bubble."
+        },
+        {
+          "id": "l4",
+          "type": "choice",
+          "prompt": "What do they finally agree on?",
+          "options": [
+            "AI is useful for boring tasks.",
+            "AI should plan everything.",
+            "AI is dangerous."
+          ],
+          "answer": "AI is useful for boring tasks."
+        },
+        {
+          "id": "l5",
+          "type": "listen",
+          "audio": "She'd notice immediately.",
+          "prompt": "Что значит фраза?",
+          "options": [
+            "Она бы сразу заметила.",
+            "Она сразу заметила.",
+            "Она заметит потом."
+          ],
+          "answer": "Она бы сразу заметила."
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-writing-opinion",
+      "level": "B1",
+      "unit": 6,
+      "section": "writing",
+      "title": "An opinion essay: for and against",
+      "titleRu": "Эссе-мнение: за и против",
+      "situation": "Учебное эссе на тему «Smartphones do more harm than good»",
+      "explanation": "### Структура (180–220 слов)\n1. **Введение** — тема + ваше общее мнение: *Nowadays, … Some people believe…, while others… In my view, …*\n2. **Аргумент «за»** + пример: *On the one hand, … For example, …*\n3. **Аргумент «против»** + пример: *On the other hand, … What is more, …*\n4. **Вывод** — повторите мнение другими словами: *To sum up, … / All things considered, …*\n\n### Связки B1\n- **Firstly / Secondly / Finally**\n- **What is more / In addition** — кроме того\n- **However / Nevertheless** — однако\n- **For instance / For example**\n- **As a result / Therefore** — поэтому\n\n### Стиль\nЭссе — формальный текст: без сокращений (do not, it is), без «gonna», без эмоций типа «!!!».",
+      "examples": [
+        "Nowadays, almost everyone owns a smartphone.",
+        "On the one hand, smartphones make our lives easier.",
+        "What is more, they help us stay in touch with our families.",
+        "All things considered, I believe the benefits outweigh the problems."
+      ],
+      "task": {
+        "prompt": "Напишите эссе (180–220 слов) на тему «Smartphones do more harm than good. Do you agree?» Дайте аргументы с обеих сторон и своё мнение.",
+        "checklist": [
+          "Четыре абзаца: введение, за, против, вывод",
+          "Минимум пять связок из урока",
+          "Хотя бы одно second conditional: If we didn't have…, we would…",
+          "Формальный стиль: без сокращений",
+          "advice / advise, practice / practise без ошибок"
+        ],
+        "model": "Nowadays, almost everyone owns a smartphone, and many people spend several hours a day looking at a screen. Some people believe that these devices do more harm than good, while others think they have made life much easier. In my view, the truth is somewhere in between.\n\nOn the one hand, smartphones have clear benefits. Firstly, they save time: we can pay bills, book tickets and find directions in seconds. What is more, they help people stay in touch with friends and relatives who live far away. If we did not have video calls, many families would see each other only once a year.\n\nOn the other hand, smartphones can be harmful. Many people are addicted to social media, and studies show that too much screen time affects sleep and concentration. In addition, apps collect a huge amount of personal data, which is a serious risk to our privacy.\n\nAll things considered, I do not think smartphones themselves are the problem; the way we use them is. Therefore, my advice would be to turn off unnecessary notifications and to set clear limits on screen time."
+      },
+      "exercises": [
+        {
+          "id": "w1",
+          "type": "choice",
+          "prompt": "Какая связка вводит противоположный аргумент?",
+          "options": [
+            "On the other hand",
+            "What is more",
+            "For instance"
+          ],
+          "answer": "On the other hand"
+        },
+        {
+          "id": "w2",
+          "type": "choice",
+          "prompt": "Какое начало подходит для формального эссе?",
+          "options": [
+            "Nowadays, many people…",
+            "OK, so basically…",
+            "Hey! Everyone knows that…"
+          ],
+          "answer": "Nowadays, many people…"
+        },
+        {
+          "id": "w3",
+          "type": "order",
+          "words": [
+            "considered",
+            "All",
+            "things",
+            ",",
+            "I believe",
+            "it is useful"
+          ],
+          "answer": "All things considered , I believe it is useful",
+          "ru": "Учитывая всё сказанное, я считаю это полезным"
+        },
+        {
+          "id": "w4",
+          "type": "choice",
+          "prompt": "Что нельзя в формальном эссе?",
+          "options": [
+            "It's gonna be hard.",
+            "It is going to be difficult.",
+            "However, it is difficult."
+          ],
+          "answer": "It's gonna be hard."
+        }
+      ]
+    },
+    {
+      "id": "b1-u06-speaking-imagine",
+      "level": "B1",
+      "unit": 6,
+      "section": "speaking",
+      "title": "What would you do if…?",
+      "titleRu": "Что бы вы сделали, если бы…?",
+      "situation": "Разговорная игра или вопрос на собеседовании о гипотетической ситуации",
+      "explanation": "### Как отвечать на гипотетический вопрос\n1. Выиграйте время: **That's an interesting question. Let me think…**\n2. Ответ: **I think I'd probably…**\n3. Причина: **because…**\n4. Альтернатива: **Or, if that didn't work, I might…**\n5. Вопрос в ответ: **What about you? What would you do?**\n\n### Мягкость\n- **I'd probably… / I might… / I suppose I'd…**\n- **It depends.** — Смотря как/что.\n- **I've never thought about it, but…**",
+      "examples": [
+        "That's an interesting question. Let me think… I'd probably move to the mountains.",
+        "It depends. If I had enough money, I might not work at all.",
+        "I've never thought about it, but I suppose I'd learn to cook properly."
+      ],
+      "task": {
+        "prompt": "Запишите ответы на три вопроса (в сумме около 2 минут): 1) What would you do if the internet disappeared for a month? 2) If you could invent one gadget, what would it be? 3) If you didn't have to work, how would you spend your time?",
+        "checklist": [
+          "Каждый ответ начинается с фразы для выигрыша времени",
+          "Second conditional без would после if",
+          "'d звучит, а не пропадает: I'd /aɪd/",
+          "Есть probably / might / it depends",
+          "Хотя бы одна причина на каждый ответ"
+        ],
+        "seconds": 120,
+        "model": "What would I do if the internet disappeared for a month? Hmm, that's an interesting question. At first, I'd probably panic, because my whole job is online! But then I suppose I'd go back to paper books and visit friends in person. I might even enjoy it.\n\nIf I could invent one gadget, it'd be a device that translates animals. I'd really like to know what my cat thinks about me — although maybe it's better not to know!\n\nAnd if I didn't have to work… I've never really thought about it. I think I'd travel for a year, learn to play the guitar, and spend more time with my parents, because they're getting older. What about you? What would you do?"
+      },
+      "exercises": [
+        {
+          "id": "sp1",
+          "type": "order",
+          "words": [
+            "an",
+            "That's",
+            "interesting",
+            "question"
+          ],
+          "answer": "That's an interesting question",
+          "ru": "Интересный вопрос"
+        },
+        {
+          "id": "sp2",
+          "type": "choice",
+          "prompt": "Как мягко ответить «Наверное, я бы…»?",
+          "options": [
+            "I'd probably…",
+            "I will surely…",
+            "I do…"
+          ],
+          "answer": "I'd probably…"
+        },
+        {
+          "id": "sp3",
+          "type": "order",
+          "words": [
+            "would",
+            "What",
+            "you",
+            "do",
+            "?"
+          ],
+          "answer": "What would you do ?",
+          "ru": "А ты бы что сделал?"
+        },
+        {
+          "id": "sp4",
+          "type": "choice",
+          "prompt": "«Смотря как / по-разному» — это…",
+          "options": [
+            "It depends.",
+            "It is depending.",
+            "It's dependent."
+          ],
+          "answer": "It depends."
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "t1",
+      "type": "choice",
+      "prompt": "If I ___ more time, I'd learn to code.",
+      "options": [
+        "had",
+        "have",
+        "would have"
+      ],
+      "answer": "had"
+    },
+    {
+      "id": "t2",
+      "type": "choice",
+      "prompt": "If you lost your phone, what ___ you do?",
+      "options": [
+        "would",
+        "will",
+        "did"
+      ],
+      "answer": "would"
+    },
+    {
+      "id": "t3",
+      "type": "choice",
+      "prompt": "If I ___ you, I'd turn off notifications.",
+      "options": [
+        "were",
+        "am",
+        "would be"
+      ],
+      "answer": "were"
+    },
+    {
+      "id": "t4",
+      "type": "choice",
+      "prompt": "If it rains tomorrow, we ___ stay at home.",
+      "options": [
+        "'ll",
+        "'d",
+        "would"
+      ],
+      "answer": "'ll",
+      "explain": "Реальная ситуация — first conditional."
+    },
+    {
+      "id": "t5",
+      "type": "gap",
+      "prompt": "Always back ___ your files.",
+      "answer": "up"
+    },
+    {
+      "id": "t6",
+      "type": "choice",
+      "prompt": "Social media ___ a big influence on teenagers.",
+      "options": [
+        "has",
+        "have"
+      ],
+      "answer": "has"
+    },
+    {
+      "id": "t7",
+      "type": "choice",
+      "prompt": "Can you give me some ___?",
+      "options": [
+        "advice",
+        "advise",
+        "advices"
+      ],
+      "answer": "advice"
+    },
+    {
+      "id": "t8",
+      "type": "listen",
+      "audio": "I'd buy it if it were cheaper.",
+      "prompt": "Что вы услышали?",
+      "options": [
+        "I'd buy it if it were cheaper.",
+        "I buy it if it's cheaper.",
+        "I'll buy it if it's cheaper."
+      ],
+      "answer": "I'd buy it if it were cheaper."
+    },
+    {
+      "id": "t9",
+      "type": "choice",
+      "prompt": "Удобный —…",
+      "options": [
+        "user-friendly",
+        "friend-using",
+        "useful-friendly"
+      ],
+      "answer": "user-friendly"
+    },
+    {
+      "id": "t10",
+      "type": "dictation",
+      "text": "If I had a robot, I'd never cook."
+    },
+    {
+      "id": "t11",
+      "type": "order",
+      "words": [
+        "the other hand",
+        "On",
+        ",",
+        "it is expensive"
+      ],
+      "answer": "On the other hand , it is expensive"
+    },
+    {
+      "id": "t12",
+      "type": "choice",
+      "prompt": "I'd ___ you to update the app.",
+      "options": [
+        "advise",
+        "advice",
+        "advices"
+      ],
+      "answer": "advise"
+    }
+  ]
+}

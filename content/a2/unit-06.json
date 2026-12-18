@@ -1,0 +1,256 @@
+{
+  "level": "A2",
+  "unit": 6,
+  "title": "Plans for the future",
+  "titleRu": "Планы на будущее",
+  "goal": "Рассказать о планах на выходные, лето и ближайший год; договориться о встрече; сделать предположение и спонтанно что-то пообещать.",
+  "lessons": [
+    {
+      "id": "a2-u06-grammar-future-forms",
+      "level": "A2",
+      "unit": 6,
+      "section": "grammar",
+      "title": "Going to, will or Present Continuous?",
+      "titleRu": "Три способа говорить о будущем",
+      "situation": "Друг спрашивает о планах на лето",
+      "explanation": "В русском одно будущее время, в английском — несколько способов, и выбор зависит от того, **насколько решено** действие.\n\n### be going to — намерение, план\n- I'm **going to** learn to drive this year. — Я собираюсь…\n- Решение принято **заранее**.\n- Также прогноз по очевидным признакам: Look at those clouds! It's **going to** rain.\n\n### Present Continuous — договорённость с датой\n- I'm **meeting** Anna on Friday at six. — Всё назначено, в календаре.\n- We're **flying** to Antalya on 3 July. — Билеты куплены.\n\n### will — решение в момент речи, обещание, мнение о будущем\n- The phone's ringing. — I'**ll** get it! (решил прямо сейчас)\n- I **will** call you tomorrow, I promise.\n- I think it **will** be a great trip. / I **won't** (will not) forget.\n\n### Подсказка\n- Решил только что → **will**\n- Решил раньше → **going to**\n- Договорился с кем-то, есть время → **Present Continuous**",
+      "examples": [
+        "This summer I'm going to visit my grandparents.",
+        "I'm seeing the dentist on Tuesday at 4.",
+        "It's cold in here. — I'll close the window.",
+        "Don't worry, I won't tell anyone.",
+        "I think you'll love Istanbul."
+      ],
+      "exercises": [
+        { "id": "g1", "type": "choice", "prompt": "I've bought paint. I ___ paint my room this weekend.", "options": ["'m going to", "will", "'m painting at once"], "answer": "'m going to", "explain": "План, решение принято заранее." },
+        { "id": "g2", "type": "choice", "prompt": "The bag looks heavy. — Wait, I ___ help you!", "options": ["'ll", "'m going to", "'m helping"], "answer": "'ll", "explain": "Решение в момент речи — will." },
+        { "id": "g3", "type": "choice", "prompt": "We ___ dinner with Tom's parents on Saturday at 7.", "options": ["are having", "will have", "have"], "answer": "are having", "explain": "Договорённость с точным временем." },
+        { "id": "g4", "type": "choice", "prompt": "Look at the sky! It ___ rain.", "options": ["is going to", "will to", "rains"], "answer": "is going to" },
+        { "id": "g5", "type": "gap", "prompt": "I promise I ___ be late again. (will not)", "answer": ["won't", "will not"] },
+        { "id": "g6", "type": "gap", "prompt": "What are you ___ to do after university? (go)", "answer": "going" },
+        { "id": "g7", "type": "order", "words": ["are", "What", "doing", "you", "this weekend", "?"], "answer": "What are you doing this weekend ?", "ru": "Что ты делаешь (планируешь) в эти выходные?" },
+        { "id": "g8", "type": "choice", "prompt": "I think Real Madrid ___ win tonight.", "options": ["will", "are winning", "win"], "answer": "will", "explain": "Мнение о будущем — I think … will." }
+      ]
+    },
+    {
+      "id": "a2-u06-vocabulary-plans",
+      "level": "A2",
+      "unit": 6,
+      "section": "vocabulary",
+      "title": "Goals, dreams and arrangements",
+      "titleRu": "Цели, мечты и договорённости",
+      "situation": "Новогодние обещания и планы на год",
+      "explanation": "### Планы и цели\n- **plan** — план; планировать, **goal** — цель, **dream** — мечта\n- **hope to** — надеяться, **would like to** — хотелось бы\n- **I'm thinking of…ing** — подумываю о том, чтобы…\n- **New Year's resolution** — новогоднее обещание себе\n\n### Жизненные шаги\n- **get a job / change jobs** — найти / сменить работу\n- **get a promotion** — получить повышение\n- **learn to drive / pass a driving test**\n- **save money** — копить, **take a course** — пройти курс\n- **get married, start a family** — пожениться, завести семью\n\n### Договорённости\n- **Are you free on…?**\n- **I've got plans.** / **I'm busy.**\n- **Let's make it 7.** — Давай в 7.\n- **put off / postpone** — откладывать, **cancel** — отменять",
+      "examples": [
+        "My New Year's resolution is to save money for a car.",
+        "I'm thinking of taking a photography course.",
+        "I hope to get a promotion next year.",
+        "Sorry, I've got plans on Friday. Can we make it Saturday?"
+      ],
+      "exercises": [
+        { "id": "v1", "type": "choice", "prompt": "I'm thinking of ___ jobs.", "options": ["changing", "change", "to change"], "answer": "changing" },
+        { "id": "v2", "type": "gap", "prompt": "I'm trying to ___ money for a holiday. (копить)", "answer": "save" },
+        { "id": "v3", "type": "choice", "prompt": "Новогоднее обещание себе — это…", "options": ["New Year's resolution", "New Year's promise card", "New Year's goal list"], "answer": "New Year's resolution" },
+        { "id": "v4", "type": "gap", "prompt": "I hope ___ visit Japan one day.", "answer": "to" },
+        { "id": "v5", "type": "choice", "prompt": "Перенести встречу на потом — это…", "options": ["put off", "put on", "take off"], "answer": "put off" },
+        { "id": "v6", "type": "choice", "prompt": "Повышение на работе — это…", "options": ["a promotion", "a progress", "a raise of job"], "answer": "a promotion" }
+      ],
+      "vocab": [
+        { "word": "plan", "ipa": "/plæn/", "ru": "план; планировать", "level": "A2", "tags": ["future"], "example": "What are your plans for summer?" },
+        { "word": "goal", "ipa": "/ɡəʊl/", "ru": "цель", "level": "A2", "tags": ["future"], "example": "My goal is to speak English fluently." },
+        { "word": "dream", "ipa": "/driːm/", "ru": "мечта; мечтать", "level": "A2", "tags": ["future"], "example": "It's my dream to see Iceland." },
+        { "word": "hope", "ipa": "/həʊp/", "ru": "надеяться", "level": "A2", "tags": ["future"], "example": "I hope to finish soon." },
+        { "word": "resolution", "ipa": "/ˌrezəˈluːʃən/", "ru": "решение, обещание себе", "level": "A2", "tags": ["future"], "example": "What's your New Year's resolution?" },
+        { "word": "save money", "ipa": "/ˌseɪv ˈmʌni/", "ru": "копить деньги", "level": "A2", "tags": ["money"], "example": "We're saving money for a flat." },
+        { "word": "promotion", "ipa": "/prəˈməʊʃən/", "ru": "повышение (по службе)", "level": "A2", "tags": ["work"], "example": "She got a promotion last month." },
+        { "word": "course", "ipa": "/kɔːs/", "ru": "курс (обучения)", "level": "A2", "tags": ["study"], "example": "I'm taking a design course." },
+        { "word": "driving test", "ipa": "/ˈdraɪvɪŋ ˌtest/", "ru": "экзамен по вождению", "level": "A2", "tags": ["future"], "example": "I passed my driving test!" },
+        { "word": "get married", "ipa": "/ˌɡet ˈmærid/", "ru": "пожениться", "level": "A2", "tags": ["life"], "example": "They're getting married in June." },
+        { "word": "put off", "ipa": "/ˌpʊt ˈɒf/", "ru": "откладывать", "level": "A2", "tags": ["arrangements"], "example": "Don't put it off until tomorrow." },
+        { "word": "cancel", "ipa": "/ˈkænsəl/", "ru": "отменять", "level": "A2", "tags": ["arrangements"], "example": "We had to cancel the trip." },
+        { "word": "free", "ipa": "/friː/", "ru": "свободный (о времени)", "level": "A2", "tags": ["arrangements"], "example": "Are you free on Thursday?" },
+        { "word": "promise", "ipa": "/ˈprɒmɪs/", "ru": "обещать; обещание", "level": "A2", "tags": ["future"], "example": "I promise I'll call you." },
+        { "word": "probably", "ipa": "/ˈprɒbəbli/", "ru": "вероятно", "level": "A2", "tags": ["future"], "example": "I'll probably stay at home." },
+        { "word": "one day", "ipa": "/ˈwʌn deɪ/", "ru": "когда-нибудь", "level": "A2", "tags": ["future"], "example": "One day I'll write a book." }
+      ]
+    },
+    {
+      "id": "a2-u06-phonetics-contractions",
+      "level": "A2",
+      "unit": 6,
+      "section": "phonetics",
+      "title": "I'll, won't, gonna: contractions in speech",
+      "titleRu": "Сокращения в речи: I'll, won't, gonna",
+      "situation": "Вы слушаете, как носители говорят о планах, и не узнаёте слова",
+      "explanation": "В живой речи формы будущего сильно сжимаются.\n\n### 'll\n- I'**ll** /aɪl/ — почти как «айл», you'**ll** /juːl/, it'**ll** /ˈɪtəl/\n- Звук **l** тёмный, язык в конце касается зубов.\n\n### won't или want?\n- **won't** /wəʊnt/ — «уоунт», как в слове **don't**\n- **want** /wɒnt/ — «уонт», короткое «о»\n- I **won't** go. (не пойду) — I **want** to go. (хочу пойти)\n\n### going to → gonna\n- В быстрой речи **going to** звучит как **gonna** /ˈɡʌnə/: I'm **gonna** call him.\n- Говорить так можно, а **писать** — только в неформальных сообщениях. В письме пишите going to.\n- Работает только для будущего: I'm going **to** the shop (идти куда-то) не сокращается до gonna!",
+      "examples": [
+        "I'll call you later.",
+        "I won't be late, I promise.",
+        "I'm gonna stay at home tonight."
+      ],
+      "minimalPairs": [
+        { "a": "won't", "b": "want", "ipaA": "/wəʊnt/", "ipaB": "/wɒnt/" },
+        { "a": "I'll", "b": "I", "ipaA": "/aɪl/", "ipaB": "/aɪ/" }
+      ],
+      "exercises": [
+        { "id": "p1", "type": "listen", "audio": "I won't go.", "prompt": "Что вы услышали?", "options": ["I won't go.", "I want to go."], "answer": "I won't go." },
+        { "id": "p2", "type": "listen", "audio": "I want to go.", "prompt": "Что вы услышали?", "options": ["I won't go.", "I want to go."], "answer": "I want to go." },
+        { "id": "p3", "type": "listen", "audio": "I'll call you tomorrow.", "prompt": "Что вы услышали?", "options": ["I'll call you tomorrow.", "I call you tomorrow.", "I called you tomorrow."], "answer": "I'll call you tomorrow." },
+        { "id": "p4", "type": "choice", "prompt": "Где можно сказать «gonna»?", "options": ["I'm going to buy a car.", "I'm going to the park.", "She's going to school."], "answer": "I'm going to buy a car.", "explain": "gonna — только going to + глагол." },
+        { "id": "p5", "type": "choice", "prompt": "Как звучит «won't»?", "options": ["Как don't: /wəʊnt/", "Как want: /wɒnt/", "Как went: /went/"], "answer": "Как don't: /wəʊnt/" },
+        { "id": "p6", "type": "listen", "audio": "It'll be fine.", "prompt": "Что вы услышали?", "options": ["It'll be fine.", "It is fine.", "It was fine."], "answer": "It'll be fine." }
+      ]
+    },
+    {
+      "id": "a2-u06-spelling-apostrophe",
+      "level": "A2",
+      "unit": 6,
+      "section": "spelling",
+      "title": "Won't, can't, I'll: apostrophes in contractions",
+      "titleRu": "Апостроф в сокращениях",
+      "situation": "Вы пишете в мессенджере о планах",
+      "explanation": "Апостроф ставится **на место пропущенных букв**, а не между словами.\n\n### Стандартные сокращения\n- I will → **I'll**, you will → **you'll**, we will → **we'll**\n- will not → **won't** (особая форма!), cannot → **can't**\n- do not → **don't**, does not → **doesn't**\n- is not → **isn't**, are not → **aren't**\n- I am → **I'm**, they are → **they're**\n\n### Ошибки\n- «do'nt» → **don't** (пропало o, апостроф на его месте)\n- «wo'nt» → **won't**\n- «Ill» без апострофа — это слово ill (больной)!\n\n### Когда не сокращать\nВ официальных письмах полные формы выглядят лучше: **I will**, **I do not**.",
+      "examples": [
+        "I'll be there at six. Don't wait for me.",
+        "We won't be at home this weekend.",
+        "They're going to visit us, but they can't stay long."
+      ],
+      "exercises": [
+        { "id": "s1", "type": "choice", "prompt": "will not = ?", "options": ["won't", "willn't", "wo'nt"], "answer": "won't" },
+        { "id": "s2", "type": "choice", "prompt": "Как правильно?", "options": ["don't", "do'nt", "dont'"], "answer": "don't" },
+        { "id": "s3", "type": "gap", "prompt": "they are = ___", "answer": "they're" },
+        { "id": "s4", "type": "gap", "prompt": "we will = ___", "answer": "we'll" },
+        { "id": "s5", "type": "dictation", "text": "I'll call you when I'm free.", "hint": "Два сокращения" },
+        { "id": "s6", "type": "dictation", "text": "We won't be late.", "hint": "won't — особая форма" }
+      ]
+    },
+    {
+      "id": "a2-u06-reading-gap-year",
+      "level": "A2",
+      "unit": 6,
+      "section": "reading",
+      "title": "My gap year plan",
+      "titleRu": "План на год перерыва",
+      "situation": "Студентка рассказывает в блоге о планах на год",
+      "explanation": "В тексте разные формы будущего. Обратите внимание, что уже точно решено и назначено, а что пока только надежда или предположение.",
+      "text": "Next month I'm finishing university, and I've decided not to start work immediately. Instead, I'm going to take a gap year. My parents weren't happy at first, but now they understand.\n\nThe plan has three parts. First, I'm working in my uncle's café from July to October. I've already agreed the dates with him, and I'm going to save every penny.\n\nThen, in November, I'm flying to Vietnam. I've already booked the ticket! I'm going to volunteer at a school in a small village near Hue for three months. I'll probably teach English to children, but I don't know the details yet.\n\nAfter Vietnam, I'm not sure. I'd like to travel around Asia, maybe Thailand and Malaysia, but it depends on money. I think I'll come home in May or June.\n\nWhat will I do after that? I hope to get a job in international development. I think this year will help me: I'll learn about other cultures, I'll become more independent, and maybe I'll learn a bit of Vietnamese! People say a gap year is a waste of time. I'm going to prove them wrong.",
+      "exercises": [
+        { "id": "r1", "type": "choice", "prompt": "What is the writer doing from July to October?", "options": ["Working in her uncle's café", "Travelling in Asia", "Studying at university"], "answer": "Working in her uncle's café" },
+        { "id": "r2", "type": "choice", "prompt": "What has she already booked?", "options": ["A ticket to Vietnam", "A hotel in Thailand", "A Vietnamese course"], "answer": "A ticket to Vietnam" },
+        { "id": "r3", "type": "gap", "prompt": "She is going to volunteer for ___ months.", "answer": ["three", "3"] },
+        { "id": "r4", "type": "choice", "prompt": "Is the plan after Vietnam fixed?", "options": ["No, it depends on money.", "Yes, everything is booked.", "Yes, she's going home in November."], "answer": "No, it depends on money." },
+        { "id": "r5", "type": "choice", "prompt": "What kind of job does she hope to get?", "options": ["In international development", "In a café", "As a tour guide"], "answer": "In international development" },
+        { "id": "r6", "type": "choice", "prompt": "How did her parents feel at first?", "options": ["They weren't happy.", "They were excited.", "They wanted to go too."], "answer": "They weren't happy." }
+      ]
+    },
+    {
+      "id": "a2-u06-listening-arrange",
+      "level": "A2",
+      "unit": 6,
+      "section": "listening",
+      "title": "Finding a time to meet",
+      "titleRu": "Ищем время для встречи",
+      "situation": "Двое друзей пытаются найти свободный вечер",
+      "explanation": "Слушайте, у кого какие договорённости. Каждый раз, когда звучит Present Continuous с днём недели, — это занятое время.",
+      "dialogue": [
+        { "speaker": "Kamila", "text": "Hey Tom, we should celebrate your new job! Are you free this week?" },
+        { "speaker": "Tom", "text": "Thanks! Let me check… On Tuesday I'm having dinner with my parents." },
+        { "speaker": "Kamila", "text": "And Wednesday?" },
+        { "speaker": "Tom", "text": "I'm playing football on Wednesday. What about Thursday?" },
+        { "speaker": "Kamila", "text": "Oh, I'm working late on Thursday. We're launching a new project." },
+        { "speaker": "Tom", "text": "Friday, then? I'm not doing anything on Friday." },
+        { "speaker": "Kamila", "text": "Friday's perfect. Where shall we go?" },
+        { "speaker": "Tom", "text": "There's a new Georgian restaurant near the station. I'll book a table." },
+        { "speaker": "Kamila", "text": "Great. Seven o'clock?" },
+        { "speaker": "Tom", "text": "Let's make it half past seven. I'm going to the gym after work." },
+        { "speaker": "Kamila", "text": "OK, half past seven on Friday. I'll bring a small present!" }
+      ],
+      "exercises": [
+        { "id": "l1", "type": "choice", "prompt": "Why are they meeting?", "options": ["To celebrate Tom's new job", "For Kamila's birthday", "To discuss a project"], "answer": "To celebrate Tom's new job" },
+        { "id": "l2", "type": "choice", "prompt": "What is Tom doing on Wednesday?", "options": ["Playing football", "Having dinner with his parents", "Working late"], "answer": "Playing football" },
+        { "id": "l3", "type": "choice", "prompt": "Why is Kamila busy on Thursday?", "options": ["She's working late.", "She's going to the gym.", "She's meeting her parents."], "answer": "She's working late." },
+        { "id": "l4", "type": "choice", "prompt": "What time are they meeting?", "options": ["7:30", "7:00", "6:30"], "answer": "7:30" },
+        { "id": "l5", "type": "listen", "audio": "I'll book a table.", "prompt": "Что сделает Том?", "options": ["Забронирует столик", "Купит книгу", "Позвонит позже"], "answer": "Забронирует столик" }
+      ]
+    },
+    {
+      "id": "a2-u06-writing-plans",
+      "level": "A2",
+      "unit": 6,
+      "section": "writing",
+      "title": "My plans for next year",
+      "titleRu": "Мои планы на следующий год",
+      "situation": "Пост для разговорного клуба: «My plans for next year»",
+      "explanation": "### Структура\n1. Вступление: **Next year is going to be a big year for me.**\n2. Точно решённое: **I'm going to… / I've already booked…, so I'm…ing on…**\n3. Надежды и мечты: **I hope to… / I'd like to… / I'm thinking of…ing**\n4. Предположения: **I think it will… / It probably won't be easy, but…**\n5. Вывод: **Wish me luck!**\n\n### Слова уверенности\n**definitely** — точно, **probably** — вероятно, **maybe / perhaps** — возможно.\nПорядок: I'll **definitely** / I'll **probably** — но **Perhaps** I'll… / **Maybe** I'll…",
+      "examples": [
+        "Next year I'm definitely going to pass my driving test.",
+        "I'm starting a new job on 1 February.",
+        "I'll probably move to a bigger flat, but it won't be easy."
+      ],
+      "task": {
+        "prompt": "Напишите пост (90–110 слов) о планах на следующий год: что точно решено, что назначено, о чём мечтаете, и ваши предположения.",
+        "checklist": [
+          "Все три формы будущего: going to, Present Continuous, will",
+          "Есть hope to / would like to / thinking of…ing",
+          "definitely / probably на правильном месте",
+          "Апострофы в сокращениях без ошибок",
+          "Есть вывод"
+        ],
+        "model": "Next year is going to be a big year for me. First, I'm going to get my B1 certificate in English — I've already started an exam course. I'm taking the exam on 15 May. In summer my brother is getting married, so I'm flying to Dushanbe for the wedding. I'd also like to change jobs. I'm thinking of applying to international companies, and I hope to have my first interview in English by autumn. It probably won't be easy, but I think I'll be ready. And one more dream: I'd love to run a half marathon. Wish me luck!"
+      },
+      "exercises": [
+        { "id": "w1", "type": "choice", "prompt": "Как правильно?", "options": ["I'll probably stay.", "I probably'll stay.", "Probably I'll to stay."], "answer": "I'll probably stay." },
+        { "id": "w2", "type": "gap", "prompt": "I'm thinking of ___ a course. (take)", "answer": "taking" },
+        { "id": "w3", "type": "order", "words": ["going", "I'm", "to", "learn", "definitely", "to drive"], "answer": "I'm definitely going to learn to drive", "ru": "Я точно научусь водить" },
+        { "id": "w4", "type": "choice", "prompt": "Как пожелать себе удачи в конце поста?", "options": ["Wish me luck!", "Say me luck!", "Luck to me please!"], "answer": "Wish me luck!" }
+      ]
+    },
+    {
+      "id": "a2-u06-speaking-plans",
+      "level": "A2",
+      "unit": 6,
+      "section": "speaking",
+      "title": "Talk about your plans",
+      "titleRu": "Расскажите о планах",
+      "situation": "Small talk перед праздниками и отпуском",
+      "explanation": "### Вопросы о планах\n- **Have you got any plans for the weekend / the holidays?**\n- **What are you doing on Saturday?**\n- **Are you going anywhere this summer?**\n\n### Ответы\n- **Nothing special. I'm just going to relax.**\n- **Actually, I'm going to…**\n- **I haven't decided yet. I might…** — Ещё не решил. Может быть…\n\n### Предложить и пообещать\n- **Why don't we…? / Shall we…?**\n- **I'll text you the address.** — Скину адрес.",
+      "examples": [
+        "Have you got any plans for the holidays? — Not yet. I might go to the mountains.",
+        "What are you doing on Saturday? — I'm helping my brother move.",
+        "Shall we meet for coffee next week? — Sure, I'll text you."
+      ],
+      "task": {
+        "prompt": "Запишите рассказ (до 90 секунд): что вы делаете в эти выходные (договорённости), что собираетесь сделать этим летом (планы), чего хотели бы достичь через 5 лет (мечты и предположения). Закончите вопросом собеседнику.",
+        "checklist": [
+          "Present Continuous для выходных",
+          "going to для планов",
+          "will / I think … will для предположений",
+          "won't и want звучат по-разному",
+          "Вопрос в конце"
+        ],
+        "seconds": 90,
+        "model": "This weekend is quite busy. On Saturday I'm helping my friend move to a new flat, and on Sunday I'm having lunch with my parents. This summer I'm going to take two weeks off and go to the Pamir mountains — I've wanted to do it for years. In five years? I hope to work for an international company, and I think I'll speak English much better by then. I probably won't live in the same city, but who knows! What about you? Have you got any plans for the summer?"
+      },
+      "exercises": [
+        { "id": "sp1", "type": "order", "words": ["any", "you", "Have", "plans", "got", "?"], "answer": "Have you got any plans ?", "ru": "У тебя есть планы?" },
+        { "id": "sp2", "type": "choice", "prompt": "Вы ещё не решили. Что сказать?", "options": ["I haven't decided yet.", "I don't decide.", "I not decided."], "answer": "I haven't decided yet." },
+        { "id": "sp3", "type": "order", "words": ["we", "Shall", "for coffee", "meet", "?"], "answer": "Shall we meet for coffee ?", "ru": "Встретимся на кофе?" },
+        { "id": "sp4", "type": "choice", "prompt": "Вы обещаете скинуть адрес. Что сказать?", "options": ["I'll text you the address.", "I'm texting you the address next.", "I text you address."], "answer": "I'll text you the address." }
+      ]
+    }
+  ],
+  "test": [
+    { "id": "t1", "type": "choice", "prompt": "I've decided. I ___ learn Spanish.", "options": ["'m going to", "'ll", "learn"], "answer": "'m going to" },
+    { "id": "t2", "type": "choice", "prompt": "There's no milk. — Really? I ___ buy some.", "options": ["'ll", "'m going to", "'m buying"], "answer": "'ll" },
+    { "id": "t3", "type": "choice", "prompt": "I ___ the doctor at 10 tomorrow. It's in my calendar.", "options": ["'m seeing", "'ll see", "see"], "answer": "'m seeing" },
+    { "id": "t4", "type": "gap", "prompt": "Don't worry, I ___ forget. (will not)", "answer": ["won't", "will not"] },
+    { "id": "t5", "type": "choice", "prompt": "I'm thinking of ___ abroad.", "options": ["moving", "move", "to move"], "answer": "moving" },
+    { "id": "t6", "type": "gap", "prompt": "We're trying to ___ money for a car.", "answer": "save" },
+    { "id": "t7", "type": "listen", "audio": "I won't come.", "prompt": "Что вы услышали?", "options": ["I won't come.", "I want to come."], "answer": "I won't come." },
+    { "id": "t8", "type": "choice", "prompt": "Как правильно?", "options": ["won't", "wo'nt", "willn't"], "answer": "won't" },
+    { "id": "t9", "type": "order", "words": ["you", "What", "doing", "are", "tomorrow", "?"], "answer": "What are you doing tomorrow ?" },
+    { "id": "t10", "type": "dictation", "text": "I'm going to visit my parents." },
+    { "id": "t11", "type": "choice", "prompt": "Look at those black clouds! It ___ rain.", "options": ["'s going to", "will", "rains"], "answer": "'s going to" },
+    { "id": "t12", "type": "choice", "prompt": "Как правильно?", "options": ["I'll probably be late.", "I probably will late.", "Probably I'll late."], "answer": "I'll probably be late." }
+  ]
+}
