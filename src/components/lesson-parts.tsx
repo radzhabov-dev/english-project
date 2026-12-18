@@ -40,56 +40,7 @@ export function UnitTest({ testKey, exercises }: { testKey: string; exercises: E
   );
 }
 
-export function DialoguePlayer({ lines }: { lines: { speaker: string; text: string }[] }) {
-  const [showText, setShowText] = useState(false);
-  const [current, setCurrent] = useState<number | null>(null);
-  const speakers = [...new Set(lines.map((l) => l.speaker))];
-
-  async function play(rate: number) {
-    stopSpeaking();
-    for (let i = 0; i < lines.length; i++) {
-      setCurrent(i);
-      // Разные голоса для разных собеседников, если в системе их несколько.
-      await speak(lines[i].text, { rate, voice: speakers.indexOf(lines[i].speaker) });
-    }
-    setCurrent(null);
-  }
-
-  return (
-    <Card>
-      <h2 className="mb-3 font-semibold">Диалог</h2>
-      <div className="flex flex-wrap gap-2">
-        <Button onClick={() => play(0.95)}>
-          <span aria-hidden>▶</span> Слушать
-        </Button>
-        <Button variant="secondary" onClick={() => play(0.7)}>
-          <span aria-hidden>🐢</span> Медленнее
-        </Button>
-        <Button
-          variant="secondary"
-          onClick={() => {
-            stopSpeaking();
-            setCurrent(null);
-          }}
-        >
-          Стоп
-        </Button>
-        <Button variant="ghost" aria-expanded={showText} onClick={() => setShowText((v) => !v)}>
-          {showText ? "Скрыть текст" : "Показать текст"}
-        </Button>
-      </div>
-      {showText && (
-        <ol className="mt-4 space-y-2">
-          {lines.map((l, i) => (
-            <li key={i} className={`rounded-md px-2 py-1 ${current === i ? "bg-accent-soft" : ""}`}>
-              <strong>{l.speaker}:</strong> {l.text}
-            </li>
-          ))}
-        </ol>
-      )}
-    </Card>
-  );
-}
+export { DialoguePlayer } from "./dialogue-player";
 
 export function TaskBlock({
   draftKey,

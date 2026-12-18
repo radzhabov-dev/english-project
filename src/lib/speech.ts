@@ -119,32 +119,109 @@ export function useSavedVoice() {
   );
 }
 
-/** Голос для реплики: 0 — основной (выбранный или лучший), 1, 2… — следующие по качеству, для диалогов. */
-function pickVoice(index = 0, uri = getSavedVoice()): SpeechSynthesisVoice | undefined {
+function mainVoice(uri = getSavedVoice()): SpeechSynthesisVoice | undefined {
   const ranked = voicesCache.length ? voicesCache : readVoices();
-  if (!ranked.length) return undefined;
-  const main = ranked.find((v) => v.voiceURI === uri) ?? ranked[0];
-  if (index === 0) return main;
-  // Второй собеседник — другой голос с тем же акцентом, если есть.
-  const rest = ranked.filter((v) => v !== main);
-  const sameAccent = rest.filter((v) => v.lang === main.lang);
-  const pool = sameAccent.length ? sameAccent : rest;
-  return pool.length ? pool[(index - 1) % pool.length] : main;
+  return ranked.find((v) => v.voiceURI === uri) ?? ranked[0];
 }
 
-export function speak(text: string, { rate = 0.9, voice = 0, voiceURI }: { rate?: number; voice?: number; voiceURI?: string } = {}): Promise<void> {
+// ── Голоса для диалогов: у каждого собеседника свой, без сильного акцента ──
+type Gender = "f" | "m" | undefined;
+
+const FEMALE_SPEAKERS = names([
+  "Aisha", "Dina", "Elena", "Kamila", "Kate", "Lena", "Leyla", "Maria", "Mei", "Mila", "Nina", "Olga",
+  "Sara", "Sofia", "Woman", "Zara", "Anna", "Emma", "Lisa", "Amy", "Jane", "Alice", "Mary",
+]);
+const MALE_SPEAKERS = names([
+  "Amir", "Aziz", "Ben", "Dan", "Daniyar", "Firuz", "James", "Mark", "Max", "Omar", "Pavel", "Rustam",
+  "Tom", "John", "Mike", "Alex", "David", "Man", "Dr Hughes",
+]);
+const FEMALE_VOICES = names([
+  "Google US English", "Samantha", "Karen", "Moira", "Tessa", "Serena", "Ava", "Zoe", "Allison", "Susan",
+  "Nicky", "Kate", "Martha", "Саманта", "Карен", "Мойра", "Тесса", "Серена", "Эва", "Зои", "Эллисон",
+  "Сьюзан", "Ники", "Кейт", "Марта",
+]);
+const MALE_VOICES = names([
+  "Daniel", "Alex", "Evan", "Tom", "Aaron", "Oliver", "Arthur", "Rishi", "Дэниэл", "Алекс", "Эван", "Том",
+  "Аарон", "Оливер", "Артур", "Риши",
+]);
+
+function speakerGender(name: string): Gender {
+  if (FEMALE_SPEAKERS.test(name)) return "f";
+  if (MALE_SPEAKERS.test(name)) return "m";
+  return undefined;
+}
+
+function voiceGender(v: SpeechSynthesisVoice): Gender {
+  const n = v.name.replace(/^Microsoft\s+/i, "");
+  if (/\bfemale\b/i.test(n) || /^(Aria|Jenny|Sonia|Libby|Michelle|Ana|Emma|Natasha|Clara|Ava|Maisie)\b/i.test(n)) return "f";
+  if (/\bmale\b/i.test(n) || /^(Guy|Ryan|Davis|Christopher|Eric|Brian|Andrew|Roger|Steffan|Thomas|William|Liam)\b/i.test(n)) return "m";
+  if (FEMALE_VOICES.test(v.name)) return "f";
+  if (MALE_VOICES.test(v.name)) return "m";
+  return undefined;
+}
+
+// В диалогах только нейтральные американский и британский акценты.
+const CLEAN_ACCENT = /^en[-_](US|GB)$/i;
+
+export type LineVoice = { voice?: SpeechSynthesisVoice; pitch: number };
+
+/**
+ * Голос каждому собеседнику: подходящий по полу, такого же качества, как основной,
+ * с американским или британским произношением. Если хорошего второго голоса нет,
+ * используем основной с другой высотой — это лучше, чем роботизированный голос.
+ */
+export function assignDialogueVoices(speakers: string[]): Record<string, LineVoice> {
+  const main = mainVoice();
+  const out: Record<string, LineVoice> = {};
+  if (!main) {
+    speakers.forEach((s, i) => (out[s] = { pitch: i % 2 ? 0.85 : 1.1 }));
+    return out;
+  }
+  const floor = score(main) - 25;
+  const good = (voicesCache.length ? voicesCache : readVoices()).filter(
+    (v) => v === main || (CLEAN_ACCENT.test(v.lang) && score(v) >= floor),
+  );
+  const used = new Set<SpeechSynthesisVoice>();
+  speakers.forEach((speaker, i) => {
+    const g = speakerGender(speaker) ?? (i % 2 ? "m" : "f");
+    const mainFits = !used.has(main) && (voiceGender(main) ?? g) === g;
+    const pick = mainFits ? main : good.find((v) => !used.has(v) && voiceGender(v) === g);
+    if (pick) {
+      used.add(pick);
+      out[speaker] = { voice: pick, pitch: 1 };
+    } else {
+      // Нет отдельного голоса — тот же основной, но ниже для мужчин и выше для женщин.
+      out[speaker] = { voice: main, pitch: g === "m" ? 0.8 : 1.15 };
+    }
+  });
+  return out;
+}
+
+// Chrome теряет onend, если объект реплики собран сборщиком мусора: держим ссылку.
+let currentUtterance: SpeechSynthesisUtterance | null = null;
+
+export function speak(
+  text: string,
+  { rate = 0.9, voiceURI, voice, pitch = 1 }: { rate?: number; voiceURI?: string; voice?: SpeechSynthesisVoice; pitch?: number } = {},
+): Promise<void> {
   return new Promise((resolve) => {
     if (!speechSupported()) return resolve();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = "en-US";
     u.rate = rate;
-    const v = pickVoice(voice, voiceURI ?? getSavedVoice());
+    u.pitch = pitch;
+    const v = voice ?? mainVoice(voiceURI ?? getSavedVoice());
     if (v) {
       u.voice = v;
       u.lang = v.lang;
     }
-    u.onend = () => resolve();
-    u.onerror = () => resolve();
+    const done = () => {
+      if (currentUtterance === u) currentUtterance = null;
+      resolve();
+    };
+    u.onend = done;
+    u.onerror = done;
+    currentUtterance = u;
     window.speechSynthesis.speak(u);
   });
 }
