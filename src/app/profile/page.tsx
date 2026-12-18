@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { Card, PageTitle } from "@/components/ui";
 import { ProfileStats } from "@/components/profile";
 import { AppearanceSettings } from "@/components/appearance-settings";
+import { VoiceSettings } from "@/components/voice-settings";
 import { AccountCard } from "@/components/account-card";
 import { getCurrentUser } from "@/lib/auth";
 
@@ -17,6 +18,7 @@ export default function ProfilePage() {
       </Suspense>
       <ProfileStats />
       <AppearanceSettings />
+      <VoiceSettings />
     </div>
   );
 }
