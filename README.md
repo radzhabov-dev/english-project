@@ -52,6 +52,18 @@ src/
 
 ## Аккаунты и синхронизация
 - Регистрация и вход по email и паролю: `/register`, `/login`. Пароли хешируются scrypt с солью. Сессия — случайный токен в httpOnly-cookie, в базе хранится только его SHA-256, срок 30 дней.
-- База — встроенная в Node 22.5+ SQLite (`node:sqlite`), файл `data/app.db` (в `.gitignore`), путь меняется переменной `DATABASE_PATH`.
+- База выбирается по переменным окружения (`src/lib/db.ts`):
+  - задан `DATABASE_URL` или `POSTGRES_URL` — Postgres (`src/lib/db-postgres.ts`, драйвер `postgres`). Таблицы создаются сами при первом запросе;
+  - не задан — встроенная в Node 22.5+ SQLite (`node:sqlite`), файл `data/app.db` (в `.gitignore`), путь меняется переменной `DATABASE_PATH`. Удобно для локального запуска без настроек.
 - Прогресс по-прежнему пишется в localStorage. Для вошедшего пользователя `ProgressSync` при загрузке объединяет его с серверной копией (`/api/progress`), затем отправляет изменения через 1,5 с и при закрытии вкладки. Гостевой прогресс при регистрации переносится в аккаунт; при выходе локальная копия очищается.
-- Для бессерверного хостинга (Vercel) файл SQLite не сохраняется: замените функции в `src/lib/db.ts` на Postgres (Neon, Supabase) с теми же сигнатурами.
+
+### Деплой на Vercel с Postgres (Neon)
+На Vercel файловая система временная, поэтому SQLite там не подходит — нужен Postgres.
+
+1. Импортируйте репозиторий в Vercel (Add New → Project).
+2. В проекте откройте Storage → Create Database → Neon (Serverless Postgres) и подключите базу к проекту. Vercel сам добавит `DATABASE_URL` во все окружения.
+   Если база создана отдельно в Neon, добавьте переменную вручную: Settings → Environment Variables → `DATABASE_URL` = строка подключения **с пулером** (хост с `-pooler`, `?sslmode=require`).
+3. Сделайте Redeploy. Таблицы `users`, `sessions`, `progress` создадутся при первом входе или регистрации.
+
+Локально проверить Postgres можно так же: `DATABASE_URL=postgres://… npm run dev`.
+Подойдёт любой Postgres 13+ (Neon, Supabase, свой сервер); драйвер работает без prepared statements, поэтому совместим с пулерами в режиме транзакций.

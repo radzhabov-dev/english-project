@@ -57,11 +57,11 @@ export async function signUp(_prev: AuthState, formData: FormData): Promise<Auth
   if (!parsed.success) return { fieldErrors: fieldErrors(parsed.error), values };
 
   const { name, email, password } = parsed.data;
-  if (findUserByEmail(email)) {
+  if (await findUserByEmail(email)) {
     return { fieldErrors: { email: "Этот email уже зарегистрирован. Войдите в аккаунт." }, values };
   }
   const id = randomUUID();
-  insertUser({ id, email, name, password_hash: await hashPassword(password), created_at: new Date().toISOString() });
+  await insertUser({ id, email, name, password_hash: await hashPassword(password), created_at: new Date().toISOString() });
   await startSession(id);
   redirect(safeNext(formData));
 }
@@ -75,7 +75,7 @@ export async function signIn(_prev: AuthState, formData: FormData): Promise<Auth
   const { email, password } = parsed.data;
   if (isLockedOut(email)) return { error: "Слишком много попыток. Попробуйте через 15 минут.", values };
 
-  const user = findUserByEmail(email);
+  const user = await findUserByEmail(email);
   // Проверяем хеш и для несуществующего email, чтобы время ответа не отличалось.
   const ok = await verifyPassword(password, user?.password_hash ?? (await getDummyHash()));
   if (!user || !ok) {
@@ -96,6 +96,6 @@ export async function deleteAccount() {
   const user = await getCurrentUser();
   if (!user) redirect("/login");
   await endSession();
-  deleteUser(user.id);
+  await deleteUser(user.id);
   redirect("/");
 }

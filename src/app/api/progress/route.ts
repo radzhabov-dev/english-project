@@ -21,7 +21,7 @@ const unauthorized = () => Response.json({ error: "unauthorized" }, { status: 40
 export async function GET() {
   const user = await getCurrentUser();
   if (!user) return unauthorized();
-  const row = readProgress(user.id);
+  const row = await readProgress(user.id);
   return Response.json(
     { data: row ? JSON.parse(row.data) : null, updatedAt: row?.updated_at ?? null },
     { headers: { "Cache-Control": "no-store" } },
@@ -44,6 +44,6 @@ export async function PUT(request: Request) {
   const parsed = ProgressSchema.safeParse(body);
   if (!parsed.success) return Response.json({ error: "invalid progress" }, { status: 400 });
 
-  const updatedAt = writeProgress(user.id, JSON.stringify(body));
+  const updatedAt = await writeProgress(user.id, JSON.stringify(body));
   return Response.json({ updatedAt });
 }

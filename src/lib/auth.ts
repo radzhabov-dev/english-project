@@ -39,7 +39,7 @@ const sha256 = (s: string) => createHash("sha256").update(s).digest("base64url")
 export async function startSession(userId: string) {
   const token = randomBytes(32).toString("base64url");
   const expires = Date.now() + SESSION_DAYS * 24 * 60 * 60 * 1000;
-  insertSession(sha256(token), userId, expires);
+  await insertSession(sha256(token), userId, new Date(expires));
   (await cookies()).set(SESSION_COOKIE, token, {
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
@@ -52,7 +52,7 @@ export async function startSession(userId: string) {
 export async function endSession() {
   const store = await cookies();
   const token = store.get(SESSION_COOKIE)?.value;
-  if (token) deleteSession(sha256(token));
+  if (token) await deleteSession(sha256(token));
   store.delete(SESSION_COOKIE);
 }
 
@@ -60,9 +60,9 @@ export async function endSession() {
 export async function getCurrentUser(): Promise<SessionUser | null> {
   const token = (await cookies()).get(SESSION_COOKIE)?.value;
   if (!token) return null;
-  // Дальше синхронный запрос к базе и Date.now(): выполняем только во время запроса.
+  // Дальше запрос к базе (в SQLite синхронный, с Date.now()): выполняем только во время запроса.
   await io();
-  const row = findSessionUser(sha256(token));
+  const row = await findSessionUser(sha256(token));
   return row ? { id: row.id, email: row.email, name: row.name } : null;
 }
 
