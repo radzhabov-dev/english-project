@@ -17,11 +17,20 @@ const ProgressSchema = z.object({
 });
 
 const unauthorized = () => Response.json({ error: "unauthorized" }, { status: 401 });
+const unavailable = (err: unknown) => {
+  console.error("/api/progress", err);
+  return Response.json({ error: "unavailable" }, { status: 503 });
+};
 
 export async function GET() {
   const user = await getCurrentUser();
   if (!user) return unauthorized();
-  const row = await readProgress(user.id);
+  let row;
+  try {
+    row = await readProgress(user.id);
+  } catch (err) {
+    return unavailable(err);
+  }
   return Response.json(
     { data: row ? JSON.parse(row.data) : null, updatedAt: row?.updated_at ?? null },
     { headers: { "Cache-Control": "no-store" } },
@@ -44,6 +53,9 @@ export async function PUT(request: Request) {
   const parsed = ProgressSchema.safeParse(body);
   if (!parsed.success) return Response.json({ error: "invalid progress" }, { status: 400 });
 
-  const updatedAt = await writeProgress(user.id, JSON.stringify(body));
-  return Response.json({ updatedAt });
+  try {
+    return Response.json({ updatedAt: await writeProgress(user.id, JSON.stringify(body)) });
+  } catch (err) {
+    return unavailable(err);
+  }
 }

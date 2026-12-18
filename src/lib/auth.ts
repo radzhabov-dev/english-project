@@ -52,7 +52,7 @@ export async function startSession(userId: string) {
 export async function endSession() {
   const store = await cookies();
   const token = store.get(SESSION_COOKIE)?.value;
-  if (token) await deleteSession(sha256(token));
+  if (token) await deleteSession(sha256(token)).catch((err) => console.error("endSession", err));
   store.delete(SESSION_COOKIE);
 }
 
@@ -62,8 +62,14 @@ export async function getCurrentUser(): Promise<SessionUser | null> {
   if (!token) return null;
   // Дальше запрос к базе (в SQLite синхронный, с Date.now()): выполняем только во время запроса.
   await io();
-  const row = await findSessionUser(sha256(token));
-  return row ? { id: row.id, email: row.email, name: row.name } : null;
+  try {
+    const row = await findSessionUser(sha256(token));
+    return row ? { id: row.id, email: row.email, name: row.name } : null;
+  } catch (err) {
+    // База недоступна — показываем сайт как гостю, а не страницу ошибки.
+    console.error("getCurrentUser: база недоступна", err);
+    return null;
+  }
 }
 
 // ── Простое ограничение попыток входа (в памяти процесса) ──

@@ -27,6 +27,10 @@ let store: Promise<Store> | undefined;
 
 // Модуль драйвера подгружаем при первом запросе, а не при сборке.
 function getStore(): Promise<Store> {
+  if (!databaseUrl && process.env.VERCEL) {
+    // Файловая система Vercel только для чтения: SQLite там не работает.
+    return Promise.reject(new Error("DATABASE_URL не задан: подключите Postgres (Neon) к проекту Vercel"));
+  }
   return (store ??= databaseUrl
     ? import("./db-postgres").then((m) => m.createPostgresStore(databaseUrl))
     : import("./db-sqlite").then((m) => m.createSqliteStore())

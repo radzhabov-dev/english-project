@@ -41,6 +41,8 @@ function safeNext(formData: FormData) {
   return next.startsWith("/") && !next.startsWith("//") ? next : "/profile";
 }
 
+const UNAVAILABLE = "Сервис аккаунтов временно недоступен. Попробуйте позже — прогресс пока сохраняется на этом устройстве.";
+
 function fieldErrors(error: z.ZodError): AuthState["fieldErrors"] {
   const out: AuthState["fieldErrors"] = {};
   for (const issue of error.issues) {
@@ -57,12 +59,17 @@ export async function signUp(_prev: AuthState, formData: FormData): Promise<Auth
   if (!parsed.success) return { fieldErrors: fieldErrors(parsed.error), values };
 
   const { name, email, password } = parsed.data;
-  if (await findUserByEmail(email)) {
-    return { fieldErrors: { email: "Этот email уже зарегистрирован. Войдите в аккаунт." }, values };
+  try {
+    if (await findUserByEmail(email)) {
+      return { fieldErrors: { email: "Этот email уже зарегистрирован. Войдите в аккаунт." }, values };
+    }
+    const id = randomUUID();
+    await insertUser({ id, email, name, password_hash: await hashPassword(password), created_at: new Date().toISOString() });
+    await startSession(id);
+  } catch (err) {
+    console.error("signUp", err);
+    return { error: UNAVAILABLE, values };
   }
-  const id = randomUUID();
-  await insertUser({ id, email, name, password_hash: await hashPassword(password), created_at: new Date().toISOString() });
-  await startSession(id);
   redirect(safeNext(formData));
 }
 
@@ -75,15 +82,20 @@ export async function signIn(_prev: AuthState, formData: FormData): Promise<Auth
   const { email, password } = parsed.data;
   if (isLockedOut(email)) return { error: "Слишком много попыток. Попробуйте через 15 минут.", values };
 
-  const user = await findUserByEmail(email);
-  // Проверяем хеш и для несуществующего email, чтобы время ответа не отличалось.
-  const ok = await verifyPassword(password, user?.password_hash ?? (await getDummyHash()));
-  if (!user || !ok) {
-    registerFailure(email);
-    return { error: "Неверный email или пароль.", values };
+  try {
+    const user = await findUserByEmail(email);
+    // Проверяем хеш и для несуществующего email, чтобы время ответа не отличалось.
+    const ok = await verifyPassword(password, user?.password_hash ?? (await getDummyHash()));
+    if (!user || !ok) {
+      registerFailure(email);
+      return { error: "Неверный email или пароль.", values };
+    }
+    clearFailures(email);
+    await startSession(user.id);
+  } catch (err) {
+    console.error("signIn", err);
+    return { error: UNAVAILABLE, values };
   }
-  clearFailures(email);
-  await startSession(user.id);
   redirect(safeNext(formData));
 }
 
